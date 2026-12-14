@@ -2,6 +2,8 @@ using System;
 using System.Collections.Generic;
 
 using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
 using UnityEngine.Tilemaps;
 
 using static LevelManager;
@@ -16,6 +18,7 @@ public class RenderGrid : MonoBehaviour
 
 	private readonly List<Vector2Int> points = new();
 	private Vector2Int? hoverPosition = null;
+	private Color highlightColor;
 
 	private Tile fill;
 	private Tile fillCorner;
@@ -43,17 +46,35 @@ public class RenderGrid : MonoBehaviour
 				Vector3Int pos = new Vector3Int(x, y, Z_LAYER_FILL);
 				tilemap.SetTile(pos, fill);
 				tilemap.SetTileFlags(pos, TileFlags.None);
+
+				// Cells that already look right do not need to be painted.
+				if (tilemap.GetColor(pos) == levelManager.getCellColor(cellPos))
+				{
+					levelManager.increaseCorrectCells();
+				}
 			}
 		}
 	}
 
 	void Update()
 	{
-		Vector3 mousePos = Input.mousePosition;
-		Vector3 worldPos = Camera.main.ScreenToWorldPoint(mousePos);
+		// The mouse, pen or touchscreen that was used last.
+		Pointer pointer = Pointer.current;
+		if (pointer == null)
+		{
+			return;
+		}
+
+		Vector2 pointerPos = pointer.position.ReadValue();
+		Vector3 worldPos = Camera.main.ScreenToWorldPoint(pointerPos);
 		Vector2Int cellPos = (Vector2Int)tilemap.WorldToCell(worldPos);
 
-		if (Input.GetMouseButtonUp(0))
+		if (highlightColor != LevelManager.Instance.currentColor)
+		{
+			RecolorHighlight();
+		}
+
+		if (pointer.press.wasReleasedThisFrame && !IsOverUI(pointerPos))
 		{
 			hoverPosition = null;
 
@@ -115,6 +136,16 @@ public class RenderGrid : MonoBehaviour
 		}
 
 		hoverPosition = cellPos;
+	}
+
+	// Raycasts instead of using IsPointerOverGameObject, as that is not reliable
+	// when a touch ends.
+	private bool IsOverUI(Vector2 screenPosition)
+	{
+		PointerEventData eventData = new(EventSystem.current) { position = screenPosition };
+		List<RaycastResult> results = new();
+		EventSystem.current.RaycastAll(eventData, results);
+		return results.Count > 0;
 	}
 
 	private bool IsValidTilePosition(Vector2Int position)
@@ -293,6 +324,25 @@ public class RenderGrid : MonoBehaviour
 		for (int i = 0; i < endIndex; ++i)
 		{
 			Highlight(positions[i], fill);
+		}
+	}
+
+	// Keeps an outline in progress in sync with the selected color.
+	private void RecolorHighlight()
+	{
+		highlightColor = LevelManager.Instance.currentColor;
+		Color color = new(highlightColor.r, highlightColor.g, highlightColor.b, 0.5f);
+
+		LevelManager levelManager = LevelManager.Instance;
+		for (int y = -levelManager.gridSizeY; y < levelManager.gridSizeY; ++y)
+		{
+			for (int x = -levelManager.gridSizeX; x < levelManager.gridSizeX; ++x)
+			{
+				if (IsHighlighted(new Vector2Int(x, y)))
+				{
+					tilemap.SetColor(new Vector3Int(x, y, Z_LAYER_HIGHLIGHT), color);
+				}
+			}
 		}
 	}
 
