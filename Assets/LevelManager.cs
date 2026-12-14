@@ -2,8 +2,16 @@ using System;
 using System.Collections.Generic;
 
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.Tilemaps;
 using TMPro;
+
+public enum LevelState
+{
+	Playing,
+	Won,
+	Lost
+}
 
 public class LevelManager : MonoBehaviour
 {
@@ -21,6 +29,9 @@ public class LevelManager : MonoBehaviour
 
 	private Color[,] levelColors;
 	public Color currentColor { get; set; } = Color.white;
+
+	public LevelState state { get; private set; } = LevelState.Playing;
+	public event Action<LevelState> stateChanged;
 
 	private int correctCells = 0;
 	private int movesLeft;
@@ -70,7 +81,6 @@ public class LevelManager : MonoBehaviour
 	{
 		++correctCells;
 		updateCellsLabel();
-		// TODO: Check for win!
 	}
 
 	public void decreaseCorrectCells()
@@ -79,16 +89,53 @@ public class LevelManager : MonoBehaviour
 		updateCellsLabel();
 	}
 
-	public void decreaseMovesLeft()
+	// Must be called after the whole shape is filled, as the number of correct
+	// cells changes cell by cell while filling.
+	public void finishStroke()
 	{
 		--movesLeft;
 		updateMovesLabel();
-		// TODO: Check for game over
+
+		// Check for a win first: the last move can still complete the picture.
+		if (correctCells == totalCells)
+		{
+			setState(LevelState.Won);
+		}
+		else if (movesLeft <= 0)
+		{
+			setState(LevelState.Lost);
+		}
 	}
+
+	// Undoing is free: the move is given back.
+	public void undoStroke()
+	{
+		++movesLeft;
+		updateMovesLabel();
+		setState(LevelState.Playing);
+	}
+
+	public void restart()
+	{
+		SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+	}
+
+	private void setState(LevelState newState)
+	{
+		if (state == newState)
+		{
+			return;
+		}
+
+		state = newState;
+		stateChanged?.Invoke(state);
+	}
+
+	private int totalCells => (2 * gridSizeX) * (2 * gridSizeY);
 
 	private void updateCellsLabel()
 	{
-		cellsLabel.text = correctCells + "/" + (2 * gridSizeX) * (2 * gridSizeY);
+		cellsLabel.text = correctCells + "/" + totalCells;
 	}
 
 	private void updateMovesLabel()

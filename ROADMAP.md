@@ -20,12 +20,12 @@ Checked by simulating the drawing and fill rules outside Unity:
 
 *Goal: one level that can be won, lost and replayed.*
 
-- [ ] **Win and lose (S).** Check once after each whole stroke, never per cell. Check for a win first, so that winning with the last stroke counts.
-- [ ] **End screens and restart (S).** Block drawing while a screen is open.
+- [x] **Win and lose (S).** Check once after each whole stroke, never per cell. Check for a win first, so that winning with the last stroke counts.
+- [x] **End screens and restart (S).** Block drawing while a screen is open.
 - [x] **Fix: changing color cancels the outline (S).** The grid ignores taps on UI, and an outline in progress takes the new color.
 - [x] **Fix: no color selected at the start (S).** The first palette color is selected, and the active button is larger.
 - [x] **Fix: white targets are never counted (S).** White cells count as correct from the start, since they already match the picture.
-- [ ] **Undo the last stroke (M).** Restores cells, count and move. Decide first whether it is free (see Decisions).
+- [x] **Undo the last stroke (M).** Restores cells, count and move. It is free, but only the last stroke can be undone: paint another one before undoing again. With an outline in progress, it discards that outline instead.
 
 **Done when** someone who has never seen the game can win, lose and retry without help.
 
@@ -89,8 +89,8 @@ Daily puzzle, player-made levels and sharing, hints based on recorded solutions,
 
 | Decision | Needed by | Suggestion |
 | --- | --- | --- |
-| Is undo free? | Phase 1 | Yes. Planning is the challenge, not avoiding slips. |
-| What happens when moves run out? | Phase 1 | Show a screen with "undo" and "restart". |
+| Is undo free? | Phase 1 | **Decided:** yes, but only for the last stroke. That fixes a slip without replacing planning. |
+| What happens when moves run out? | Phase 1 | **Decided:** a panel with "undo" and "restart". |
 | Tap corners or drag? | Phase 4 | Keep tapping, and try dragging with testers. |
 | Android, iOS or both first? | Phase 4 | The phone you own; testing is easiest there. |
 | Free, paid or ads? | Phase 6 | Decide after the fun check. Ads add privacy and consent work. |

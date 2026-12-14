@@ -20,6 +20,12 @@ public class RenderGrid : MonoBehaviour
 	private Vector2Int? hoverPosition = null;
 	private Color highlightColor;
 
+	// The cells in the last stroke, with the color they had before.
+	// Null if there is nothing to undo: only the last stroke can be undone.
+	private Dictionary<Vector2Int, Color> lastStroke = null;
+
+	public bool CanUndo => points.Count > 0 || lastStroke != null;
+
 	private Tile fill;
 	private Tile fillCorner;
 
@@ -56,8 +62,35 @@ public class RenderGrid : MonoBehaviour
 		}
 	}
 
+	// Discards the outline in progress, or undoes the last stroke if there is none.
+	public void Undo()
+	{
+		if (points.Count > 0)
+		{
+			CancelOutline();
+			return;
+		}
+
+		if (lastStroke == null)
+		{
+			return;
+		}
+
+		foreach (KeyValuePair<Vector2Int, Color> cell in lastStroke)
+		{
+			SetCellColor(cell.Key, cell.Value);
+		}
+		lastStroke = null;
+		LevelManager.Instance.undoStroke();
+	}
+
 	void Update()
 	{
+		if (LevelManager.Instance.state != LevelState.Playing)
+		{
+			return;
+		}
+
 		// The mouse, pen or touchscreen that was used last.
 		Pointer pointer = Pointer.current;
 		if (pointer == null)
@@ -80,8 +113,7 @@ public class RenderGrid : MonoBehaviour
 
 			if (!IsValidTilePosition(cellPos))
 			{
-				ClearAllHighlight();
-				points.Clear();
+				CancelOutline();
 				return;
 			}
 
@@ -107,10 +139,15 @@ public class RenderGrid : MonoBehaviour
 			{
 				if (points[0] == cellPos)
 				{
+					lastStroke = new Dictionary<Vector2Int, Color>();
 					FillShape();
-					ClearAllHighlight();
-					points.Clear();
-					LevelManager.Instance.decreaseMovesLeft();
+					CancelOutline();
+					LevelManager.Instance.finishStroke();
+
+					if (LevelManager.Instance.state != LevelState.Playing)
+					{
+						return;
+					}
 				}
 				else
 				{
@@ -352,6 +389,18 @@ public class RenderGrid : MonoBehaviour
 		return tilemap.HasTile(position);
 	}
 
+	private void CancelOutline()
+	{
+		ClearAllHighlight();
+		if (points.Count > 0 && hoverPosition.HasValue && IsValidPoint(hoverPosition.Value))
+		{
+			ClearHighlight(points[points.Count - 1], hoverPosition.Value);
+		}
+
+		points.Clear();
+		hoverPosition = null;
+	}
+
 	private void ClearAllHighlight()
 	{
 		if (points.Count == 0)
@@ -462,23 +511,32 @@ public class RenderGrid : MonoBehaviour
 
 	private void Fill(Vector2Int cell)
 	{
-		LevelManager levelManager = LevelManager.Instance;
-		Color targetColor = levelManager.getCellColor(cell);
-		Color paintingColor = levelManager.currentColor;
-		Color currentColor = tilemap.GetColor(new Vector3Int(cell.x, cell.y, Z_LAYER_FILL));
+		Color previousColor = tilemap.GetColor(new Vector3Int(cell.x, cell.y, Z_LAYER_FILL));
 
-		if (currentColor == paintingColor) {
+		// A cell can be filled more than once in a stroke, keep the original color.
+		lastStroke.TryAdd(cell, previousColor);
+		SetCellColor(cell, LevelManager.Instance.currentColor);
+	}
+
+	// Changes the color of a cell and keeps the number of correct cells up to date.
+	private void SetCellColor(Vector2Int cell, Color color)
+	{
+		LevelManager levelManager = LevelManager.Instance;
+		Vector3Int fillPos = new(cell.x, cell.y, Z_LAYER_FILL);
+		Color targetColor = levelManager.getCellColor(cell);
+		Color previousColor = tilemap.GetColor(fillPos);
+
+		if (previousColor == color) {
 			return;
 		}
 
-		if (paintingColor == targetColor) {
+		if (color == targetColor) {
 			levelManager.increaseCorrectCells();
-		} else if (currentColor == targetColor) {
+		} else if (previousColor == targetColor) {
 			levelManager.decreaseCorrectCells();
 		}
 
-		Vector3Int fillPos = new(cell.x, cell.y, Z_LAYER_FILL);
-		tilemap.SetColor(fillPos, paintingColor);
+		tilemap.SetColor(fillPos, color);
 	}
 
 	private void Fill(Vector2Int start, Vector2Int end)
