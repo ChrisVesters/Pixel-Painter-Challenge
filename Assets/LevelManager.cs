@@ -48,6 +48,7 @@ public class LevelManager : MonoBehaviour
 			}
 		}
 
+		currentColor = levelData.colors[0];
 		movesLeft = levelData.moves;
 
 		updateCellsLabel();

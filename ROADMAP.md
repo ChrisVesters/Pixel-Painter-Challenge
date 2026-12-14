@@ -1,0 +1,96 @@
+# Roadmap
+
+**The game:** paint a grid to match a pixel art image using a limited number of strokes. A stroke is a closed shape, and everything on or inside it is painted in the selected color.
+
+**Assumptions:** phone-first (the project comes from Unity's mobile template), single player, offline, and levels made by hand. Changing any of these mostly affects phases 4 to 6.
+
+Phases are in order, and each ends with something playable. Sizes are relative: S, M, L.
+
+## Where we are
+
+Working: drawing outlines, filling shapes, choosing colors, counting correct cells and moves, loading one level from JSON.
+
+Checked by simulating the drawing and fill rules outside Unity:
+
+- **The fill is reliable.** It matched an independent fill on 40,000 random valid shapes, so it can be kept as is.
+- **The current level is solvable** in 4 strokes; it allows 5.
+- **A stroke cannot be a straight line.** The smallest is a 3-cell triangle, so thinner details only appear by painting around them. The final stroke always leaves at least 3 touching cells of one color, so some images (a checkerboard, for example) can never be solved. Level design has to respect this.
+
+## Phase 1: A complete game loop
+
+*Goal: one level that can be won, lost and replayed.*
+
+- [ ] **Win and lose (S).** Check once after each whole stroke, never per cell. Check for a win first, so that winning with the last stroke counts.
+- [ ] **End screens and restart (S).** Block drawing while a screen is open.
+- [x] **Fix: changing color cancels the outline (S).** The grid ignores taps on UI, and an outline in progress takes the new color.
+- [x] **Fix: no color selected at the start (S).** The first palette color is selected, and the active button is larger.
+- [x] **Fix: white targets are never counted (S).** White cells count as correct from the start, since they already match the picture.
+- [ ] **Undo the last stroke (M).** Restores cells, count and move. Decide first whether it is free (see Decisions).
+
+**Done when** someone who has never seen the game can win, lose and retry without help.
+
+## Phase 2: Safe to change
+
+*Goal: rules that can be tested without opening a scene.*
+
+- [ ] **Separate the rules from Unity (M).** Move outline validation, filling, counting and win/lose out of `RenderGrid` and `LevelManager` into plain C# classes. Those two then only handle input and display.
+- [ ] **Add assembly definitions and tests (S).** Cover valid and crossing outlines, filling, counting, undo and win/lose.
+- [ ] **Run the tests on GitHub (S, optional).** Needs a Unity license set up in CI.
+
+**Done when** the rules have passing tests and the game plays as before.
+
+## Phase 3: Real levels
+
+*Goal: going from a picture to a playable level takes minutes.*
+
+- [ ] **Flexible grid size (M).** Store width and height in the level file, support odd and non-square sizes, and fit the camera to the grid.
+- [ ] **Import from PNG (M).** An editor tool that turns a small image into a level, one pixel per cell. The first row in a level file is the bottom of the screen.
+- [ ] **Recorded solutions (M).** Play a level in the editor and save the strokes with it. A test replays every solution, which proves each level can be won within its limit. This is far simpler than writing a solver.
+- [ ] **First 10 levels (M).** Teach one idea at a time: one shape, two colors, overpainting, diagonals, thin details.
+
+**Done when** 10 levels pass the replay test and other people have played them.
+
+> **Stop and check:** is it fun? Watch 3 to 5 people play these levels before building further. If it isn't, change stroke limits, grid sizes or drawing rules now, while it is cheap.
+
+## Phase 4: Works well on a phone
+
+*Goal: comfortable to play with a finger.*
+
+- [ ] **Test on a real device early (S).** Only Mac build support is installed; add Android and/or iOS in Unity Hub.
+- [ ] **Responsive layout (M).** The UI now scales with screen height and stays aligned with the grid, but in portrait the sides of the grid are cut off. Fit the camera to the screen width and respect safe areas.
+- [ ] **Touch drawing (M).** Show the outline before the finger lifts, mark the starting corner clearly, and explain why a line is not allowed. Choose between tapping corners and dragging.
+- [ ] **Show the target picture (S).** Colored borders are hard to read as an image, so add a small preview.
+- [ ] **Color-blind support (M).** Symbols or patterns as an alternative to color alone.
+
+**Done when** the 10 levels are playable on a small and a large phone.
+
+## Phase 5: A game to come back to
+
+- [ ] **Level select and saved progress (M).**
+- [ ] **Stars (S).** Based on strokes used compared with the recorded solution.
+- [ ] **Interactive tutorial (M).** Built into the first levels.
+- [ ] **Look, sound and feedback (L).** Fill animation, completed picture reveal, sound effects, vibration, and settings to turn them off.
+- [ ] **More levels (L).** Aim for 40 to 60, grouped into themed packs with rising difficulty.
+
+**Done when** testers finish the first pack and choose to start the next.
+
+## Phase 6: Release
+
+- [ ] **App identity (S).** Name, icon, splash screen, and an application ID to replace the `com.DefaultCompany...` template value. The ID cannot change after publishing.
+- [ ] **Clean up (S).** Remove unused template packages and the leftover `Assets/Main.unity` if it is not needed.
+- [ ] **Store preparation (M).** Developer accounts, signing, screenshots, description, privacy policy, age rating.
+- [ ] **Beta, then launch (M).** TestFlight and/or Google Play testing. Fix crashes and levels where people get stuck.
+
+## Later, if the game proves itself
+
+Daily puzzle, player-made levels and sharing, hints based on recorded solutions, new mechanics (locked cells, limited paint per color, symmetry), tablet and web versions.
+
+## Decisions
+
+| Decision | Needed by | Suggestion |
+| --- | --- | --- |
+| Is undo free? | Phase 1 | Yes. Planning is the challenge, not avoiding slips. |
+| What happens when moves run out? | Phase 1 | Show a screen with "undo" and "restart". |
+| Tap corners or drag? | Phase 4 | Keep tapping, and try dragging with testers. |
+| Android, iOS or both first? | Phase 4 | The phone you own; testing is easiest there. |
+| Free, paid or ads? | Phase 6 | Decide after the fun check. Ads add privacy and consent work. |

@@ -6,7 +6,9 @@ using UnityEngine.UI;
 
 public class CanvasSetup : MonoBehaviour
 {
-    private const int START_X = 122;
+    // Relative to the center of the canvas, which is also the center of the grid.
+    // The canvas is scaled so that one canvas unit equals one world unit.
+    private const int BUTTON_Y = -195;
 
     void Start()
     {
@@ -15,13 +17,14 @@ public class CanvasSetup : MonoBehaviour
 
         // TODO: get rid of magic numbers.
         int gridWidth = (LevelManager.Instance.gridSizeX * 2) * 26;
-        int width = gridWidth - 50;
+        float width = gridWidth - 50;
 
         Color[] colors = LevelManager.Instance.getPaintColors();
         for (int index = 0; index < colors.Length; index++)
         {
-            int x = START_X + (width / (colors.Length - 1)) * index;
-            Button paintButton = Instantiate(paintPrefab, new Vector3(x, 60, 0), Quaternion.identity, canvas.transform);
+            float x = (colors.Length > 1) ? (width / (colors.Length - 1)) * index - width / 2 : 0;
+            Button paintButton = Instantiate(paintPrefab, canvas.transform, false);
+            ((RectTransform)paintButton.transform).anchoredPosition = new Vector2(x, BUTTON_Y);
             paintButton.image.color = colors[index];
         }
     }
