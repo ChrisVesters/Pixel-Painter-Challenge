@@ -1,4 +1,6 @@
 using System;
+using System.Collections.Generic;
+using System.Linq;
 
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -6,19 +8,29 @@ using TMPro;
 
 public class LevelManager : MonoBehaviour
 {
-	private static readonly RectInt BOUNDS = new(-6, -6, 12, 12);
+	// The editor can set this to choose the level to play.
+	public const string EDITOR_LEVEL_KEY = "PixelPainter.Level";
 
 	public static LevelManager Instance { get; private set; }
 
-	public TextAsset levelFile;
+	// Static, such that it is kept when the scene is loaded again.
+	private static int levelIndex = 0;
 
+	public TextMeshProUGUI levelLabel;
 	public TextMeshProUGUI cellsLabel;
 	public TextMeshProUGUI movesLabel;
 
+	private TextAsset[] levels;
 	private LevelData levelData;
 
 	public LevelGame game { get; private set; }
 	public Color currentColor { get; set; }
+
+	public string levelName => levels[levelIndex].name;
+	public bool hasNext => levelIndex < levels.Length - 1;
+
+	// The strokes that were used so far, without the ones that were undone.
+	public List<Stroke> strokes { get; } = new();
 
 	// Called after every stroke and undo.
 	public event Action changed;
@@ -32,11 +44,30 @@ public class LevelManager : MonoBehaviour
 		}
 		Instance = this;
 
-		levelData = JsonUtility.FromJson<LevelData>(levelFile.text);
-		game = new LevelGame(levelData, BOUNDS);
+		levels = LoadLevels();
+#if UNITY_EDITOR
+		string editorLevel = UnityEditor.SessionState.GetString(EDITOR_LEVEL_KEY, "");
+		UnityEditor.SessionState.EraseString(EDITOR_LEVEL_KEY);
+		if (editorLevel != "")
+		{
+			levelIndex = Math.Max(0, Array.FindIndex(levels, level => level.name == editorLevel));
+		}
+#endif
+
+		levelData = LevelData.FromJson(levels[levelIndex].text);
+		game = new LevelGame(levelData);
 		currentColor = levelData.colors[0];
 
+		levelLabel.text = levelName;
 		updateLabels();
+	}
+
+	// The levels are played in the order of their names.
+	public static TextAsset[] LoadLevels()
+	{
+		return Resources.LoadAll<TextAsset>("Levels")
+			.OrderBy(level => level.name, StringComparer.Ordinal)
+			.ToArray();
 	}
 
 	public Color[] getPaintColors() {
@@ -46,18 +77,30 @@ public class LevelManager : MonoBehaviour
 	public void paint(Outline outline)
 	{
 		game.Paint(outline.GetShape(), currentColor);
+		strokes.Add(new Stroke
+		{
+			color = Array.IndexOf(levelData.colors, currentColor),
+			corners = outline.Corners.ToArray()
+		});
 		handleChange();
 	}
 
 	public void undo()
 	{
 		game.Undo();
+		strokes.RemoveAt(strokes.Count - 1);
 		handleChange();
 	}
 
 	public void restart()
 	{
 		SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+	}
+
+	public void next()
+	{
+		++levelIndex;
+		restart();
 	}
 
 	private void handleChange()

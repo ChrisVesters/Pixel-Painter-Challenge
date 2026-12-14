@@ -47,6 +47,14 @@ public class Outline
 		corners.Add(cell);
 	}
 
+	public void AddRange(IEnumerable<Vector2Int> cells)
+	{
+		foreach (Vector2Int cell in cells)
+		{
+			Add(cell);
+		}
+	}
+
 	public void RemoveLast()
 	{
 		corners.RemoveAt(corners.Count - 1);

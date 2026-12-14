@@ -43,10 +43,10 @@ Checked by simulating the drawing and fill rules outside Unity:
 
 *Goal: going from a picture to a playable level takes minutes.*
 
-- [ ] **Flexible grid size (M).** Store width and height in the level file, support odd and non-square sizes, and fit the camera to the grid.
-- [ ] **Import from PNG (M).** An editor tool that turns a small image into a level, one pixel per cell. The first row in a level file is the bottom of the screen.
-- [ ] **Recorded solutions (M).** Play a level in the editor and save the strokes with it. A test replays every solution, which proves each level can be won within its limit. This is far simpler than writing a solver.
-- [ ] **First 10 levels (M).** Teach one idea at a time: one shape, two colors, overpainting, diagonals, thin details.
+- [x] **Flexible grid size (M).** Width and height are in the level file, from 2 to 32 cells. The grid is scaled to fit the same area on screen.
+- [x] **Import from PNG (M).** In the Levels window (**Pixel Painter > Levels**), one pixel per cell and at most 8 colors.
+- [x] **Recorded solutions (M).** Win a level in the editor and save the strokes with it from the Levels window. A test replays every solution, which proves each level can be won within its limit. This is far simpler than writing a solver.
+- [x] **First 10 levels (M).** In `Assets/Resources/Levels/`. Teach one idea at a time: one shape, two colors, overpainting, diagonals, thin details.
 
 **Done when** 10 levels pass the replay test and other people have played them.
 
@@ -67,7 +67,7 @@ Checked by simulating the drawing and fill rules outside Unity:
 ## Phase 5: A game to come back to
 
 - [ ] **Level select and saved progress (M).**
-- [ ] **Stars (S).** Based on strokes used compared with the recorded solution.
+- [ ] **Stars (M).** Replace the single move limit with three per level. Winning within the tightest limit earns 3 stars, the middle one 2, and the loosest 1; going past the loosest loses, as now. Show during play which stars are still within reach, show the stars earned on the end screen, and save the best result per level. The replay test checks that the recorded solution earns 3 stars. Do this before making more levels, since every level needs the three limits.
 - [ ] **Interactive tutorial (M).** Built into the first levels.
 - [ ] **Look, sound and feedback (L).** Fill animation, completed picture reveal, sound effects, vibration, and settings to turn them off.
 - [ ] **More levels (L).** Aim for 40 to 60, grouped into themed packs with rising difficulty.
@@ -93,4 +93,5 @@ Daily puzzle, player-made levels and sharing, hints based on recorded solutions,
 | What happens when moves run out? | Phase 1 | **Decided:** a panel with "undo" and "restart". |
 | Tap corners or drag? | Phase 4 | Keep tapping, and try dragging with testers. |
 | Android, iOS or both first? | Phase 4 | The phone you own; testing is easiest there. |
+| What are stars used for? | After stars work | Open. Only collect and show them at first. |
 | Free, paid or ads? | Phase 6 | Decide after the fun check. Ads add privacy and consent work. |

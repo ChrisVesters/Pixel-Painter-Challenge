@@ -7,7 +7,7 @@ using UnityEngine.UI;
 public class ColorPicker : MonoBehaviour
 {
 
-    private const float SELECTED_SCALE = 1.25f;
+    public const float SELECTED_SCALE = 1.25f;
 
     private Button button;
 

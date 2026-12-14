@@ -10,21 +10,27 @@ public class CanvasSetup : MonoBehaviour
     // The canvas is scaled so that one canvas unit equals one world unit.
     private const int BUTTON_Y = -195;
 
+    private const float MAX_BUTTON_SIZE = 50;
+
     void Start()
     {
         Canvas canvas = GetComponent<Canvas>();
         Button paintPrefab = Resources.Load<Button>("Paint");
 
-        // TODO: get rid of magic numbers.
-        int gridWidth = LevelManager.Instance.game.Bounds.width * 26;
-        float width = gridWidth - 50;
-
         Color[] colors = LevelManager.Instance.getPaintColors();
+
+        // Spread the buttons over the width of the grid. With many colors they
+        // are smaller, such that the selected button still fits.
+        float width = RenderGrid.SIZE - MAX_BUTTON_SIZE;
+        float spacing = (colors.Length > 1) ? width / (colors.Length - 1) : width;
+        float size = Mathf.Min(MAX_BUTTON_SIZE, spacing / ColorPicker.SELECTED_SCALE);
         for (int index = 0; index < colors.Length; index++)
         {
-            float x = (colors.Length > 1) ? (width / (colors.Length - 1)) * index - width / 2 : 0;
+            float x = (colors.Length > 1) ? spacing * index - width / 2 : 0;
             Button paintButton = Instantiate(paintPrefab, canvas.transform, false);
-            ((RectTransform)paintButton.transform).anchoredPosition = new Vector2(x, BUTTON_Y);
+            RectTransform buttonTransform = (RectTransform)paintButton.transform;
+            buttonTransform.anchoredPosition = new Vector2(x, BUTTON_Y);
+            buttonTransform.sizeDelta = new Vector2(size, size);
             paintButton.image.color = colors[index];
         }
     }

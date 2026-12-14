@@ -16,6 +16,7 @@ public class LevelScreen : MonoBehaviour
 	public TextMeshProUGUI endLabel;
 	public Button endUndoButton;
 	public Button endRestartButton;
+	public Button endNextButton;
 
 	void Start()
 	{
@@ -23,6 +24,7 @@ public class LevelScreen : MonoBehaviour
 		restartButton.onClick.AddListener(LevelManager.Instance.restart);
 		endUndoButton.onClick.AddListener(grid.Undo);
 		endRestartButton.onClick.AddListener(LevelManager.Instance.restart);
+		endNextButton.onClick.AddListener(LevelManager.Instance.next);
 
 		LevelManager.Instance.changed += ShowState;
 		ShowState();
@@ -49,6 +51,7 @@ public class LevelScreen : MonoBehaviour
 		bool won = state == LevelState.Won;
 		endLabel.text = won ? "Picture complete!" : "Out of moves";
 		endUndoButton.gameObject.SetActive(!won);
+		endNextButton.gameObject.SetActive(won && LevelManager.Instance.hasNext);
 
 		// The paint buttons are created later, so they would be drawn on top.
 		endPanel.transform.SetAsLastSibling();

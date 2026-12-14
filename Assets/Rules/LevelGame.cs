@@ -31,9 +31,9 @@ public class LevelGame
 	// Null if there is nothing to undo: only the last stroke can be undone.
 	private Dictionary<Vector2Int, Color> lastStroke = null;
 
-	public LevelGame(LevelData data, RectInt bounds)
+	public LevelGame(LevelData data)
 	{
-		Bounds = bounds;
+		Bounds = new RectInt(0, 0, data.width, data.height);
 		MovesLeft = data.moves;
 
 		if (data.grid.Length != TotalCells)
@@ -43,7 +43,7 @@ public class LevelGame
 
 		for (int index = 0; index < data.grid.Length; ++index)
 		{
-			Vector2Int cell = new(bounds.xMin + index % bounds.width, bounds.yMin + index / bounds.width);
+			Vector2Int cell = new(index % data.width, index / data.width);
 			targetColors[cell] = data.colors[data.grid[index]];
 			colors[cell] = Unpainted;
 

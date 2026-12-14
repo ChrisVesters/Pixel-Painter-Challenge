@@ -8,6 +8,9 @@ using UnityEngine.Tilemaps;
 // Draws the grid, and turns clicks on it into an outline.
 public class RenderGrid : MonoBehaviour
 {
+	// The grid is scaled to fit in a square of this size, in world units.
+	public const int SIZE = 312;
+
 	private const int Z_LAYER_BORDER = 2;
 	private const int Z_LAYER_FILL = 0;
 	private const int Z_LAYER_HIGHLIGHT = 1;
@@ -35,6 +38,7 @@ public class RenderGrid : MonoBehaviour
 	{
 		game = LevelManager.Instance.game;
 		outline = new Outline(game.Bounds);
+		FitGrid();
 
 		Tile border = Resources.Load<Tile>("Border");
 		foreach (Vector2Int cell in game.Bounds.allPositionsWithin)
@@ -44,6 +48,17 @@ public class RenderGrid : MonoBehaviour
 		}
 
 		LevelManager.Instance.changed += DrawColors;
+	}
+
+	// Scales the grid to the available size, and centers it.
+	private void FitGrid()
+	{
+		Vector2 size = game.Bounds.size;
+		float cellSize = SIZE / Mathf.Max(size.x, size.y);
+
+		Transform gridTransform = tilemap.layoutGrid.transform;
+		gridTransform.localScale = new Vector3(cellSize, cellSize, 1);
+		gridTransform.position = -size * cellSize / 2;
 	}
 
 	// Discards the outline in progress, or undoes the last stroke if there is none.
