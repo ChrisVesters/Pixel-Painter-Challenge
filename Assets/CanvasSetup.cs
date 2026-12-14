@@ -16,7 +16,7 @@ public class CanvasSetup : MonoBehaviour
         Button paintPrefab = Resources.Load<Button>("Paint");
 
         // TODO: get rid of magic numbers.
-        int gridWidth = (LevelManager.Instance.gridSizeX * 2) * 26;
+        int gridWidth = LevelManager.Instance.game.Bounds.width * 26;
         float width = gridWidth - 50;
 
         Color[] colors = LevelManager.Instance.getPaintColors();

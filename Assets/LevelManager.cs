@@ -1,20 +1,13 @@
 using System;
-using System.Collections.Generic;
 
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using UnityEngine.Tilemaps;
 using TMPro;
-
-public enum LevelState
-{
-	Playing,
-	Won,
-	Lost
-}
 
 public class LevelManager : MonoBehaviour
 {
+	private static readonly RectInt BOUNDS = new(-6, -6, 12, 12);
+
 	public static LevelManager Instance { get; private set; }
 
 	public TextAsset levelFile;
@@ -24,17 +17,11 @@ public class LevelManager : MonoBehaviour
 
 	private LevelData levelData;
 
-	public int gridSizeX { get; private set; } = 6;
-	public int gridSizeY { get; private set; } = 6;
+	public LevelGame game { get; private set; }
+	public Color currentColor { get; set; }
 
-	private Color[,] levelColors;
-	public Color currentColor { get; set; } = Color.white;
-
-	public LevelState state { get; private set; } = LevelState.Playing;
-	public event Action<LevelState> stateChanged;
-
-	private int correctCells = 0;
-	private int movesLeft;
+	// Called after every stroke and undo.
+	public event Action changed;
 
 	private void Awake()
 	{
@@ -46,73 +33,26 @@ public class LevelManager : MonoBehaviour
 		Instance = this;
 
 		levelData = JsonUtility.FromJson<LevelData>(levelFile.text);
-
-		levelColors = new Color[2 * gridSizeY, 2 * gridSizeX];
-		for (int y = -gridSizeY; y < gridSizeY; ++y)
-		{
-			int yIndex = y + gridSizeY;
-			for (int x = -gridSizeX; x < gridSizeX; ++x)
-			{
-				int xIndex = x + gridSizeX;
-				int offset = (yIndex * 2 * gridSizeX) + xIndex;
-				levelColors[yIndex, xIndex] = levelData.colors[levelData.grid[offset]];
-			}
-		}
-
+		game = new LevelGame(levelData, BOUNDS);
 		currentColor = levelData.colors[0];
-		movesLeft = levelData.moves;
 
-		updateCellsLabel();
-		updateMovesLabel();
-	}
-
-	public Color getCellColor(Vector2Int cell)
-	{
-		int y = cell.y + gridSizeY;
-		int x = cell.x + gridSizeX;
-		return levelColors[y, x];
+		updateLabels();
 	}
 
 	public Color[] getPaintColors() {
 		return levelData.colors;
 	}
 
-	public void increaseCorrectCells()
+	public void paint(Outline outline)
 	{
-		++correctCells;
-		updateCellsLabel();
+		game.Paint(outline.GetShape(), currentColor);
+		handleChange();
 	}
 
-	public void decreaseCorrectCells()
+	public void undo()
 	{
-		--correctCells;
-		updateCellsLabel();
-	}
-
-	// Must be called after the whole shape is filled, as the number of correct
-	// cells changes cell by cell while filling.
-	public void finishStroke()
-	{
-		--movesLeft;
-		updateMovesLabel();
-
-		// Check for a win first: the last move can still complete the picture.
-		if (correctCells == totalCells)
-		{
-			setState(LevelState.Won);
-		}
-		else if (movesLeft <= 0)
-		{
-			setState(LevelState.Lost);
-		}
-	}
-
-	// Undoing is free: the move is given back.
-	public void undoStroke()
-	{
-		++movesLeft;
-		updateMovesLabel();
-		setState(LevelState.Playing);
+		game.Undo();
+		handleChange();
 	}
 
 	public void restart()
@@ -120,26 +60,15 @@ public class LevelManager : MonoBehaviour
 		SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
 	}
 
-	private void setState(LevelState newState)
+	private void handleChange()
 	{
-		if (state == newState)
-		{
-			return;
-		}
-
-		state = newState;
-		stateChanged?.Invoke(state);
+		updateLabels();
+		changed?.Invoke();
 	}
 
-	private int totalCells => (2 * gridSizeX) * (2 * gridSizeY);
-
-	private void updateCellsLabel()
+	private void updateLabels()
 	{
-		cellsLabel.text = correctCells + "/" + totalCells;
-	}
-
-	private void updateMovesLabel()
-	{
-		movesLabel.text = movesLeft.ToString();
+		cellsLabel.text = game.CorrectCells + "/" + game.TotalCells;
+		movesLabel.text = game.MovesLeft.ToString();
 	}
 }

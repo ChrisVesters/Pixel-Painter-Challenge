@@ -33,9 +33,9 @@ Checked by simulating the drawing and fill rules outside Unity:
 
 *Goal: rules that can be tested without opening a scene.*
 
-- [ ] **Separate the rules from Unity (M).** Move outline validation, filling, counting and win/lose out of `RenderGrid` and `LevelManager` into plain C# classes. Those two then only handle input and display.
-- [ ] **Add assembly definitions and tests (S).** Cover valid and crossing outlines, filling, counting, undo and win/lose.
-- [ ] **Run the tests on GitHub (S, optional).** Needs a Unity license set up in CI.
+- [x] **Separate the rules from Unity (M).** Outlines, filling, counting, undo and win/lose are plain C# classes in `Assets/Rules/`. `RenderGrid` and `LevelManager` only handle input and display.
+- [x] **Add assembly definitions and tests (S).** In `Assets/Tests/`. Cover valid and crossing outlines, filling, counting, undo and win/lose.
+- [ ] **Run the tests on GitHub (S, optional).** Postponed. Needs a Unity license set up in CI.
 
 **Done when** the rules have passing tests and the game plays as before.
 

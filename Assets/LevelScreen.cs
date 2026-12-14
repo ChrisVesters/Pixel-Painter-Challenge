@@ -24,8 +24,8 @@ public class LevelScreen : MonoBehaviour
 		endUndoButton.onClick.AddListener(grid.Undo);
 		endRestartButton.onClick.AddListener(LevelManager.Instance.restart);
 
-		LevelManager.Instance.stateChanged += ShowState;
-		ShowState(LevelManager.Instance.state);
+		LevelManager.Instance.changed += ShowState;
+		ShowState();
 	}
 
 	void Update()
@@ -33,8 +33,9 @@ public class LevelScreen : MonoBehaviour
 		undoButton.interactable = grid.CanUndo;
 	}
 
-	private void ShowState(LevelState state)
+	private void ShowState()
 	{
+		LevelState state = LevelManager.Instance.game.State;
 		bool playing = state == LevelState.Playing;
 		undoButton.gameObject.SetActive(playing);
 		restartButton.gameObject.SetActive(playing);
