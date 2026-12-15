@@ -28,6 +28,16 @@ UNITY=/Applications/Unity/Hub/Editor/6000.7.0f1/Unity.app/Contents/MacOS/Unity
   -testFilter "LevelGameTests.RunningOutOfMovesLoses" -testResults Logs/results.xml -logFile -
 ```
 
+New levels can also be designed in code with the Python scripts in `Tools/levels/` (no packages needed). A design is a list of strokes: painted in order they make the picture, and they are saved as the solution.
+
+```sh
+python3 Tools/levels/designs.py preview "26 Rainbow"   # print pictures as letters
+python3 Tools/levels/designs.py write                  # save new designs as level files
+python3 Tools/levels/check_port.py                     # check outline.py against every level file
+```
+
+`outline.py` is a port of `Outline`'s line and fill rules; if those change in C#, change it too and run `check_port.py`. `write` skips existing files unless given `--force`, which would undo edits made in the Levels window.
+
 ## Architecture
 
 `Assets/Rules/` contains the game rules and the screen layout calculation as plain C# classes in their own assembly, without scenes or `MonoBehaviour`s. The scripts directly in `Assets/` connect them to Unity. `Assets/TextMesh Pro/` is imported vendor content.
