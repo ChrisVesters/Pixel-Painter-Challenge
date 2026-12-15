@@ -36,10 +36,11 @@ public class LevelData
 	}
 
 	// The limits for a solution of the given length: the solution itself for 3
-	// stars, one stroke more for 2 and three more for 1.
+	// stars, one stroke more for 2 and two more for 1. Losing comes right after
+	// that, so a mistake costs a star and two cost the level.
 	public static int[] GetDefaultStars(int solutionLength)
 	{
-		return new[] { solutionLength, solutionLength + 1, solutionLength + 3 };
+		return new[] { solutionLength, solutionLength + 1, solutionLength + 2 };
 	}
 
 	// Makes the limits valid: at least the length of the solution for 3 stars,

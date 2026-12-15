@@ -82,7 +82,7 @@ Lines must be horizontal, vertical or exactly 45° and may not cross earlier one
 Every file in `Assets/Resources/Levels/` is a level, played in the order of the number their file name starts with (`LevelList.Sort`, so that 100 comes after 99), and the names are shown to the player. They are deserialized into `LevelData` with `JsonUtility`, and written by `LevelData.ToJson` to keep them readable:
 
 - `width` and `height`.
-- `stars`: the most strokes for 3, 2 and 1 stars, never decreasing. The first saved solution sets them to its length, +1 and +3; `LevelData.FixStars` keeps them valid when edited in the Levels window.
+- `stars`: the most strokes for 3, 2 and 1 stars, never decreasing. The first saved solution sets them to its length, +1 and +2; `LevelData.FixStars` keeps them valid when edited in the Levels window.
 - `colors`: the palette, also used for the paint buttons.
 - `grid`: a flat row-major array of palette indices. The first row in the file is the **bottom** row on screen.
 - `tutorial` (optional): steps, each with a `text` of at most `Tutorial.MAX_TEXT_LENGTH` characters, shown until the player has painted `strokes` strokes and then added `corners` corners. With `guide` the next corner and color of the solution are shown, and straying from it shows a hint to remove the corner or, after a wrong stroke, to restart. Edited by hand; the Levels window keeps it.

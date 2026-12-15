@@ -6,13 +6,12 @@ public class LevelDataTests
 	[TestCase(3, 3)]
 	[TestCase(4, 2)]
 	[TestCase(5, 1)]
-	[TestCase(6, 1)]
-	[TestCase(7, 0)]
+	[TestCase(6, 0)]
 	public void StarsDependOnTheStrokes(int strokes, int stars)
 	{
 		LevelData data = new() { stars = LevelData.GetDefaultStars(3) };
 
-		Assert.AreEqual(new[] { 3, 4, 6 }, data.stars);
+		Assert.AreEqual(new[] { 3, 4, 5 }, data.stars);
 		Assert.AreEqual(stars, data.GetStars(strokes));
 	}
 

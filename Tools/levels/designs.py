@@ -8,7 +8,7 @@ picture, and they are also the recorded solution of the level.
 preview prints the pictures as letters, with . for white. write saves them in
 Assets/Resources/Levels, but skips levels that already exist unless --force is
 given, as that would undo changes made in the Levels window (star limits,
-tutorial). The star limits are the number of strokes, +1 and +3.
+tutorial). The star limits are the number of strokes, +1 and +2.
 
 Each design is checked: every stroke must be a valid outline, every stroke must
 change the picture, and there are at most 8 colors. Cells that stay white need
@@ -91,7 +91,7 @@ def to_json(name):
     def lst(lines):
         return "[\n\t\t" + ",\n\t\t".join(lines) + "\n\t]"
 
-    return ("{\n" + f"\t\"width\": {w},\n\t\"height\": {h},\n\t\"stars\": [{n}, {n + 1}, {n + 3}],\n"
+    return ("{\n" + f"\t\"width\": {w},\n\t\"height\": {h},\n\t\"stars\": [{n}, {n + 1}, {n + 2}],\n"
             + f"\t\"colors\": {lst([color_json(c) for c in palette])},\n"
             + f"\t\"grid\": {lst(rows)},\n\t\"solution\": {lst(solution)}\n" + "}\n")
 
