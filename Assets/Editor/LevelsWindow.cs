@@ -27,10 +27,17 @@ public class LevelsWindow : EditorWindow
 
 	void OnGUI()
 	{
+		EditorGUILayout.BeginHorizontal();
 		if (GUILayout.Button("Import image..."))
 		{
 			ImportImage();
 		}
+		if (GUILayout.Button("Reset progress") && EditorUtility.DisplayDialog("Reset progress",
+			"Forget which levels were completed, such that only the first level is unlocked?", "Reset", "Cancel"))
+		{
+			SavedProgress.Reset();
+		}
+		EditorGUILayout.EndHorizontal();
 
 		DrawCurrentLevel();
 

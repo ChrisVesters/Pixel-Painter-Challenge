@@ -9,19 +9,27 @@ public class TargetPreview : MonoBehaviour
 	void Start()
 	{
 		RectInt bounds = LevelManager.Instance.game.Bounds;
-		texture = new Texture2D(bounds.width, bounds.height, TextureFormat.RGBA32, false)
+		texture = CreateTexture(LevelManager.Instance.game);
+
+		GetComponent<RawImage>().texture = texture;
+		GetComponent<AspectRatioFitter>().aspectRatio = (float)bounds.width / bounds.height;
+	}
+
+	// The finished picture of a level. Destroy it when it is no longer needed.
+	public static Texture2D CreateTexture(LevelGame game)
+	{
+		RectInt bounds = game.Bounds;
+		Texture2D texture = new(bounds.width, bounds.height, TextureFormat.RGBA32, false)
 		{
 			filterMode = FilterMode.Point,
 			wrapMode = TextureWrapMode.Clamp
 		};
 		foreach (Vector2Int cell in bounds.allPositionsWithin)
 		{
-			texture.SetPixel(cell.x, cell.y, LevelManager.Instance.game.GetTargetColor(cell));
+			texture.SetPixel(cell.x, cell.y, game.GetTargetColor(cell));
 		}
 		texture.Apply();
-
-		GetComponent<RawImage>().texture = texture;
-		GetComponent<AspectRatioFitter>().aspectRatio = (float)bounds.width / bounds.height;
+		return texture;
 	}
 
 	void OnDestroy()

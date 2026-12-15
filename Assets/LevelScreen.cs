@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
 using TMPro;
@@ -17,6 +18,7 @@ public class LevelScreen : MonoBehaviour
 
 	public Button undoButton;
 	public Button restartButton;
+	public Button levelsButton;
 
 	// Covers the whole screen, so that nothing behind it can be pressed.
 	public GameObject endPanel;
@@ -24,6 +26,7 @@ public class LevelScreen : MonoBehaviour
 	public Button endUndoButton;
 	public Button endRestartButton;
 	public Button endNextButton;
+	public Button endLevelsButton;
 
 	void Start()
 	{
@@ -32,6 +35,8 @@ public class LevelScreen : MonoBehaviour
 		endUndoButton.onClick.AddListener(grid.Undo);
 		endRestartButton.onClick.AddListener(LevelManager.Instance.restart);
 		endNextButton.onClick.AddListener(LevelManager.Instance.next);
+		levelsButton.onClick.AddListener(LevelManager.Instance.showLevels);
+		endLevelsButton.onClick.AddListener(LevelManager.Instance.showLevels);
 
 		symbolsButton.onClick.AddListener(ToggleSymbols);
 		ShowSymbols();
@@ -44,6 +49,12 @@ public class LevelScreen : MonoBehaviour
 	{
 		undoButton.interactable = grid.CanUndo;
 		messageLabel.text = GetMessage(grid.Problem);
+
+		// The back button on Android.
+		if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
+		{
+			LevelManager.Instance.showLevels();
+		}
 	}
 
 	private static string GetMessage(LineProblem problem)

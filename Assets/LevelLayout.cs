@@ -14,6 +14,7 @@ public class LevelLayout : MonoBehaviour
 	public RectTransform cellsLabel;
 	public RectTransform movesLabel;
 	public RectTransform symbolsButton;
+	public RectTransform levelsButton;
 	public RectTransform messageLabel;
 	public RectTransform endBox;
 
@@ -53,6 +54,7 @@ public class LevelLayout : MonoBehaviour
 		Rect left = layout.Left;
 		Rect right = layout.Right;
 		Place(cellsLabel, new Vector2(left.center.x, left.yMax - cellsLabel.rect.height / 2));
+		Place(levelsButton, new Vector2(left.center.x, left.yMin + levelsButton.rect.height / 2));
 		Place(movesLabel, new Vector2(right.center.x, right.yMax - movesLabel.rect.height / 2));
 		Place(symbolsButton, new Vector2(right.center.x, right.yMin + symbolsButton.rect.height / 2));
 

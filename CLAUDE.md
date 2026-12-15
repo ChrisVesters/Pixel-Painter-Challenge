@@ -10,7 +10,7 @@ Strokes are called "moves" in the code and level file. The target image is shown
 
 ## Commands
 
-Normal development happens in the Unity Editor: open `Assets/Scenes/Level.unity` and press Play. There is no lint config, build script or CI.
+Normal development happens in the Unity Editor: open `Assets/Scenes/LevelSelect.unity` (the first scene of a build) or `Assets/Scenes/Level.unity` (plays the first level directly) and press Play. There is no lint config, build script or CI.
 
 The rules have edit mode tests in `Assets/Tests/`; in the Editor they run from the Test Runner window. They also replay the recorded solution of every level, so a level without a working solution fails. Only `Assets/Rules/` can be tested this way: the scripts directly in `Assets/` have no `.asmdef`, so they compile into `Assembly-CSharp`, which test assemblies cannot reference.
 
@@ -36,13 +36,15 @@ Rendering uses the Universal Render Pipeline with the 2D renderer, configured by
 
 - **`Outline`** (rules) is the shape being drawn: which corners are allowed (and otherwise why not, as a `LineProblem`), and which cells the closed shape covers.
 - **`LevelGame`** (rules) is the state of a level: target and current colors, correct cells, moves left, undo and won/lost.
-- **`LevelManager`** is the singleton that loads the current level in `Awake` and owns the `LevelGame`, the selected color and the strokes used so far. The current level is a static index, because restarting and going to the next level reload the scene. Everything else reads `LevelManager.Instance` from `Start` or later, so keep that ordering. Change the game through its `paint` and `undo`, not directly on `LevelGame`, so that the labels update and the `changed` event fires.
+- **`LevelManager`** is the singleton that loads the current level in `Awake` and owns the `LevelGame`, the selected color and the strokes used so far. The current level is a static index, because restarting and going to the next level reload the scene; `LevelManager.Play` sets it and loads the scene. Winning saves the result through `SavedProgress`. Everything else reads `LevelManager.Instance` from `Start` or later, so keep that ordering. Change the game through its `paint` and `undo`, not directly on `LevelGame`, so that the labels update and the `changed` event fires.
 - **`RenderGrid`** (on the Tilemap) draws the grid and turns taps and drags into an `Outline`. It uses the Input System's `Pointer.current`, which covers mouse, pen and touch; the old `Input` class is disabled.
-- **`LevelScreen`** (on the Canvas) handles the undo, restart and symbols buttons, the message about blocked lines and the end panel.
+- **`LevelScreen`** (on the Canvas) handles the undo, restart, symbols and levels buttons, the Android back button, the message about blocked lines and the end panel.
 - **`LevelLayout`** (on the Canvas) places the grid and all UI whenever the screen size or safe area changes, using the areas calculated by `ScreenLayout` (rules). Positions set in the scene are therefore overwritten: change the layout in `ScreenLayout`. It also sets the canvas scale and camera size such that one canvas unit equals one world unit, so do not add a `CanvasScaler`, and keep the camera and the grid outside the Canvas object, where they would be scaled as well.
 - **`CanvasSetup`** instantiates one `Paint` prefab button per level color; **`ColorPicker`** on that prefab sets `LevelManager.currentColor` from the button's image color.
 - **`Symbols`** maps each color to a tile in `Assets/Resources/Symbols/`, by its position in the palette. There must be at least `LevelImporter.MAX_COLORS` of them.
-- **`LevelsWindow`** (editor only, menu **Pixel Painter > Levels**) plays a chosen level, imports a PNG and saves the strokes of a won level as its solution.
+- **`LevelSelect`** (on the Canvas of `LevelSelect.unity`) lists every level with a `LevelButton` from `Assets/Prefabs/`, and places them like `LevelLayout` does, using `LevelSelectLayout` (rules) with the same pixels per unit as the level screen.
+- **`Progress`** (rules) is which levels were completed and in how few strokes, keyed by level name, and which levels are unlocked: the first, and every one after a completed level. **`SavedProgress`** stores it as JSON in `PlayerPrefs`.
+- **`LevelsWindow`** (editor only, menu **Pixel Painter > Levels**) plays a chosen level, imports a PNG, saves the strokes of a won level as its solution and resets the saved progress. Playing from it skips the lock.
 
 Tiles and the `Paint` prefab are loaded by name with `Resources.Load`, so renaming anything in `Assets/Resources/` breaks code without a compile error. The HUD labels and buttons are instead Inspector references stored in `Level.unity`.
 

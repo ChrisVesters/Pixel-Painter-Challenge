@@ -56,7 +56,7 @@ Checked by simulating the drawing and fill rules outside Unity:
 
 *Goal: comfortable to play with a finger.*
 
-- [ ] **Test on a real device early (S).** Only Mac build support is installed; add Android and/or iOS in Unity Hub.
+- [x] **Test on a real device early (S).** Android build support is installed and the game runs on a phone. Android builds use IL2CPP and ARM64, since recent Android versions warn about 32-bit apps.
 - [x] **Responsive layout (M).** Everything fits inside the safe area on phones and tablets, upright and rotated. On wide screens the preview and numbers are next to the grid instead of above it.
 - [x] **Touch drawing (M).** The outline is shown before the finger lifts, the starting corner has its own marker, and a message explains why a line is not allowed. Both tapping corners and dragging lines work.
 - [x] **Show the target picture (S).** A small preview of the finished picture.
@@ -66,7 +66,7 @@ Checked by simulating the drawing and fill rules outside Unity:
 
 ## Phase 5: A game to come back to
 
-- [ ] **Level select and saved progress (M).**
+- [x] **Level select and saved progress (M).** The game starts on a level select screen. Levels unlock in order, show their picture once unlocked and the fewest strokes once completed. Progress is saved per level name, so adding levels keeps it. The Levels window can reset it.
 - [ ] **Stars (M).** Replace the single move limit with three per level. Winning within the tightest limit earns 3 stars, the middle one 2, and the loosest 1; going past the loosest loses, as now. Show during play which stars are still within reach, show the stars earned on the end screen, and save the best result per level. The replay test checks that the recorded solution earns 3 stars. Do this before making more levels, since every level needs the three limits.
 - [ ] **Interactive tutorial (M).** Built into the first levels.
 - [ ] **Look, sound and feedback (L).** Fill animation, completed picture reveal, sound effects, vibration, and settings to turn them off.
@@ -93,5 +93,6 @@ Daily puzzle, player-made levels and sharing, hints based on recorded solutions,
 | What happens when moves run out? | Phase 1 | **Decided:** a panel with "undo" and "restart". |
 | Tap corners or drag? | Phase 4 | **Decided:** both work. Watch which one testers use. |
 | Android, iOS or both first? | Phase 4 | The phone you own; testing is easiest there. |
+| Star limits for the first levels? | Stars | **Decided:** 3 stars at the recorded solution, 2 with one stroke more, 1 with three more. |
 | What are stars used for? | After stars work | Open. Only collect and show them at first. |
 | Free, paid or ads? | Phase 6 | Decide after the fun check. Ads add privacy and consent work. |

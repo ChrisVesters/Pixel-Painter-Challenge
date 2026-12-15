@@ -11,6 +11,9 @@ public class LevelManager : MonoBehaviour
 	// The editor can set this to choose the level to play.
 	public const string EDITOR_LEVEL_KEY = "PixelPainter.Level";
 
+	public const string LEVEL_SCENE = "Level";
+	public const string LEVEL_SELECT_SCENE = "LevelSelect";
+
 	public static LevelManager Instance { get; private set; }
 
 	// Static, such that it is kept when the scene is loaded again.
@@ -92,9 +95,20 @@ public class LevelManager : MonoBehaviour
 		handleChange();
 	}
 
+	public static void Play(int index)
+	{
+		levelIndex = index;
+		SceneManager.LoadScene(LEVEL_SCENE);
+	}
+
 	public void restart()
 	{
 		SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+	}
+
+	public void showLevels()
+	{
+		SceneManager.LoadScene(LEVEL_SELECT_SCENE);
 	}
 
 	public void next()
@@ -105,6 +119,12 @@ public class LevelManager : MonoBehaviour
 
 	private void handleChange()
 	{
+		// A won level can not be undone, so this happens once.
+		if (game.State == LevelState.Won)
+		{
+			SavedProgress.CompleteLevel(levelName, strokes.Count);
+		}
+
 		updateLabels();
 		changed?.Invoke();
 	}
