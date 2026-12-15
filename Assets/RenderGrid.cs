@@ -5,40 +5,63 @@ using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.Tilemaps;
 
-// Draws the grid, and turns clicks on it into an outline.
+// Draws the grid, and turns taps and drags on it into an outline.
+//
+// Every tap adds a corner. Dragging shows the line to the next corner, which is
+// added when the pointer is released. Starting a new outline by dragging adds
+// both ends of the line.
 public class RenderGrid : MonoBehaviour
 {
-	// The grid is scaled to fit in a square of this size, in world units.
-	public const int SIZE = 312;
-
-	private const int Z_LAYER_BORDER = 2;
 	private const int Z_LAYER_FILL = 0;
 	private const int Z_LAYER_HIGHLIGHT = 1;
+	private const int Z_LAYER_BORDER = 2;
+	private const int Z_LAYER_SYMBOL = 3;
+	private const int Z_LAYER_MARKER = 4;
+
+	// How far outside the grid still counts as the nearest cell, in cells.
+	private const float EDGE_TOLERANCE = 0.5f;
 
 	private Tilemap tilemap;
 	private LevelGame game;
-
 	private Outline outline;
-	private Vector2Int? hoverPosition = null;
-	private Color highlightColor;
 
 	private Tile fill;
-	private Tile fillCorner;
+	private Tile startMarker;
+	private Tile cornerMarker;
+	private Tile lineMarker;
+	private Tile blockedMarker;
+
+	private bool showSymbols;
+
+	// Where the pointer was pressed. Null if it is not pressed.
+	private Vector2Int? pressedCell = null;
+	private bool startedOutline;
+
+	// What was drawn last, to only draw the outline again when it changes.
+	private Vector2Int? drawnPointer = null;
+	private Color drawnColor;
+	private bool outlineChanged = false;
+	private readonly List<Vector2Int> drawnCells = new();
 
 	public bool CanUndo => !outline.IsEmpty || game.CanUndo;
+
+	// Why the line that was last drawn is not allowed.
+	public LineProblem Problem { get; private set; } = LineProblem.None;
 
 	void Awake()
 	{
 		tilemap = GetComponent<Tilemap>();
 		fill = Resources.Load<Tile>("Fill");
-		fillCorner = Resources.Load<Tile>("Fill Corner");
+		startMarker = Resources.Load<Tile>("Markers/Start");
+		cornerMarker = Resources.Load<Tile>("Markers/Corner");
+		lineMarker = Resources.Load<Tile>("Markers/Line");
+		blockedMarker = Resources.Load<Tile>("Markers/Blocked");
 	}
 
 	void Start()
 	{
 		game = LevelManager.Instance.game;
 		outline = new Outline(game.Bounds);
-		FitGrid();
 
 		Tile border = Resources.Load<Tile>("Border");
 		foreach (Vector2Int cell in game.Bounds.allPositionsWithin)
@@ -46,24 +69,36 @@ public class RenderGrid : MonoBehaviour
 			SetTile(cell, Z_LAYER_BORDER, border, game.GetTargetColor(cell));
 			SetTile(cell, Z_LAYER_FILL, fill, game.GetColor(cell));
 		}
+		DrawSymbols();
 
 		LevelManager.Instance.changed += DrawColors;
 	}
 
-	// Scales the grid to the available size, and centers it.
-	private void FitGrid()
+	// Scales the grid to fit in the area, and centers it.
+	public void Place(Rect area)
 	{
-		Vector2 size = game.Bounds.size;
-		float cellSize = SIZE / Mathf.Max(size.x, size.y);
+		Vector2 size = LevelManager.Instance.game.Bounds.size;
+		float cellSize = Mathf.Min(area.width / size.x, area.height / size.y);
 
 		Transform gridTransform = tilemap.layoutGrid.transform;
 		gridTransform.localScale = new Vector3(cellSize, cellSize, 1);
-		gridTransform.position = -size * cellSize / 2;
+		gridTransform.position = area.center - size * cellSize / 2;
+	}
+
+	// Shows the color that each incorrect cell needs as a symbol.
+	public void ShowSymbols(bool show)
+	{
+		showSymbols = show;
+		if (game != null)
+		{
+			DrawSymbols();
+		}
 	}
 
 	// Discards the outline in progress, or undoes the last stroke if there is none.
 	public void Undo()
 	{
+		Problem = LineProblem.None;
 		if (!outline.IsEmpty)
 		{
 			CancelOutline();
@@ -76,48 +111,76 @@ public class RenderGrid : MonoBehaviour
 
 	void Update()
 	{
-		if (game.State != LevelState.Playing)
-		{
-			return;
-		}
-
 		// The mouse, pen or touchscreen that was used last.
 		Pointer pointer = Pointer.current;
-		if (pointer == null)
+		if (game.State != LevelState.Playing || pointer == null)
 		{
+			pressedCell = null;
+			DrawOutline(null);
 			return;
 		}
 
-		Vector2 pointerPos = pointer.position.ReadValue();
-		Vector3 worldPos = Camera.main.ScreenToWorldPoint(pointerPos);
-		Vector2Int cellPos = (Vector2Int)tilemap.WorldToCell(worldPos);
+		Vector2 pointerPosition = pointer.position.ReadValue();
+		Vector2Int cell = GetCell(pointerPosition);
 
-		if (highlightColor != LevelManager.Instance.currentColor)
+		// A quick tap can be pressed and released in the same frame.
+		if (pointer.press.wasReleasedThisFrame && pressedCell.HasValue)
 		{
-			RecolorHighlight();
+			Release(cell);
+		}
+		if (pointer.press.wasPressedThisFrame && game.State == LevelState.Playing && !IsOverUI(pointerPosition))
+		{
+			Press(cell);
+		}
+		if (pointer.press.wasReleasedThisFrame && pressedCell.HasValue && !pointer.press.isPressed)
+		{
+			Release(cell);
 		}
 
-		if (pointer.press.wasReleasedThisFrame && !IsOverUI(pointerPos))
+		if (pressedCell.HasValue)
 		{
-			hoverPosition = null;
-			HandleClick(cellPos);
+			Problem = FindProblem(cell);
 		}
 
-		if (!outline.IsEmpty)
+		// A finger that is not on the screen does not point at anything.
+		bool isPointing = pressedCell.HasValue || pointer is not Touchscreen;
+		DrawOutline(isPointing ? cell : null);
+	}
+
+	private void Press(Vector2Int cell)
+	{
+		pressedCell = cell;
+		startedOutline = outline.IsEmpty && outline.CanAdd(cell);
+		if (startedOutline)
 		{
-			UpdateHover(cellPos);
+			outline.Add(cell);
+			outlineChanged = true;
 		}
 	}
 
-	private void HandleClick(Vector2Int cell)
+	private void Release(Vector2Int cell)
 	{
+		bool isTap = cell == pressedCell;
+		pressedCell = null;
+		Problem = FindProblem(cell);
+
+		// Even if no corner is added, the marker of a blocked line has to go.
+		outlineChanged = true;
+
 		if (!game.Bounds.Contains(cell))
 		{
-			CancelOutline();
+			// Only cancel on purpose, and not when a drag ends outside the grid.
+			if (isTap)
+			{
+				CancelOutline();
+			}
 		}
 		else if (!outline.IsEmpty && outline.Last == cell)
 		{
-			RemoveLastCorner();
+			if (isTap && !startedOutline)
+			{
+				outline.RemoveLast();
+			}
 		}
 		else if (outline.IsClosedBy(cell))
 		{
@@ -127,28 +190,39 @@ public class RenderGrid : MonoBehaviour
 		else if (outline.CanAdd(cell))
 		{
 			outline.Add(cell);
-			Highlight(cell, fillCorner);
 		}
 	}
 
-	// Shows the line that would be added by clicking on the cell.
-	private void UpdateHover(Vector2Int cell)
+	private LineProblem FindProblem(Vector2Int cell)
 	{
-		if (hoverPosition.HasValue && outline.CanAdd(hoverPosition.Value))
+		// No line is being drawn in these cases.
+		if (outline.IsEmpty || cell == outline.Last || !game.Bounds.Contains(cell))
 		{
-			ClearHighlight(outline.Last, hoverPosition.Value);
+			return LineProblem.None;
 		}
 
-		if (outline.CanAdd(cell))
+		return outline.GetProblem(cell);
+	}
+
+	// Just outside the grid counts as the nearest cell, because it is easy to
+	// miss the cells along the edge with a finger.
+	private Vector2Int GetCell(Vector2 screenPosition)
+	{
+		Vector2 position = tilemap.WorldToLocal(Camera.main.ScreenToWorldPoint(screenPosition));
+		Vector2Int cell = Vector2Int.FloorToInt(position);
+
+		Vector2 size = game.Bounds.size;
+		if (position.x >= -EDGE_TOLERANCE && position.x < size.x + EDGE_TOLERANCE
+			&& position.y >= -EDGE_TOLERANCE && position.y < size.y + EDGE_TOLERANCE)
 		{
-			Highlight(outline.Last, cell);
+			cell.Clamp(game.Bounds.min, game.Bounds.max - Vector2Int.one);
 		}
 
-		hoverPosition = cell;
+		return cell;
 	}
 
 	// Raycasts instead of using IsPointerOverGameObject, as that is not reliable
-	// when a touch ends.
+	// for touches.
 	private bool IsOverUI(Vector2 screenPosition)
 	{
 		PointerEventData eventData = new(EventSystem.current) { position = screenPosition };
@@ -157,81 +231,79 @@ public class RenderGrid : MonoBehaviour
 		return results.Count > 0;
 	}
 
-	private void RemoveLastCorner()
-	{
-		Vector2Int corner = outline.Last;
-		ClearHighlight(corner);
-		if (outline.Corners.Count > 1)
-		{
-			ClearHighlight(outline.Corners[outline.Corners.Count - 2], corner);
-		}
-
-		outline.RemoveLast();
-	}
-
 	private void CancelOutline()
 	{
-		foreach (Vector2Int cell in game.Bounds.allPositionsWithin)
-		{
-			ClearHighlight(cell);
-		}
-
 		outline.Clear();
-		hoverPosition = null;
+		outlineChanged = true;
 	}
 
-	private void Highlight(Vector2Int cell, Tile tile)
-	{
-		SetTile(cell, Z_LAYER_HIGHLIGHT, tile, GetHighlightColor());
-	}
-
-	private void Highlight(Vector2Int start, Vector2Int end)
-	{
-		foreach (Vector2Int cell in Outline.GetLine(start, end))
-		{
-			// Keep the tile that marks the starting point.
-			if (cell != outline.First)
-			{
-				Highlight(cell, fill);
-			}
-		}
-	}
-
-	// Keeps an outline in progress in sync with the selected color.
-	private void RecolorHighlight()
-	{
-		highlightColor = LevelManager.Instance.currentColor;
-		foreach (Vector2Int cell in game.Bounds.allPositionsWithin)
-		{
-			Vector3Int position = new(cell.x, cell.y, Z_LAYER_HIGHLIGHT);
-			if (tilemap.HasTile(position))
-			{
-				tilemap.SetColor(position, GetHighlightColor());
-			}
-		}
-	}
-
-	private Color GetHighlightColor()
+	// Draws the outline in progress, with the line that would be added by
+	// releasing the pointer.
+	private void DrawOutline(Vector2Int? pointer)
 	{
 		Color color = LevelManager.Instance.currentColor;
-		return new Color(color.r, color.g, color.b, 0.5f);
+		if (!outlineChanged && pointer == drawnPointer && color == drawnColor)
+		{
+			return;
+		}
+		outlineChanged = false;
+		drawnPointer = pointer;
+		drawnColor = color;
+
+		foreach (Vector2Int cell in drawnCells)
+		{
+			tilemap.SetTile(new Vector3Int(cell.x, cell.y, Z_LAYER_HIGHLIGHT), null);
+			tilemap.SetTile(new Vector3Int(cell.x, cell.y, Z_LAYER_MARKER), null);
+			DrawSymbol(cell);
+		}
+		drawnCells.Clear();
+
+		if (outline.IsEmpty)
+		{
+			return;
+		}
+
+		for (int index = 1; index < outline.Corners.Count; ++index)
+		{
+			DrawLine(outline.Corners[index - 1], outline.Corners[index]);
+		}
+		if (pointer.HasValue && outline.CanAdd(pointer.Value))
+		{
+			DrawLine(outline.Last, pointer.Value);
+		}
+
+		foreach (Vector2Int corner in outline.Corners)
+		{
+			DrawOutlineCell(corner, cornerMarker);
+		}
+		DrawOutlineCell(outline.First, startMarker);
+
+		if (pressedCell.HasValue && pointer.HasValue && Problem != LineProblem.None)
+		{
+			DrawMarker(pointer.Value, blockedMarker);
+		}
 	}
 
-	private void ClearHighlight(Vector2Int cell)
-	{
-		tilemap.SetTile(new Vector3Int(cell.x, cell.y, Z_LAYER_HIGHLIGHT), null);
-	}
-
-	private void ClearHighlight(Vector2Int start, Vector2Int end)
+	private void DrawLine(Vector2Int start, Vector2Int end)
 	{
 		foreach (Vector2Int cell in Outline.GetLine(start, end))
 		{
-			// Keep the tile that marks the starting point.
-			if (cell != outline.First)
-			{
-				ClearHighlight(cell);
-			}
+			DrawOutlineCell(cell, lineMarker);
 		}
+	}
+
+	private void DrawOutlineCell(Vector2Int cell, Tile marker)
+	{
+		SetTile(cell, Z_LAYER_HIGHLIGHT, fill, new Color(drawnColor.r, drawnColor.g, drawnColor.b, 0.5f));
+		DrawMarker(cell, marker);
+	}
+
+	private void DrawMarker(Vector2Int cell, Tile marker)
+	{
+		drawnCells.Add(cell);
+		SetTile(cell, Z_LAYER_MARKER, marker, Color.white);
+		// The marker is hard to see on top of a symbol.
+		tilemap.SetTile(new Vector3Int(cell.x, cell.y, Z_LAYER_SYMBOL), null);
 	}
 
 	private void DrawColors()
@@ -239,6 +311,31 @@ public class RenderGrid : MonoBehaviour
 		foreach (Vector2Int cell in game.Bounds.allPositionsWithin)
 		{
 			tilemap.SetColor(new Vector3Int(cell.x, cell.y, Z_LAYER_FILL), game.GetColor(cell));
+		}
+		DrawSymbols();
+	}
+
+	private void DrawSymbols()
+	{
+		foreach (Vector2Int cell in game.Bounds.allPositionsWithin)
+		{
+			DrawSymbol(cell);
+		}
+		// Hides the symbols below the outline again.
+		outlineChanged = true;
+	}
+
+	private void DrawSymbol(Vector2Int cell)
+	{
+		Color color = game.GetColor(cell);
+		Color target = game.GetTargetColor(cell);
+		if (showSymbols && color != target)
+		{
+			SetTile(cell, Z_LAYER_SYMBOL, Symbols.GetTile(target), Symbols.GetContrast(color));
+		}
+		else
+		{
+			tilemap.SetTile(new Vector3Int(cell.x, cell.y, Z_LAYER_SYMBOL), null);
 		}
 	}
 

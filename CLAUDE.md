@@ -30,29 +30,31 @@ UNITY=/Applications/Unity/Hub/Editor/6000.7.0f1/Unity.app/Contents/MacOS/Unity
 
 ## Architecture
 
-`Assets/Rules/` contains the game rules as plain C# classes in their own assembly, without scenes or `MonoBehaviour`s. The scripts directly in `Assets/` connect them to Unity. `Assets/TextMesh Pro/` is imported vendor content.
+`Assets/Rules/` contains the game rules and the screen layout calculation as plain C# classes in their own assembly, without scenes or `MonoBehaviour`s. The scripts directly in `Assets/` connect them to Unity. `Assets/TextMesh Pro/` is imported vendor content.
 
 Rendering uses the Universal Render Pipeline with the 2D renderer, configured by `Assets/Settings/URP.asset` and `Renderer2D.asset`. Custom shaders and materials must be URP-compatible.
 
-- **`Outline`** (rules) is the shape being drawn: which corners are allowed, and which cells the closed shape covers.
+- **`Outline`** (rules) is the shape being drawn: which corners are allowed (and otherwise why not, as a `LineProblem`), and which cells the closed shape covers.
 - **`LevelGame`** (rules) is the state of a level: target and current colors, correct cells, moves left, undo and won/lost.
 - **`LevelManager`** is the singleton that loads the current level in `Awake` and owns the `LevelGame`, the selected color and the strokes used so far. The current level is a static index, because restarting and going to the next level reload the scene. Everything else reads `LevelManager.Instance` from `Start` or later, so keep that ordering. Change the game through its `paint` and `undo`, not directly on `LevelGame`, so that the labels update and the `changed` event fires.
-- **`RenderGrid`** (on the Tilemap) draws the grid and turns clicks into an `Outline`. It uses the Input System's `Pointer.current`, which covers mouse, pen and touch; the old `Input` class is disabled.
-- **`LevelScreen`** (on the Canvas) handles the undo and restart buttons and the end panel.
-- **`CanvasSetup`** instantiates one `Paint` prefab button per level color; **`ColorPicker`** on that prefab sets `LevelManager.currentColor` from the button's image color. The canvas scales with screen height to a reference height of 510, twice the camera's orthographic size of 255, so one canvas unit equals one world unit and the UI lines up with the grid. Change the two together, and keep the camera and the grid outside the Canvas object: inside it they would be scaled as well.
+- **`RenderGrid`** (on the Tilemap) draws the grid and turns taps and drags into an `Outline`. It uses the Input System's `Pointer.current`, which covers mouse, pen and touch; the old `Input` class is disabled.
+- **`LevelScreen`** (on the Canvas) handles the undo, restart and symbols buttons, the message about blocked lines and the end panel.
+- **`LevelLayout`** (on the Canvas) places the grid and all UI whenever the screen size or safe area changes, using the areas calculated by `ScreenLayout` (rules). Positions set in the scene are therefore overwritten: change the layout in `ScreenLayout`. It also sets the canvas scale and camera size such that one canvas unit equals one world unit, so do not add a `CanvasScaler`, and keep the camera and the grid outside the Canvas object, where they would be scaled as well.
+- **`CanvasSetup`** instantiates one `Paint` prefab button per level color; **`ColorPicker`** on that prefab sets `LevelManager.currentColor` from the button's image color.
+- **`Symbols`** maps each color to a tile in `Assets/Resources/Symbols/`, by its position in the palette. There must be at least `LevelImporter.MAX_COLORS` of them.
 - **`LevelsWindow`** (editor only, menu **Pixel Painter > Levels**) plays a chosen level, imports a PNG and saves the strokes of a won level as its solution.
 
 Tiles and the `Paint` prefab are loaded by name with `Resources.Load`, so renaming anything in `Assets/Resources/` breaks code without a compile error. The HUD labels and buttons are instead Inspector references stored in `Level.unity`.
 
 ### Grid and tilemap conventions
 
-- Cell (0, 0) is the bottom left, and `LevelGame.Bounds` is the size of the level. `RenderGrid` scales and centers the grid, so that every level fits in the same `RenderGrid.SIZE` square between the buttons.
-- One Tilemap holds three layers separated by tile Z: 0 = painted fill, 1 = in-progress highlight, 2 = border, tinted with the cell's target color.
+- Cell (0, 0) is the bottom left, and `LevelGame.Bounds` is the size of the level. `RenderGrid.Place` scales and centers the grid, so that every level fits in the same square.
+- One Tilemap holds five layers separated by tile Z: 0 = painted fill, 1 = in-progress highlight, 2 = border, tinted with the cell's target color, 3 = symbol of the target color (if turned on and the cell is not correct yet), 4 = markers of the outline in progress.
 - `SetColor` only takes effect after `SetTileFlags(pos, TileFlags.None)`, and flags must be cleared again whenever a tile is set.
 
 ### Drawing and filling
 
-Lines must be horizontal, vertical or exactly 45° and may not cross earlier ones. Clicking the last corner removes it, clicking off-grid cancels the outline, and clicking the first corner closes the shape, fills it and uses a move.
+Lines must be horizontal, vertical or exactly 45° and may not cross earlier ones. Tapping adds a corner, and dragging shows the line and adds it on release. Tapping the last corner removes it, tapping off-grid cancels the outline, and ending on the first corner closes the shape, fills it and uses a move. Up to half a cell outside the grid counts as the nearest cell.
 
 `Outline.GetShape` fills row by row, flipping between outside and inside at each edge. Corners and horizontal edges are special-cased by comparing the vertical direction of the neighbouring lines. `OutlineTests` checks it against an independent method on random shapes.
 

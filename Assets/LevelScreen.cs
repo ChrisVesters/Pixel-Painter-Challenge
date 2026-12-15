@@ -3,10 +3,17 @@ using UnityEngine.UI;
 
 using TMPro;
 
-// The buttons above the grid, and the panel that is shown when the level is over.
+// The buttons and messages around the grid, and the panel that is shown when the level is over.
 public class LevelScreen : MonoBehaviour
 {
+	private const string SYMBOLS_KEY = "ShowSymbols";
+
 	public RenderGrid grid;
+	public CanvasSetup paintButtons;
+
+	public TextMeshProUGUI messageLabel;
+	public Button symbolsButton;
+	public TextMeshProUGUI symbolsLabel;
 
 	public Button undoButton;
 	public Button restartButton;
@@ -26,6 +33,9 @@ public class LevelScreen : MonoBehaviour
 		endRestartButton.onClick.AddListener(LevelManager.Instance.restart);
 		endNextButton.onClick.AddListener(LevelManager.Instance.next);
 
+		symbolsButton.onClick.AddListener(ToggleSymbols);
+		ShowSymbols();
+
 		LevelManager.Instance.changed += ShowState;
 		ShowState();
 	}
@@ -33,6 +43,33 @@ public class LevelScreen : MonoBehaviour
 	void Update()
 	{
 		undoButton.interactable = grid.CanUndo;
+		messageLabel.text = GetMessage(grid.Problem);
+	}
+
+	private static string GetMessage(LineProblem problem)
+	{
+		return problem switch
+		{
+			LineProblem.WrongAngle => "Only straight lines and exact diagonals",
+			LineProblem.Crossing => "Lines can't cross or touch each other",
+			LineProblem.TooFewCorners => "A shape needs at least 3 corners",
+			_ => ""
+		};
+	}
+
+	private void ToggleSymbols()
+	{
+		PlayerPrefs.SetInt(SYMBOLS_KEY, PlayerPrefs.GetInt(SYMBOLS_KEY) == 0 ? 1 : 0);
+		PlayerPrefs.Save();
+		ShowSymbols();
+	}
+
+	private void ShowSymbols()
+	{
+		bool show = PlayerPrefs.GetInt(SYMBOLS_KEY) != 0;
+		symbolsLabel.text = show ? "Symbols: on" : "Symbols: off";
+		grid.ShowSymbols(show);
+		paintButtons.ShowSymbols(show);
 	}
 
 	private void ShowState()

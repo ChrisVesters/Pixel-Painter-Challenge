@@ -49,6 +49,21 @@ public class OutlineTests
 		Assert.IsFalse(outline.CanAdd(new(0, 1)));
 	}
 
+	[TestCase(6, 0, LineProblem.OutsideGrid)]
+	[TestCase(3, 1, LineProblem.WrongAngle)]
+	[TestCase(2, 0, LineProblem.Crossing)]
+	[TestCase(2, 1, LineProblem.None)]
+	public void ExplainsWhyALineIsNotAllowed(int x, int y, LineProblem problem)
+	{
+		Assert.AreEqual(problem, Create((0, 0), (4, 0), (4, 3), (2, 3)).GetProblem(new(x, y)));
+	}
+
+	[Test]
+	public void CanNotCloseWithTwoCorners()
+	{
+		Assert.AreEqual(LineProblem.TooFewCorners, Create((0, 0), (2, 0)).GetProblem(new(0, 0)));
+	}
+
 	[Test]
 	public void LineCanContinueButNotGoBack()
 	{

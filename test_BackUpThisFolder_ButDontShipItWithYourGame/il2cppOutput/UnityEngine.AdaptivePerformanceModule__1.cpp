@@ -1,0 +1,10803 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+template <typename T1>
+struct VirtualActionInvoker1
+{
+	typedef void (*Action)(void*,T1,const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj,p1,invokeData.method);
+	}
+};
+template <typename R>
+struct VirtualFuncInvoker0
+{
+	typedef R (*Func)(void*,const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+template <typename R>
+struct InterfaceFuncInvoker0
+{
+	typedef R (*Func)(void*,const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		return ((Func)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+
+struct Action_1_tA4197210FBE1AD91692443661F377E18EEFA54D8;
+struct AdaptivePerformanceSubsystemBase_3_t293E823C3F3068E541C187D465B11F5A60FA60A5;
+struct AdaptivePerformanceSubsystemBase_3_t72630ABC22A5F17F8CB3F134ACD6F89586B50414;
+struct Dictionary_2_t793B15C441706EF66CC58413880331A4E0CDD391;
+struct Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588;
+struct Dictionary_2_tCD338C4E1E9BBEAA7D674C1E218F9A2E75220C33;
+struct Dictionary_2_t6978F195DDCFA42BEC613889AFF416866FD77091;
+struct IEnumerable_1_t2A9D32FB09EDD2C33873857196180746AB166868;
+struct IEnumerable_1_t6D5FFB1B4A97F30426C5D394135AD0D2FAEAE680;
+struct IEqualityComparer_1_tAE94C8F24AD5B94D4EE85CA9FC59E3409D41CAF7;
+struct KeyCollection_tCC15D033281A6593E2488FAF5B205812A152AC03;
+struct List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC;
+struct List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF;
+struct List_1_t4B77DB8D00EC6CC4705EB5F2FCC506472734EA72;
+struct List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E;
+struct List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A;
+struct List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD;
+struct List_1_t9F332D641E8E4319CEDDC8AD6A6DF3A70711A54B;
+struct List_1_t374CA8A43B38152B4CC79E9E52A044299F9315AC;
+struct Predicate_1_tBF7EBA5C2A3E42224A083F9EBC1E9B19E6708EC6;
+struct Predicate_1_t586817D6627D147076FFDCC73DA7BEC23132FA88;
+struct ReadOnlyCollection_1_tB676B56941BDFC6F22F7185277B8157E59BBA431;
+struct SubsystemDescriptorWithProvider_2_t0ED3136D58032F3B2C26ABE5BEBCA17BEBEB16B2;
+struct SubsystemDescriptorWithProvider_2_tD8D6748CEFF0FE1135CA618FA61280DD72FF8551;
+struct SubsystemProvider_1_t23B1212EE93CDE7A93AC42422CEE3D03362A28A9;
+struct SubsystemProvider_1_t641BED64BFF36E7E7DEF0A4FAF033BEACEDCB21C;
+struct SubsystemWithProvider_3_t6D46FA89F0C5C3D13496BD54E4F94F94859596BB;
+struct SubsystemWithProvider_3_tDDCFC3734A3F5FC59E253F00C18C173C1B147158;
+struct ValueCollection_tCE6BD704B9571C131E2D8C8CED569DDEC4AE042B;
+struct EntryU5BU5D_tEA0133B78B9FF7045128C508FA50247E525A94D6;
+struct AdaptivePerformanceScalerU5BU5D_t181BE3C2F3E215A6A231F7A1AD1848E855CE10EA;
+struct AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94;
+struct AdaptivePerformanceScalerSettingsBaseU5BU5D_tA911B9EF270F3CA647790355E98392E11485AD1A;
+struct AdaptivePerformanceSubsystemDescriptorU5BU5D_tC584C437EC93BD71F209BAE2C219E6C5912F4553;
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct EnergyUsageReadingU5BU5D_t7125133CE7BA6A8F9173BBAABFA308D51B48EADC;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+struct PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7;
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB;
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979;
+struct __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC;
+struct ScalerInfoU5BU5D_tC62907338606ECF986A95B2B855E9CE4DA80A6D0;
+struct AdaptiveBatching_t91D68D72507355B09AF2276287A900299F644F87;
+struct AdaptiveDecals_t3BFA21F4EFC0275B6D40073E35F646C90AFB4F50;
+struct AdaptiveFramerate_tDA14BBA077CA19614B18F972A4BC1299FABD4973;
+struct AdaptiveLOD_tB3A713DA86ABE8E2764970B1F4C1D4E1270127BC;
+struct AdaptiveLayerCulling_t03DF0515F8F69D5FA9D089E93990A1CAC5BC279F;
+struct AdaptiveLut_t78034C927C75792040B9184C56B5FF813238A8E4;
+struct AdaptiveMSAA_tFBB856D6DEAD863316874FC1505738155C8514E5;
+struct AdaptiveOnDemandRendering_tD0E4AD7804921AE9C7A0ECD5CC2548A556794AB6;
+struct AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801;
+struct AdaptivePerformanceIdleTimeTracker_t2E2393CF451E3AF917619AC6595686A3AA5F0339;
+struct AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D;
+struct AdaptivePerformanceIndexerSettings_t23D2D645298FDEC410FC3F0D64198581FD2BC2BA;
+struct AdaptivePerformanceNormalModeProvider_t55274D342AA2919B5F48F80C882E83C97CDF4259;
+struct AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA;
+struct AdaptivePerformanceScalerEfficiencyTracker_tB1DFCD530535E6AB703A0EACC5E7157CDCD65005;
+struct AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6;
+struct AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12;
+struct AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C;
+struct AdaptivePerformanceSubsystem_tBE818A622D29C1A560C740447BA4F0D7343B5214;
+struct AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16;
+struct AdaptivePhysics_tCC934AD0DCBDC97FD8F3F8FE023EC980F97A42D2;
+struct AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59;
+struct AdaptiveShadowCascade_tDCD7C26DEA832319B498A202D77C2EB71A05B641;
+struct AdaptiveShadowDistance_t8E6CB0E8E837194CB156EEDF6727FCBC5FC797E8;
+struct AdaptiveShadowQuality_tBC8711C5BD80B0D6B58C217EEC3DAA4461CAB06E;
+struct AdaptiveShadowmapResolution_t30D2D2953CF2CF5C898298D8C2927F352A6F06AE;
+struct AdaptiveSorting_t0402641C65DB6390641D6053FEC6BAC5670787E9;
+struct AdaptiveTransparency_tBE9252AF20FDA3FC53FFEC377B4FB02DC14B7E1E;
+struct AdaptiveViewDistance_t493B1D04FB6A098A7DF9B0C9AB2FA2A12630CD0D;
+struct BasicAdaptivePerformanceSubsystem_t4A078575FEAD3F7D4530468B087BB18C9A468664;
+struct Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235;
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184;
+struct DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B;
+struct IAdaptivePerformance_t4F4FD4EFC18BAE882FBF5AD3FE705980F568C652;
+struct IAdaptivePerformanceModeProvider_tA76476580C83141CCD32CEF0ED4969541E9D6BBB;
+struct IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A;
+struct IApplicationLifecycle_tE4A6629F5CE872BC1DE34AB00522E212F66214A3;
+struct IDevicePerformanceLevelControl_tFD3F70587A17ABE0DCCBDA1F3A1D63224B03C85A;
+struct IEnergyUsageProvider_t923B62850D4B2341BABAF3FEA794B1F3326DABAC;
+struct LifecycleEventHandler_t378AC9CBB22ED80040A9A2CF28178F50F694D60B;
+struct MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553;
+struct MethodInfo_t;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+struct PerformanceStateTracker_t32C9AEFF7E571F7EBFFC00BFEA7746B990BED297;
+struct PropertyInfo_t;
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A;
+struct String_t;
+struct SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5;
+struct SubsystemProvider_tE1865B8FE698C81A59AED35E0E536BD53F402455;
+struct ThermalStateTracker_tDBBED51F6DC8D9DB568A897113C6646DA9D20584;
+struct Type_t;
+struct UtilizationStateTracker_tC112A32C28B3733C9B1DCB39EEB8F5556117BF1B;
+struct Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25;
+struct U3CU3Ec__DisplayClass17_0_tEAEABB03B840175A22DC646E97BDBE4C30527D41;
+struct PerModeScalerSettings_t3551C62BC43BA7657909BB9B165C7F742D4C70EE;
+struct SharedScalerState_tDCC30D6639928B6CC0673EC6F884A783E117B7B1;
+struct APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B;
+struct BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D;
+struct CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD;
+struct U3CU3Ec__DisplayClass55_0_t91E074D8E138B9598485EFFDCC2ACD069C25948B;
+
+IL2CPP_EXTERN_C RuntimeClass* APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AdaptivePerformanceNormalModeProvider_t55274D342AA2919B5F48F80C882E83C97CDF4259_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IAdaptivePerformance_t4F4FD4EFC18BAE882FBF5AD3FE705980F568C652_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IEnergyUsageProvider_t923B62850D4B2341BABAF3FEA794B1F3326DABAC_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Predicate_1_tBF7EBA5C2A3E42224A083F9EBC1E9B19E6708EC6_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* QualitySettings_tDBD713439F753EF95C66BCCF809E3491BB5D1429_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SubsystemDescriptorStore_tEF3761B84B8C25EA4B93F94A487551820B268250_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SubsystemManager_t9A7261E4D0B53B996F04B8707D8E1C33AB65E824_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Type_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec__DisplayClass55_0_t91E074D8E138B9598485EFFDCC2ACD069C25948B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA____U3CproviderTypeU3Ek__BackingField_FieldInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral03D5C271551A28BF44745629A92B7E0E74585419;
+IL2CPP_EXTERN_C String_t* _stringLiteral0D6D01F990FD92ECA780E51008830C79F8745021;
+IL2CPP_EXTERN_C String_t* _stringLiteral0D93ED636075E623081409150A223B81D62A0BC4;
+IL2CPP_EXTERN_C String_t* _stringLiteral122E41983F0C4CFCBA2EE2B86D73EAEDE17F1445;
+IL2CPP_EXTERN_C String_t* _stringLiteral12CA6ADDAD9731A641A05ADAD44E83BB50DC5037;
+IL2CPP_EXTERN_C String_t* _stringLiteral1572A4AA832F8112E4814205C788C8E5BB2729D8;
+IL2CPP_EXTERN_C String_t* _stringLiteral1B1889DD957D0331955CF5DFFDA9DCE2E54A3201;
+IL2CPP_EXTERN_C String_t* _stringLiteral1DC94ED97382AEFF5C88A0CFEA74BDE5DB7BF60E;
+IL2CPP_EXTERN_C String_t* _stringLiteral1E474CD1F681E537673C56EFB7D004175C5FF6E9;
+IL2CPP_EXTERN_C String_t* _stringLiteral27E409BCA45BC69D062A10A274FA831B3E4218A3;
+IL2CPP_EXTERN_C String_t* _stringLiteral28B2EC9221E65E4CB6689FE3F302D330C507CBF9;
+IL2CPP_EXTERN_C String_t* _stringLiteral38331D8DFC0BF56A86787B976D6E401183BFD8C9;
+IL2CPP_EXTERN_C String_t* _stringLiteral389748DB93AE40EE556525621937B04870D49935;
+IL2CPP_EXTERN_C String_t* _stringLiteral391ABBEA97397F56825F51B32390FAE173FDA5B9;
+IL2CPP_EXTERN_C String_t* _stringLiteral4CB97CA155405AB24C1707844F9E91B8745C3E8F;
+IL2CPP_EXTERN_C String_t* _stringLiteral4D192DF0E52FE6CD116F149A60CD2174CE44BDF7;
+IL2CPP_EXTERN_C String_t* _stringLiteral4EB466CE846990B544F0A3B4B4CA468A7FFB00E6;
+IL2CPP_EXTERN_C String_t* _stringLiteral519758FC878CDCCEC4DD92E909BF09066D34E36D;
+IL2CPP_EXTERN_C String_t* _stringLiteral532C5C172A5DC89F3BEFDA1009C5E892ADDCDCE2;
+IL2CPP_EXTERN_C String_t* _stringLiteral557526280584B92B2F8B37E4D9475AAAB26C4710;
+IL2CPP_EXTERN_C String_t* _stringLiteral6A2C5A37B65D5C0EE5D4A4D278D7C3E41B679FE1;
+IL2CPP_EXTERN_C String_t* _stringLiteral6C56FB9F4031E0297F0291EB77E21921835BBF20;
+IL2CPP_EXTERN_C String_t* _stringLiteral711CD86ED4432DF0220A669CFAC925F9949D5C48;
+IL2CPP_EXTERN_C String_t* _stringLiteral72028A36447AF378ACA48B17DE072331555F2935;
+IL2CPP_EXTERN_C String_t* _stringLiteral7935481BD4850BC25D09698F83FF4579D79AF6CA;
+IL2CPP_EXTERN_C String_t* _stringLiteral7AB9D6672FA1F03F20A0833387CBDDE652037151;
+IL2CPP_EXTERN_C String_t* _stringLiteral7FC0B6F87B4601A029AA190A804BF1682C62A6B1;
+IL2CPP_EXTERN_C String_t* _stringLiteral853A9F890B7A62103E2DA4D88598550FEF14A96C;
+IL2CPP_EXTERN_C String_t* _stringLiteral8ADC1761F734FD5D3BA96BD72147C8FD0451F36E;
+IL2CPP_EXTERN_C String_t* _stringLiteral8F75ECDB116DCBBF6FC5A38C92B230BE664085FE;
+IL2CPP_EXTERN_C String_t* _stringLiteral9AECD6CD6D1D6C84754C8902A40C0FC3258E83A8;
+IL2CPP_EXTERN_C String_t* _stringLiteral9DE6D4768EA039BD98423DCFF6932448B95053AB;
+IL2CPP_EXTERN_C String_t* _stringLiteral9F6AF448E9DB3F49DD37C104CD1F1EC2F058FA4E;
+IL2CPP_EXTERN_C String_t* _stringLiteralA0A68774524BF20386F5F54775D1259D1ACF4CDF;
+IL2CPP_EXTERN_C String_t* _stringLiteralA249F54969690BDE5588E358FF3B98C56E89D6BE;
+IL2CPP_EXTERN_C String_t* _stringLiteralA41560538B6207B3B2C6A5CBFD4304C7640B9486;
+IL2CPP_EXTERN_C String_t* _stringLiteralB1B44040563153ADF830CFA2665FFA747B601B88;
+IL2CPP_EXTERN_C String_t* _stringLiteralB2F63526DF042A4D590522118358CCE1C96BC5CB;
+IL2CPP_EXTERN_C String_t* _stringLiteralB515A7A911E4D87B68A1F38E143F11C5767452B5;
+IL2CPP_EXTERN_C String_t* _stringLiteralB9224F1101469CE6402B33995DE063ACE95B27C5;
+IL2CPP_EXTERN_C String_t* _stringLiteralB9B2EA25C689DE0BEF7B355F9319DD2AFB6F6E87;
+IL2CPP_EXTERN_C String_t* _stringLiteralBC842E98B3298FC326FB5B7C4F396E36AB78A6EA;
+IL2CPP_EXTERN_C String_t* _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+IL2CPP_EXTERN_C String_t* _stringLiteralDA8FC93E23C7D7A332490C20B004B1573EE372EC;
+IL2CPP_EXTERN_C String_t* _stringLiteralE0F527AF4EDCCA5581EFBD7EC6FB0B54B366447F;
+IL2CPP_EXTERN_C String_t* _stringLiteralE1487A418DFD27C9DD2B557E0A2AD118EE0B77CC;
+IL2CPP_EXTERN_C String_t* _stringLiteralE388D17835332E550F166A86D448DC530F993FF6;
+IL2CPP_EXTERN_C String_t* _stringLiteralF0C8B88E789EF2CA8C75105A445BF77B90E19FE3;
+IL2CPP_EXTERN_C String_t* _stringLiteralF248FC9A3B99A408838E0C7A1B1019FD7EBCC5AC;
+IL2CPP_EXTERN_C String_t* _stringLiteralFCAF06E8E1FA175CF619155CB2EEA0D3F8C46ABC;
+IL2CPP_EXTERN_C String_t* _stringLiteralFD24B013E2C845111588A1BE07E0D340F60B080D;
+IL2CPP_EXTERN_C String_t* _stringLiteralFD256C25FFCB5B88B4F3503AB1C2F86C343A3DE7;
+IL2CPP_EXTERN_C String_t* _stringLiteralFD4B1FD6BD3514D900FF8542FF63301B5F58785B;
+IL2CPP_EXTERN_C String_t* _stringLiteralFE957E0A0E7C8C8269AEF8F0D6525E66502B29A4;
+IL2CPP_EXTERN_C const RuntimeMethod* AdaptivePerformanceProfilerNative_EmitFrameMetaData_TisScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A_m293AE4760D4E4889888ADC97565D52332D24D051_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AdaptivePerformanceSubsystemBase_3__ctor_m7CD7EE2DCBF2076E978CC2A7AA8035F145D8EB19_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Array_Resize_TisAdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6_mE40844EC489456E80B43425BF588E9E9CADC903F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CustomProfilerMarker_1__ctor_m7BF3BE565B57672A5CC0BCBF661FDDFAEE947046_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_m835BB1E6EA8A8BF1242B51E28FD65B43FEF68E2A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_mA3C3860EDE2CDD08BBD68C389377BC89D029D968_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_set_Item_m038480C0EC13713DBD89A53BE69FF0359501B4C2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_AddRange_mE9E101C901DB3643F1C1BB354175397196D8DFD7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_mA842674624E531600D0F997B6CD23D4B2BAE8C37_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m54723A5A9FBA7A5FE5E431B3008904C5533E91DC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m66BFBA8EAE64C9504052C5568DA201CD863C522D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m8D27B8EB80A8E40E06195A583C1BC0FF5C5929C2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SubsystemManager_GetSubsystemDescriptors_TisAdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16_m4E9B7260E5DC3A9E301D525C76323E354D25B223_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec__DisplayClass55_0_U3CApplyScalerProfileToAllScalersU3Eb__0_mD0F4233756E16C39E7EF8A474F315985BF0FB8B1_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeType* AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* BasicAdaptivePerformanceSubsystem_t4A078575FEAD3F7D4530468B087BB18C9A468664_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_0_0_0_var;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+struct EnergyUsageReading_tE27F11E3C815C5A594799C9D0921AD55EE5CCA82_marshaled_com;
+struct EnergyUsageReading_tE27F11E3C815C5A594799C9D0921AD55EE5CCA82_marshaled_pinvoke;
+struct EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B;;
+struct EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshaled_com;
+struct EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshaled_com;;
+struct EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshaled_pinvoke;
+struct EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshaled_pinvoke;;
+
+struct AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94;
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+struct PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7;
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979;
+struct ScalerInfoU5BU5D_tC62907338606ECF986A95B2B855E9CE4DA80A6D0;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	EntryU5BU5D_tEA0133B78B9FF7045128C508FA50247E525A94D6* ____entries;
+	int32_t ____count;
+	int32_t ____freeList;
+	int32_t ____freeCount;
+	int32_t ____version;
+	RuntimeObject* ____comparer;
+	KeyCollection_tCC15D033281A6593E2488FAF5B205812A152AC03* ____keys;
+	ValueCollection_tCE6BD704B9571C131E2D8C8CED569DDEC4AE042B* ____values;
+	RuntimeObject* ____syncRoot;
+};
+struct EmptyArray_1_tF2F83411E5DC963DBFFD1F75B10B58A1ED224DD5  : public RuntimeObject
+{
+};
+struct List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC  : public RuntimeObject
+{
+	AdaptivePerformanceScalerU5BU5D_t181BE3C2F3E215A6A231F7A1AD1848E855CE10EA* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF  : public RuntimeObject
+{
+	AdaptivePerformanceSubsystemDescriptorU5BU5D_tC584C437EC93BD71F209BAE2C219E6C5912F4553* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A  : public RuntimeObject
+{
+	__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD  : public RuntimeObject
+{
+	ScalerInfoU5BU5D_tC62907338606ECF986A95B2B855E9CE4DA80A6D0* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D  : public RuntimeObject
+{
+	List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* ___m_UnappliedScalers;
+	List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* ___m_AppliedScalers;
+	List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* ___m_DisabledScalers;
+	IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* ___m_Settings;
+	PerformanceStateTracker_t32C9AEFF7E571F7EBFFC00BFEA7746B990BED297* ___m_PerformanceStateTracker;
+	AdaptivePerformanceScalerEfficiencyTracker_tB1DFCD530535E6AB703A0EACC5E7157CDCD65005* ___m_ScalerEfficiencyTracker;
+	int32_t ___m_IdleScale;
+	float ___m_IdleTime;
+	float ___U3CTimeUntilNextActionU3Ek__BackingField;
+	Action_1_tA4197210FBE1AD91692443661F377E18EEFA54D8* ___ScalerLevelChanged;
+};
+struct AdaptivePerformanceIndexerSettings_t23D2D645298FDEC410FC3F0D64198581FD2BC2BA  : public RuntimeObject
+{
+	bool ___m_Active;
+	float ___m_ThermalActionDelay;
+	float ___m_PerformanceActionDelay;
+};
+struct AdaptivePerformanceProfilerNative_t8AB6336E349974B320C97A4E10575FBC850F4A34  : public RuntimeObject
+{
+};
+struct AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635  : public RuntimeObject
+{
+};
+struct AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448  : public RuntimeObject
+{
+};
+struct AdaptivePerformanceSubsystemRegistry_t8E9906A93E737A94AF0D7E853A59B6A3F1BACD6A  : public RuntimeObject
+{
+};
+struct BasicProviderDescriptorRegistration_tAE488A1B10DECD8779ABC70BF9C8C2B1DAC1E245  : public RuntimeObject
+{
+};
+struct Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754  : public RuntimeObject
+{
+};
+struct MemberInfo_t  : public RuntimeObject
+{
+};
+struct OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E  : public RuntimeObject
+{
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5  : public RuntimeObject
+{
+	String_t* ___U3CidU3Ek__BackingField;
+	Type_t* ___U3CproviderTypeU3Ek__BackingField;
+	Type_t* ___U3CsubsystemTypeOverrideU3Ek__BackingField;
+};
+struct SubsystemProvider_tE1865B8FE698C81A59AED35E0E536BD53F402455  : public RuntimeObject
+{
+	bool ___m_Running;
+};
+struct SubsystemWithProvider_tC72E35EE2D413A4B0635B058154BABF265F31242  : public RuntimeObject
+{
+	bool ___U3CrunningU3Ek__BackingField;
+	SubsystemProvider_tE1865B8FE698C81A59AED35E0E536BD53F402455* ___U3CproviderBaseU3Ek__BackingField;
+	bool ___m_Destroyed;
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7  : public RuntimeObject
+{
+	int32_t ____Major;
+	int32_t ____Minor;
+	int32_t ____Build;
+	int32_t ____Revision;
+};
+struct U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25  : public RuntimeObject
+{
+};
+struct U3CU3Ec__DisplayClass17_0_tEAEABB03B840175A22DC646E97BDBE4C30527D41  : public RuntimeObject
+{
+	AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* ___U3CU3E4__this;
+	PerModeScalerSettings_t3551C62BC43BA7657909BB9B165C7F742D4C70EE* ___battery;
+	PerModeScalerSettings_t3551C62BC43BA7657909BB9B165C7F742D4C70EE* ___normal;
+	SharedScalerState_tDCC30D6639928B6CC0673EC6F884A783E117B7B1* ___shared;
+};
+struct SharedScalerState_tDCC30D6639928B6CC0673EC6F884A783E117B7B1  : public RuntimeObject
+{
+	String_t* ___scalerKey;
+	String_t* ___displayName;
+};
+struct U3CU3Ec__DisplayClass55_0_t91E074D8E138B9598485EFFDCC2ACD069C25948B  : public RuntimeObject
+{
+	PropertyInfo_t* ___property;
+};
+struct Enumerator_t0022B4F71F9EAA946CBBB00F7C8B315DD6E3320C 
+{
+	List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF* ____list;
+	int32_t ____index;
+	int32_t ____version;
+	AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* ____current;
+};
+struct Enumerator_tC367FBE981D257FF6A6357382526F6EC9FF3B2F9 
+{
+	List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* ____list;
+	int32_t ____index;
+	int32_t ____version;
+	Il2CppSharedGenericObject* ____current;
+};
+typedef Il2CppFullySharedGenericStruct Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF;
+struct SubsystemDescriptorWithProvider_2_t0ED3136D58032F3B2C26ABE5BEBCA17BEBEB16B2  : public SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5
+{
+};
+struct SubsystemProvider_1_t23B1212EE93CDE7A93AC42422CEE3D03362A28A9  : public SubsystemProvider_tE1865B8FE698C81A59AED35E0E536BD53F402455
+{
+};
+struct SubsystemWithProvider_3_t6D46FA89F0C5C3D13496BD54E4F94F94859596BB  : public SubsystemWithProvider_tC72E35EE2D413A4B0635B058154BABF265F31242
+{
+	APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B* ___U3CproviderU3Ek__BackingField;
+};
+struct SubsystemWithProvider_3_tDDCFC3734A3F5FC59E253F00C18C173C1B147158  : public SubsystemWithProvider_tC72E35EE2D413A4B0635B058154BABF265F31242
+{
+	Il2CppSharedGenericObject* ___U3CproviderU3Ek__BackingField;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
+{
+	uint8_t ___m_value;
+};
+struct Char_t521A6F19B456D956AF452D926C32709DC03D6B17 
+{
+	Il2CppChar ___m_value;
+};
+struct ClusterInfo_tEB8CE53228687A1E926DEF3AB47DEC36DD5AC26F 
+{
+	int32_t ___U3CBigCoreU3Ek__BackingField;
+	int32_t ___U3CMediumCoreU3Ek__BackingField;
+	int32_t ___U3CLittleCoreU3Ek__BackingField;
+};
+struct EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B 
+{
+	EnergyUsageReadingU5BU5D_t7125133CE7BA6A8F9173BBAABFA308D51B48EADC* ___m_Readings;
+};
+struct EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshaled_pinvoke
+{
+	EnergyUsageReading_tE27F11E3C815C5A594799C9D0921AD55EE5CCA82_marshaled_pinvoke* ___m_Readings;
+};
+struct EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshaled_com
+{
+	EnergyUsageReading_tE27F11E3C815C5A594799C9D0921AD55EE5CCA82_marshaled_com* ___m_Readings;
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct Guid_t 
+{
+	int32_t ____a;
+	int16_t ____b;
+	int16_t ____c;
+	uint8_t ____d;
+	uint8_t ____e;
+	uint8_t ____f;
+	uint8_t ____g;
+	uint8_t ____h;
+	uint8_t ____i;
+	uint8_t ____j;
+	uint8_t ____k;
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455 
+{
+	void* ___begin;
+	int32_t ___length;
+};
+#pragma pack(push, tp, 1)
+struct ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					uint16_t ___m_CategoryId;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					uint16_t ___m_CategoryId_forAlignmentOnly;
+				};
+			};
+		};
+		uint8_t ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC__padding[2];
+	};
+};
+#pragma pack(pop, tp)
+struct PropertyInfo_t  : public MemberInfo_t
+{
+};
+struct RefreshRate_t44FF0D3F256477CC8AB97FA49D08B636AFB4F68F 
+{
+	uint32_t ___numerator;
+	uint32_t ___denominator;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B 
+{
+	uint32_t ___m_value;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+struct Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA 
+{
+	String_t* ___U3CidU3Ek__BackingField;
+	Type_t* ___U3CproviderTypeU3Ek__BackingField;
+	Type_t* ___U3CsubsystemTypeOverrideU3Ek__BackingField;
+	Type_t* ___U3CsubsystemImplementationTypeU3Ek__BackingField;
+};
+struct Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_marshaled_pinvoke
+{
+	char* ___U3CidU3Ek__BackingField;
+	Type_t* ___U3CproviderTypeU3Ek__BackingField;
+	Type_t* ___U3CsubsystemTypeOverrideU3Ek__BackingField;
+	Type_t* ___U3CsubsystemImplementationTypeU3Ek__BackingField;
+};
+struct Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_marshaled_com
+{
+	Il2CppChar* ___U3CidU3Ek__BackingField;
+	Type_t* ___U3CproviderTypeU3Ek__BackingField;
+	Type_t* ___U3CsubsystemTypeOverrideU3Ek__BackingField;
+	Type_t* ___U3CsubsystemImplementationTypeU3Ek__BackingField;
+};
+struct U3CscalerNameU3Ee__FixedBuffer_tE49106E61AF80D651A1E51FBD7AAF36EEF9CDB0B 
+{
+	union
+	{
+		struct
+		{
+			uint8_t ___FixedElementField;
+		};
+		uint8_t U3CscalerNameU3Ee__FixedBuffer_tE49106E61AF80D651A1E51FBD7AAF36EEF9CDB0B__padding[320];
+	};
+};
+struct AdaptivePerformanceSubsystemBase_3_t293E823C3F3068E541C187D465B11F5A60FA60A5  : public SubsystemWithProvider_3_t6D46FA89F0C5C3D13496BD54E4F94F94859596BB
+{
+};
+struct ByReference_1_t9C85BCCAAF8C525B6C06B07E922D8D217BE8D6FC 
+{
+	intptr_t ____value;
+};
+struct ByReference_1_t607C1F3BC28B0E21B969461CDB0720FB01A82141 
+{
+	intptr_t ____value;
+};
+struct AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16  : public SubsystemDescriptorWithProvider_2_t0ED3136D58032F3B2C26ABE5BEBCA17BEBEB16B2
+{
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Feature_t14B22D2C6D80E39AF461A39216C1F4334AA7CBD0 
+{
+	int32_t ___value__;
+};
+struct GraphicsDeviceType_t65150C9055D1BC1E377E894972629BF22BA2CBF5 
+{
+	int32_t ___value__;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct OperationMode_t3A7196AA8DA3D6B8DF53281428F8F547A43DDF86 
+{
+	int32_t ___value__;
+};
+struct PerformanceMode_tBDB12E5FD689EDF6BA365B3318A6F87665043827 
+{
+	int32_t ___value__;
+};
+struct ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD 
+{
+	intptr_t ___m_Ptr;
+};
+struct ProfilerMarkerDataUnit_t541C3F1456660AC98D107E8F64DA0E613A2F7753 
+{
+	uint8_t ___value__;
+};
+struct Resolution_tDF215F567EEFFD07B9A8FB7CEACC08EA6B8B9525 
+{
+	int32_t ___m_Width;
+	int32_t ___m_Height;
+	RefreshRate_t44FF0D3F256477CC8AB97FA49D08B636AFB4F68F ___m_RefreshRate;
+};
+struct RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B 
+{
+	intptr_t ___value;
+};
+struct ScalerTarget_t574BD21AA6A1B87D918BF2A88F3091D7830ADCB6 
+{
+	int32_t ___value__;
+};
+struct ScalerVisualImpact_t55311D0095C1B37351437307114CDE5DC35FD15B 
+{
+	int32_t ___value__;
+};
+struct StateAction_tF74529BD53C9F61B3BA2FF0151C98F3B5F5907CB 
+{
+	int32_t ___value__;
+};
+struct WarningLevel_t1406F2B2A0444D6071DB04DF3F8062CD70098698 
+{
+	int32_t ___value__;
+};
+struct ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A 
+{
+	U3CscalerNameU3Ee__FixedBuffer_tE49106E61AF80D651A1E51FBD7AAF36EEF9CDB0B ___scalerName;
+	uint32_t ___enabled;
+	int32_t ___overrideLevel;
+	int32_t ___currentLevel;
+	int32_t ___maxLevel;
+	float ___scale;
+	uint32_t ___applied;
+};
+struct APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B  : public SubsystemProvider_1_t23B1212EE93CDE7A93AC42422CEE3D03362A28A9
+{
+	bool ___m_Running;
+};
+struct CustomProfilerMarker_1_tA0C51BD2D723FBDE0847F94BDB56E3F12AF06980 
+{
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___m_Marker;
+	uint8_t ___m_Type;
+};
+struct CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 
+{
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___m_Marker;
+	uint8_t ___m_Type;
+};
+struct Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 
+{
+	ByReference_1_t9C85BCCAAF8C525B6C06B07E922D8D217BE8D6FC ____pointer;
+	int32_t ____length;
+};
+struct Span_1_tDEB40BEFA77B5E4BB49B058CD3050EEA4DD36C54 
+{
+	ByReference_1_t607C1F3BC28B0E21B969461CDB0720FB01A82141 ____pointer;
+	int32_t ____length;
+};
+struct AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801  : public RuntimeObject
+{
+	int32_t ___U3CThermalActionU3Ek__BackingField;
+	int32_t ___U3CPerformanceActionU3Ek__BackingField;
+	ThermalStateTracker_tDBBED51F6DC8D9DB568A897113C6646DA9D20584* ___m_ThermalStateTracker;
+	AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* ___U3CIndexerU3Ek__BackingField;
+	PerformanceStateTracker_t32C9AEFF7E571F7EBFFC00BFEA7746B990BED297* ___m_PerformanceStateTracker;
+	AdaptivePerformanceIdleTimeTracker_t2E2393CF451E3AF917619AC6595686A3AA5F0339* ___m_IdleTimeTracker;
+	AdaptivePerformanceScalerU5BU5D_t181BE3C2F3E215A6A231F7A1AD1848E855CE10EA* ___m_ScalersExcludedFromAdjustment;
+	float ___m_StartingCpuFrameTime;
+	float ___m_StartingGpuFrameTime;
+	int32_t ___m_FrameCount;
+	AdaptiveOnDemandRendering_tD0E4AD7804921AE9C7A0ECD5CC2548A556794AB6* ___m_AdaptiveOnDemandRenderingScaler;
+	bool ___m_OriginalAdaptiveOnDemandRenderingEnabled;
+	bool ___m_CreatedAdaptiveOnDemandRenderingScaler;
+	AdaptivePhysics_tCC934AD0DCBDC97FD8F3F8FE023EC980F97A42D2* ___m_AdaptivePhysicsScaler;
+	bool ___m_OriginalAdaptivePhysicsEnabled;
+	bool ___m_CreatedAdaptivePhysicsScaler;
+	AdaptiveFramerate_tDA14BBA077CA19614B18F972A4BC1299FABD4973* ___m_AdaptiveFramerateScaler;
+	bool ___m_OriginalAdaptiveFramerateEnabled;
+	bool ___m_CreatedAdaptiveFramerateScaler;
+	int32_t ___m_SavedTargetFrameRate;
+	float ___m_SavingTarget;
+	int32_t ___m_IdleTimeThresholdInSeconds;
+};
+struct AdaptivePerformanceNormalModeProvider_t55274D342AA2919B5F48F80C882E83C97CDF4259  : public RuntimeObject
+{
+	ThermalStateTracker_tDBBED51F6DC8D9DB568A897113C6646DA9D20584* ___m_ThermalStateTracker;
+	PerformanceStateTracker_t32C9AEFF7E571F7EBFFC00BFEA7746B990BED297* ___m_PerformanceStateTracker;
+	UtilizationStateTracker_tC112A32C28B3733C9B1DCB39EEB8F5556117BF1B* ___m_CpuUtilizationTracker;
+	UtilizationStateTracker_tC112A32C28B3733C9B1DCB39EEB8F5556117BF1B* ___m_GpuUtilizationTracker;
+	int32_t ___U3CThermalActionU3Ek__BackingField;
+	int32_t ___U3CPerformanceActionU3Ek__BackingField;
+	int32_t ___U3CCpuUtilizationActionU3Ek__BackingField;
+	int32_t ___U3CGpuUtilizationActionU3Ek__BackingField;
+	AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* ___U3CIndexerU3Ek__BackingField;
+};
+struct AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12  : public RuntimeObject
+{
+	int32_t ___m_OperationMode;
+	List_1_t9F332D641E8E4319CEDDC8AD6A6DF3A70711A54B* ___m_PerModeSettings;
+	List_1_t374CA8A43B38152B4CC79E9E52A044299F9315AC* ___m_SharedScalerState;
+	bool ___m_PerModeLayoutMigrated;
+	Dictionary_2_tCD338C4E1E9BBEAA7D674C1E218F9A2E75220C33* ___m_WrapperCache;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___m_AdaptiveFramerate;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___m_AdaptiveResolution;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___m_AdaptiveLOD;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___m_AdaptiveLut;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___m_AdaptiveMSAA;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___m_AdaptiveShadowCascade;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___m_AdaptiveShadowDistance;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___m_AdaptiveShadowmapResolution;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___m_AdaptiveShadowQuality;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___m_AdaptiveSorting;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___m_AdaptiveTransparency;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___m_AdaptiveViewDistance;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___m_AdaptivePhysics;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___m_AdaptiveDecals;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___m_AdaptiveLayerCulling;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___m_AdaptiveOnDemandRendering;
+	AdaptivePerformanceScalerSettingsBaseU5BU5D_tA911B9EF270F3CA647790355E98392E11485AD1A* ___m_DefaultScalerSettings;
+	ReadOnlyCollection_1_tB676B56941BDFC6F22F7185277B8157E59BBA431* ___m_ReadOnlyDefaultScalerSettings;
+};
+struct AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C  : public RuntimeObject
+{
+	String_t* ___m_Name;
+	bool ___m_Enabled;
+	float ___m_Scale;
+	int32_t ___m_VisualImpact;
+	int32_t ___m_Target;
+	int32_t ___m_MaxLevel;
+	float ___m_MinBound;
+	float ___m_MaxBound;
+};
+struct AdaptivePerformanceSubsystem_tBE818A622D29C1A560C740447BA4F0D7343B5214  : public AdaptivePerformanceSubsystemBase_3_t293E823C3F3068E541C187D465B11F5A60FA60A5
+{
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D 
+{
+	int32_t ___U3CChangeFlagsU3Ek__BackingField;
+	float ___U3CTemperatureLevelU3Ek__BackingField;
+	float ___U3CTemperatureTrendU3Ek__BackingField;
+	int32_t ___U3CWarningLevelU3Ek__BackingField;
+	int32_t ___U3CCpuPerformanceLevelU3Ek__BackingField;
+	int32_t ___U3CGpuPerformanceLevelU3Ek__BackingField;
+	bool ___U3CPerformanceLevelControlAvailableU3Ek__BackingField;
+	float ___U3CCpuFrameTimeU3Ek__BackingField;
+	float ___U3CGpuFrameTimeU3Ek__BackingField;
+	float ___U3COverallFrameTimeU3Ek__BackingField;
+	bool ___U3CCpuPerformanceBoostU3Ek__BackingField;
+	bool ___U3CGpuPerformanceBoostU3Ek__BackingField;
+	ClusterInfo_tEB8CE53228687A1E926DEF3AB47DEC36DD5AC26F ___U3CClusterInfoU3Ek__BackingField;
+	int32_t ___U3CPerformanceModeU3Ek__BackingField;
+	float ___U3CCpuUtilizationU3Ek__BackingField;
+	float ___U3CGpuUtilizationU3Ek__BackingField;
+	bool ___U3CLowPowerModeU3Ek__BackingField;
+	EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B ___U3CEnergyUsageU3Ek__BackingField;
+};
+struct PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D_marshaled_pinvoke
+{
+	int32_t ___U3CChangeFlagsU3Ek__BackingField;
+	float ___U3CTemperatureLevelU3Ek__BackingField;
+	float ___U3CTemperatureTrendU3Ek__BackingField;
+	int32_t ___U3CWarningLevelU3Ek__BackingField;
+	int32_t ___U3CCpuPerformanceLevelU3Ek__BackingField;
+	int32_t ___U3CGpuPerformanceLevelU3Ek__BackingField;
+	int32_t ___U3CPerformanceLevelControlAvailableU3Ek__BackingField;
+	float ___U3CCpuFrameTimeU3Ek__BackingField;
+	float ___U3CGpuFrameTimeU3Ek__BackingField;
+	float ___U3COverallFrameTimeU3Ek__BackingField;
+	int32_t ___U3CCpuPerformanceBoostU3Ek__BackingField;
+	int32_t ___U3CGpuPerformanceBoostU3Ek__BackingField;
+	ClusterInfo_tEB8CE53228687A1E926DEF3AB47DEC36DD5AC26F ___U3CClusterInfoU3Ek__BackingField;
+	int32_t ___U3CPerformanceModeU3Ek__BackingField;
+	float ___U3CCpuUtilizationU3Ek__BackingField;
+	float ___U3CGpuUtilizationU3Ek__BackingField;
+	int32_t ___U3CLowPowerModeU3Ek__BackingField;
+	EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshaled_pinvoke ___U3CEnergyUsageU3Ek__BackingField;
+};
+struct PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D_marshaled_com
+{
+	int32_t ___U3CChangeFlagsU3Ek__BackingField;
+	float ___U3CTemperatureLevelU3Ek__BackingField;
+	float ___U3CTemperatureTrendU3Ek__BackingField;
+	int32_t ___U3CWarningLevelU3Ek__BackingField;
+	int32_t ___U3CCpuPerformanceLevelU3Ek__BackingField;
+	int32_t ___U3CGpuPerformanceLevelU3Ek__BackingField;
+	int32_t ___U3CPerformanceLevelControlAvailableU3Ek__BackingField;
+	float ___U3CCpuFrameTimeU3Ek__BackingField;
+	float ___U3CGpuFrameTimeU3Ek__BackingField;
+	float ___U3COverallFrameTimeU3Ek__BackingField;
+	int32_t ___U3CCpuPerformanceBoostU3Ek__BackingField;
+	int32_t ___U3CGpuPerformanceBoostU3Ek__BackingField;
+	ClusterInfo_tEB8CE53228687A1E926DEF3AB47DEC36DD5AC26F ___U3CClusterInfoU3Ek__BackingField;
+	int32_t ___U3CPerformanceModeU3Ek__BackingField;
+	float ___U3CCpuUtilizationU3Ek__BackingField;
+	float ___U3CGpuUtilizationU3Ek__BackingField;
+	int32_t ___U3CLowPowerModeU3Ek__BackingField;
+	EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshaled_com ___U3CEnergyUsageU3Ek__BackingField;
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_pinvoke : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_com : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+};
+struct Type_t  : public MemberInfo_t
+{
+	RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ____impl;
+};
+struct PerModeScalerSettings_t3551C62BC43BA7657909BB9B165C7F742D4C70EE  : public RuntimeObject
+{
+	String_t* ___scalerKey;
+	int32_t ___mode;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___settings;
+};
+struct Predicate_1_tBF7EBA5C2A3E42224A083F9EBC1E9B19E6708EC6  : public MulticastDelegate_t
+{
+};
+struct AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* ___m_Indexer;
+	int32_t ___U3CCurrentLevelU3Ek__BackingField;
+	int32_t ___U3CGpuImpactU3Ek__BackingField;
+	int32_t ___U3CCpuImpactU3Ek__BackingField;
+	int32_t ___m_OverrideLevel;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___m_defaultSetting;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___m_batteryModeSetting;
+	IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* ___m_Settings;
+};
+struct AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6  : public AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12
+{
+	List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* ___m_AddedScalers;
+	String_t* ___m_Name;
+};
+struct BasicAdaptivePerformanceSubsystem_t4A078575FEAD3F7D4530468B087BB18C9A468664  : public AdaptivePerformanceSubsystem_tBE818A622D29C1A560C740447BA4F0D7343B5214
+{
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	bool ___m_Logging;
+	bool ___m_AutomaticPerformanceModeEnabled;
+	bool ___m_AutomaticGameModeEnabled;
+	bool ___m_EnableBoostOnStartup;
+	int32_t ___m_StatsLoggingFrequencyInFrames;
+	AdaptivePerformanceIndexerSettings_t23D2D645298FDEC410FC3F0D64198581FD2BC2BA* ___m_IndexerSettings;
+	List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* ___m_AddedScalerViaScan;
+	AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* ___m_ActiveScalerProfile;
+	AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801* ___m_BatteryModeProvider;
+	AdaptivePerformanceNormalModeProvider_t55274D342AA2919B5F48F80C882E83C97CDF4259* ___m_NormalModeProvider;
+	RuntimeObject* ___m_ActiveModeProvider;
+	int32_t ___m_IndexerOperationMode;
+	AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* ___m_scalerProfileList;
+	int32_t ___m_DefaultScalerProfilerIndex;
+	int32_t ___k_AssetVersion;
+};
+struct BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D  : public APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B
+{
+	PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D ___m_UpdatedPerfRecord;
+	bool ___U3CInitializedU3Ek__BackingField;
+	int32_t ___U3CCapabilitiesU3Ek__BackingField;
+};
+struct AdaptiveBatching_t91D68D72507355B09AF2276287A900299F644F87  : public AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA
+{
+};
+struct AdaptiveDecals_t3BFA21F4EFC0275B6D40073E35F646C90AFB4F50  : public AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA
+{
+	float ___m_DefaultDecalsDistance;
+};
+struct AdaptiveFramerate_tDA14BBA077CA19614B18F972A4BC1299FABD4973  : public AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA
+{
+	int32_t ___m_DefaultFPS;
+};
+struct AdaptiveLOD_tB3A713DA86ABE8E2764970B1F4C1D4E1270127BC  : public AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA
+{
+	float ___m_DefaultLodBias;
+};
+struct AdaptiveLayerCulling_t03DF0515F8F69D5FA9D089E93990A1CAC5BC279F  : public AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA
+{
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___m_defaultDistances;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___m_scaledDistances;
+	bool ___init;
+	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___m_cachedCamera;
+};
+struct AdaptiveLut_t78034C927C75792040B9184C56B5FF813238A8E4  : public AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA
+{
+	float ___m_DefaultLutBias;
+};
+struct AdaptiveMSAA_tFBB856D6DEAD863316874FC1505738155C8514E5  : public AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA
+{
+	int32_t ___m_DefaultAA;
+};
+struct AdaptiveOnDemandRendering_tD0E4AD7804921AE9C7A0ECD5CC2548A556794AB6  : public AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA
+{
+	int32_t ___m_DefaultRenderingInterval;
+	int32_t ___m_IdleScale;
+};
+struct AdaptivePhysics_tCC934AD0DCBDC97FD8F3F8FE023EC980F97A42D2  : public AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA
+{
+	float ___m_fixedDeltaTimeDefault;
+	int32_t ___m_idleScale;
+};
+struct AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59  : public AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA
+{
+};
+struct AdaptiveShadowCascade_tDCD7C26DEA832319B498A202D77C2EB71A05B641  : public AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA
+{
+	int32_t ___m_DefaultCascadeCount;
+};
+struct AdaptiveShadowDistance_t8E6CB0E8E837194CB156EEDF6727FCBC5FC797E8  : public AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA
+{
+	float ___m_DefaultShadowDistance;
+};
+struct AdaptiveShadowQuality_tBC8711C5BD80B0D6B58C217EEC3DAA4461CAB06E  : public AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA
+{
+	int32_t ___m_DefaultShadowQualityBias;
+};
+struct AdaptiveShadowmapResolution_t30D2D2953CF2CF5C898298D8C2927F352A6F06AE  : public AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA
+{
+	float ___m_DefaultShadowmapResolution;
+};
+struct AdaptiveSorting_t0402641C65DB6390641D6053FEC6BAC5670787E9  : public AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA
+{
+	bool ___m_DefaultSorting;
+};
+struct AdaptiveTransparency_tBE9252AF20FDA3FC53FFEC377B4FB02DC14B7E1E  : public AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA
+{
+};
+struct AdaptiveViewDistance_t493B1D04FB6A098A7DF9B0C9AB2FA2A12630CD0D  : public AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA
+{
+	float ___m_DefaultFarClipPlane;
+};
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	uint32_t ___m_NonSerializedVersion;
+};
+struct EmptyArray_1_tF2F83411E5DC963DBFFD1F75B10B58A1ED224DD5_StaticFields
+{
+	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___Value;
+};
+struct List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC_StaticFields
+{
+	AdaptivePerformanceScalerU5BU5D_t181BE3C2F3E215A6A231F7A1AD1848E855CE10EA* ___s_emptyArray;
+};
+struct List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF_StaticFields
+{
+	AdaptivePerformanceSubsystemDescriptorU5BU5D_tC584C437EC93BD71F209BAE2C219E6C5912F4553* ___s_emptyArray;
+};
+struct List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A_StaticFields
+{
+	__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___s_emptyArray;
+};
+struct List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD_StaticFields
+{
+	ScalerInfoU5BU5D_tC62907338606ECF986A95B2B855E9CE4DA80A6D0* ___s_emptyArray;
+};
+struct AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields
+{
+	alignas(2) ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC ___AdaptivePerformanceProfilerCategory;
+	CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 ___CurrentCPUMarker;
+	CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 ___AvgCPUMarker;
+	CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 ___CurrentGPUMarker;
+	CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 ___AvgGPUMarker;
+	CustomProfilerMarker_1_tA0C51BD2D723FBDE0847F94BDB56E3F12AF06980 ___CurrentCPULevelMarker;
+	CustomProfilerMarker_1_tA0C51BD2D723FBDE0847F94BDB56E3F12AF06980 ___CurrentGPULevelMarker;
+	CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 ___CurrentFrametimeMarker;
+	CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 ___AvgFrametimeMarker;
+	CustomProfilerMarker_1_tA0C51BD2D723FBDE0847F94BDB56E3F12AF06980 ___WarningLevelMarker;
+	CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 ___TemperatureLevelMarker;
+	CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 ___TemperatureTrendMarker;
+	CustomProfilerMarker_1_tA0C51BD2D723FBDE0847F94BDB56E3F12AF06980 ___BottleneckMarker;
+	CustomProfilerMarker_1_tA0C51BD2D723FBDE0847F94BDB56E3F12AF06980 ___PerformanceModeMarker;
+	CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 ___CpuUtilizationMarker;
+	CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 ___GpuUtilizationMarker;
+	Guid_t ___kAdaptivePerformanceProfilerModuleGuid;
+	int32_t ___kScalerDataTag;
+	List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* ___scalerInfos;
+	Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588* ___scalerInfosIndex;
+};
+struct AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticFields
+{
+	float ___s_MaxShadowDistanceMultiplier;
+	float ___s_ShadowResolutionMultiplier;
+	float ___s_RenderScaleMultiplier;
+	float ___s_DecalsMaxDistance;
+	int32_t ___U3CMainLightShadowCascadesCountBiasU3Ek__BackingField;
+	int32_t ___U3CShadowQualityBiasU3Ek__BackingField;
+	float ___U3CLutBiasU3Ek__BackingField;
+	int32_t ___U3CAntiAliasingQualityBiasU3Ek__BackingField;
+	bool ___U3CSkipFrontToBackSortingU3Ek__BackingField;
+	bool ___U3CSkipTransparentObjectsU3Ek__BackingField;
+};
+struct Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticFields
+{
+	RuntimeObject* ___m_Instance;
+	LifecycleEventHandler_t378AC9CBB22ED80040A9A2CF28178F50F694D60B* ___LifecycleEventHandler;
+	DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68* _____autoCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting;
+};
+struct OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_StaticFields
+{
+	int32_t ___m_RenderFrameInterval;
+	DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68* _____autoCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25_StaticFields
+{
+	U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* ___U3CU3E9;
+};
+struct SubsystemWithProvider_3_t6D46FA89F0C5C3D13496BD54E4F94F94859596BB_StaticFields
+{
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_InitializeMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_CreateMarker;
+};
+struct SubsystemWithProvider_3_tDDCFC3734A3F5FC59E253F00C18C173C1B147158_StaticFields
+{
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_InitializeMarker;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_CreateMarker;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticFields
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___s_categoryForLatin1;
+};
+struct EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_StaticFields
+{
+	int32_t ___s_SubsystemCount;
+};
+struct Guid_t_StaticFields
+{
+	Guid_t ___Empty;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+struct AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12_StaticFields
+{
+	Dictionary_2_t793B15C441706EF66CC58413880331A4E0CDD391* ___k_ScalerDefaults;
+	List_1_t4B77DB8D00EC6CC4705EB5F2FCC506472734EA72* ___k_DefaultScalerNames;
+};
+struct Type_t_StaticFields
+{
+	Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235* ___s_defaultBinder;
+	Il2CppChar ___Delimiter;
+	TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* ___EmptyTypes;
+	RuntimeObject* ___Missing;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterAttribute;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterName;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterNameIgnoreCase;
+};
+struct AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59_StaticFields
+{
+	int32_t ___instanceCount;
+};
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticFields
+{
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPreCull;
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPreRender;
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPostRender;
+	DelegateAutoCleanup_tC95ABC13B0111994D4A6E91DFDCECF589BC20B68* _____autoCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94  : public RuntimeArray
+{
+	ALIGN_FIELD (8) AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* m_Items[1];
+
+	inline AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918  : public RuntimeArray
+{
+	ALIGN_FIELD (8) RuntimeObject* m_Items[1];
+
+	inline RuntimeObject* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline RuntimeObject** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, RuntimeObject* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline RuntimeObject* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline RuntimeObject** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, RuntimeObject* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7  : public RuntimeArray
+{
+	ALIGN_FIELD (8) PropertyInfo_t* m_Items[1];
+
+	inline PropertyInfo_t* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline PropertyInfo_t** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, PropertyInfo_t* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline PropertyInfo_t* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline PropertyInfo_t** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, PropertyInfo_t* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248  : public RuntimeArray
+{
+	ALIGN_FIELD (8) String_t* m_Items[1];
+
+	inline String_t* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline String_t** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, String_t* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline String_t* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline String_t** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, String_t* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C  : public RuntimeArray
+{
+	ALIGN_FIELD (8) float m_Items[1];
+
+	inline float GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline float* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, float value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline float GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline float* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, float value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Il2CppSharedGenericObject* m_Items[1];
+
+	inline Il2CppSharedGenericObject* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Il2CppSharedGenericObject** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Il2CppSharedGenericObject* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline Il2CppSharedGenericObject* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Il2CppSharedGenericObject** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Il2CppSharedGenericObject* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct ScalerInfoU5BU5D_tC62907338606ECF986A95B2B855E9CE4DA80A6D0  : public RuntimeArray
+{
+	ALIGN_FIELD (8) ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A m_Items[1];
+
+	inline ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A value)
+	{
+		m_Items[index] = value;
+	}
+};
+
+IL2CPP_EXTERN_C void EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshal_pinvoke(const EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B& unmarshaled, EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshaled_pinvoke& marshaled);
+IL2CPP_EXTERN_C void EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshal_pinvoke_back(const EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshaled_pinvoke& marshaled, EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B& unmarshaled);
+IL2CPP_EXTERN_C void EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshal_pinvoke_cleanup(EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshaled_pinvoke& marshaled);
+IL2CPP_EXTERN_C void EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshal_com(const EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B& unmarshaled, EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshaled_com& marshaled);
+IL2CPP_EXTERN_C void EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshal_com_back(const EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshaled_com& marshaled, EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B& unmarshaled);
+IL2CPP_EXTERN_C void EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshal_com_cleanup(EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshaled_com& marshaled);
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisIl2CppSharedGenericObject_m2368EE7266665D349010E73D8C23E09C635C3038_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* Array_Empty_TisIl2CppSharedGenericObject_m688909407CF299AE69145CC33ACB1E90C775C653_gshared_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* List_1_get_Item_m02336594E8F76D7313E2BCB7A3ED5ABD13B4D515_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_m655A34E010FCB41069350D2D616558180A0C0AFF_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Predicate_1__ctor_m7D1570CDB641655E3D88721AFB55C6C3AD34B7C3_gshared (Predicate_1_t586817D6627D147076FFDCC73DA7BEC23132FA88* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* List_1_Find_m6620F179C7B4BFD1BB040EA342AEBDEC8B2C5B44_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Predicate_1_t586817D6627D147076FFDCC73DA7BEC23132FA88* ___0_match, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppFullySharedGenericAny* Span_1_GetPinnableReference_mBC5955DDAAEA56F142B5C441DB6FBD96F2AB6ADB_fshared (Span_1_tDEB40BEFA77B5E4BB49B058CD3050EEA4DD36C54* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Span_1_get_Length_m4CED98A19744D579382FDCEDEF16DBC11586BE1C_fshared_inline (Span_1_tDEB40BEFA77B5E4BB49B058CD3050EEA4DD36C54* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_TryGetValue_m9EA0DABB8074517548421E779A8E1543E77EB958_gshared (Dictionary_2_t6978F195DDCFA42BEC613889AFF416866FD77091* __this, Il2CppSharedGenericObject* ___0_key, int32_t* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A List_1_get_Item_mDA78DC851C2A2AFD4B6D69851028086A16C36306 (List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mA842674624E531600D0F997B6CD23D4B2BAE8C37_inline (List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* __this, ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_set_Item_m702162A35B879618F5E72CBF58B2017707A6C189_gshared (Dictionary_2_t6978F195DDCFA42BEC613889AFF416866FD77091* __this, Il2CppSharedGenericObject* ___0_key, int32_t ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_m142CA713CAD941C2CE16D570F1DEDB16F7C8F835 (List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* __this, int32_t ___0_index, ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceProfilerNative_EmitFrameMetaData_TisScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A_m293AE4760D4E4889888ADC97565D52332D24D051 (Guid_t ___0_id, int32_t ___1_tag, List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* ___2_data, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF (CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771* __this, String_t* ___0_name, uint8_t ___1_dataUnit, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomProfilerMarker_1__ctor_m7BF3BE565B57672A5CC0BCBF661FDDFAEE947046 (CustomProfilerMarker_1_tA0C51BD2D723FBDE0847F94BDB56E3F12AF06980* __this, String_t* ___0_name, uint8_t ___1_dataUnit, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m66BFBA8EAE64C9504052C5568DA201CD863C522D (List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_mE83809F5083F83F04BBB31442CBAB69AA41057E3_gshared (Dictionary_2_t6978F195DDCFA42BEC613889AFF416866FD77091* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceSubsystemBase_3__ctor_mE449B5C9302D980A5804EFD76F684E1F0F3CACEE_gshared (AdaptivePerformanceSubsystemBase_3_t72630ABC22A5F17F8CB3F134ACD6F89586B50414* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* SubsystemWithProvider_3_get_provider_mF41F7632D6BEB0A719F560AB367845F2FEA66B84_gshared_inline (SubsystemWithProvider_3_tDDCFC3734A3F5FC59E253F00C18C173C1B147158* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SubsystemProvider_1__ctor_mB8ED0B938B337D0CB048ED5C5D6727B34B6A2EE5_gshared (SubsystemProvider_1_t641BED64BFF36E7E7DEF0A4FAF033BEACEDCB21C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SubsystemManager_GetSubsystemDescriptors_TisIl2CppSharedGenericObject_mB9DA634B838A51556836E3E1B30945FE2C52F28C_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* ___0_descriptors, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SubsystemDescriptorWithProvider_2__ctor_m2FB606F7CFF4E84B9BF1EBE10240059ED8E89880_gshared (SubsystemDescriptorWithProvider_2_tD8D6748CEFF0FE1135CA618FA61280DD72FF8551* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tC367FBE981D257FF6A6357382526F6EC9FF3B2F9 List_1_GetEnumerator_mD48177D95D4B5D6A9D8E84E2477668C2850DD5D9_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator_Dispose_mFE1EBE6F6425283FEAEAE7C79D02CDE4F9D367E8_fshared (Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Enumerator_get_Current_mA50CED82C4671CC4E1D82333FAC2587F700565D0_gshared_inline (Enumerator_tC367FBE981D257FF6A6357382526F6EC9FF3B2F9* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_m2B096A69E95EF2C7A223BA853D66AEC59C4A5C25_gshared (Enumerator_tC367FBE981D257FF6A6357382526F6EC9FF3B2F9* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_mD75C5E39F124B6F6FB70462FEAA1C26E6D600B70 (List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* __this, ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A ___0_item, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m9D555EF682B2DFC5627D23834D2E036409C9012C (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019 (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AdaptivePerformanceScalerSettings_get_OperationMode_mE1470EFC3C532E861F90585DE651707939943A13_inline (AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* IAdaptivePerformanceSettings_get_ScalerProfiles_mA65CC841C6917423736E33CDACC08B2B7C02C6B5_inline (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerSettings_MigrateToPerModeLayout_m87C25CAB5C6332BFA9E1BEA3A82CEEB2D425CBD4 (AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* IAdaptivePerformanceSettings_get_ActiveScalerProfile_m39E3173B3E19F790D9602A1A342D07C3BD7B94A1_inline (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_set_ActiveScalerProfile_mA22C2EDBEEC6E50BFD5F0F3C328586F7A25FF658_inline (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerSettings_ApplySettings_m0784F3CD94884D013A17B9872CAC63FF0863CFB0 (AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* __this, AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* ___0_settings, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerSettings_set_OperationMode_m13ED24F3F33E73268A526362A39FFE23F6CFF481_inline (AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AdaptivePerformanceScalerProfile_get_Name_mDB80B3B19A1509D3E4F7E933B882979D61175452_inline (AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1 (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9 (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+inline void Array_Resize_TisAdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6_mE40844EC489456E80B43425BF588E9E9CADC903F (AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method)
+{
+	((  void (*) (AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94**, int32_t, const RuntimeMethod*))Array_Resize_TisIl2CppSharedGenericObject_m2368EE7266665D349010E73D8C23E09C635C3038_gshared)(___0_array, ___1_newSize, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerProfile__ctor_mF2478CB17EFD0E10601B3A29D9568B41DE178D0B (AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478 (String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerProfile_set_Name_m97EA6B652686180A380BCA9D9F2678DD25A5668F_inline (AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) ;
+inline ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline (const RuntimeMethod* method)
+{
+	return ((  ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* (*) (const RuntimeMethod*))Array_Empty_TisIl2CppSharedGenericObject_m688909407CF299AE69145CC33ACB1E90C775C653_gshared_inline)(method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void APLog_Debug_mDC85EE0824118772CA816579C4D55ABB42B30CF5 (String_t* ___0_format, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerProfile_RemoveAllAddedScalersFromIndexer_mB9CB7493A10F7C9AFC1009E7C8F5B45D7721C247 (AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* AdaptivePerformanceScalerProfile_get_AddedScalers_m7441D95203EB78348781DCDB4D0831F1F32F8227_inline (AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* __this, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_m6021634966F98303FFBDEEFDE0EBF2255299FCC4_inline (List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC*, const RuntimeMethod*))List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerProfile_EnableAddedScalers_mDDD3028DAB1EF2CA1EB10E1109B07EF1FF36B402 (AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* IAdaptivePerformanceSettings_get_AddedScalerViaScan_m1F958CB89985BC484A09533ED8F4BB19B8A8CE58_inline (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) ;
+inline AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* List_1_get_Item_m6B1F68F09033E5116F13F3E5E0F56177E7D7E3A8 (List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* (*) (List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC*, int32_t, const RuntimeMethod*))List_1_get_Item_m02336594E8F76D7313E2BCB7A3ED5ABD13B4D515_gshared)(__this, ___0_index, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScaler_RemoveScaler_m8DCFC71B608E64E86014CF86C97786B053189291 (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IAdaptivePerformanceSettings_ApplyScalerProfileToAllScalers_m9534DBCA9B8AED6F0A886B141A43D5721C0125B5 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t IAdaptivePerformanceSettings_get_IndexerOperationMode_mB1ACA5B743CA85214FCBA3F9FE3CCC8882861A97_inline (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801* IAdaptivePerformanceSettings_get_BatteryModeProvider_mDDDB4F2B3BAC1C25A3DE5EA6CCF87F03765ACA41_inline (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceBatteryModeProvider_OnScalerProfileChanged_m435FF9EF6E3A51527DEB2A2BCE2CD8FB1707C0FE (AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Holder_get_Instance_m1E365C536DFB873655EE11CE03D9E8376F88AB43_inline (const RuntimeMethod* method) ;
+inline void List_1__ctor_m8D27B8EB80A8E40E06195A583C1BC0FF5C5929C2 (List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC*, const RuntimeMethod*))List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceIndexer_GetUnappliedScalers_mF1448787B929CC1573A91F6AEA5B57755BBDD96C (AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* __this, List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC** ___0_scalers, const RuntimeMethod* method) ;
+inline void List_1_AddRange_mE9E101C901DB3643F1C1BB354175397196D8DFD7 (List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC*, RuntimeObject*, const RuntimeMethod*))List_1_AddRange_m655A34E010FCB41069350D2D616558180A0C0AFF_gshared)(__this, ___0_collection, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceIndexer_GetAppliedScalers_m517C2C3C3DA0475642FC747C5873944C36F6D818 (AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* __this, List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC** ___0_scalers, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceIndexer_GetDisabledScalers_m6E2473325473D8805DE11CC024163C2F16444E1B (AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* __this, List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC** ___0_scalers, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___0_handle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7* Type_GetProperties_m090A935168ED8AEE2CE95BDF6D69F3AAAF71B2D6 (Type_t* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass55_0__ctor_m846A5AD4694A13AA2028233DC8E09666D942223C (U3CU3Ec__DisplayClass55_0_t91E074D8E138B9598485EFFDCC2ACD069C25948B* __this, const RuntimeMethod* method) ;
+inline void Predicate_1__ctor_mF3207554DC7170B4320CA043006A804A35EFF67F (Predicate_1_tBF7EBA5C2A3E42224A083F9EBC1E9B19E6708EC6* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Predicate_1_tBF7EBA5C2A3E42224A083F9EBC1E9B19E6708EC6*, RuntimeObject*, intptr_t, const RuntimeMethod*))Predicate_1__ctor_m7D1570CDB641655E3D88721AFB55C6C3AD34B7C3_gshared)(__this, ___0_object, ___1_method, method);
+}
+inline AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* List_1_Find_m33CA812CC1EB581CFDD2478E8A40278406582A69 (List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* __this, Predicate_1_tBF7EBA5C2A3E42224A083F9EBC1E9B19E6708EC6* ___0_match, const RuntimeMethod* method)
+{
+	return ((  AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* (*) (List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC*, Predicate_1_tBF7EBA5C2A3E42224A083F9EBC1E9B19E6708EC6*, const RuntimeMethod*))List_1_Find_m6620F179C7B4BFD1BB040EA342AEBDEC8B2C5B44_gshared)(__this, ___0_match, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_exists, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyInfo_t* Type_GetProperty_mD183124FC8A89121E8368058B327A7750B14281D (Type_t* __this, String_t* ___0_name, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyInfo_GetValue_m89576462107E2A4DF5B7775216AEC29D74FF6088 (PropertyInfo_t* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScaler_Deactivate_m98DCFA0F5BC85FAAFEA24F6A898AF6A25E044E49 (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceScaler_ApplyDefaultSetting_m204740C16BE5461D293C9DA0E61881A481CD93D6_inline (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* __this, AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___0_defaultSetting, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceScaler_ApplyBatteryModeSetting_m9CFD473597C4654941DE842A3D51879391712BC0_inline (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* __this, AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___0_batteryModeSetting, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScaler_Activate_mA03D8E5BEB97C4562CE7D84D67EDAFA2F221389D (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceBatteryModeProvider__ctor_mB37881C9530B9B18FAC9D263C41D8C8B4785970B (AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceNormalModeProvider__ctor_m64D527CA901C5FAA355C5FA2664297E0C9823225 (AdaptivePerformanceNormalModeProvider_t55274D342AA2919B5F48F80C882E83C97CDF4259* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF (ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_Contains_m6D77B121FADA7CA5F397C0FABB65DA62DF03B6C3 (String_t* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+inline uint8_t* Span_1_GetPinnableReference_m55DA180AC02A047DAC0626C7B8CBC2E87626DD0C (Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305* __this, const RuntimeMethod* method)
+{
+	return ((  uint8_t* (*) (Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305*, const RuntimeMethod*))Span_1_GetPinnableReference_mBC5955DDAAEA56F142B5C441DB6FBD96F2AB6ADB_fshared)(__this, method);
+}
+inline int32_t Span_1_get_Length_m8E944E4954E037877A25B9FF6B901F1F901D4769_inline (Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305*, const RuntimeMethod*))Span_1_get_Length_m4CED98A19744D579382FDCEDEF16DBC11586BE1C_fshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ManagedSpanWrapper__ctor_m64EF660BE4BF42BC17706387C68D2BCE779802EF (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* __this, void* ___0_begin, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceProfilerNative_EmitGlobalMetaData_Span_Injected_m934400A6218510113E7ED9D8D6A798E6A913648A (void* ___0_id, int32_t ___1_idLen, int32_t ___2_tag, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___3_data, int32_t ___4_count, int32_t ___5_elementSize, bool ___6_frameData, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Profiler_get_enabled_mEDFF5039F8E763A1B7700FAB358F9DC986370628 (const RuntimeMethod* method) ;
+inline bool Dictionary_2_TryGetValue_m835BB1E6EA8A8BF1242B51E28FD65B43FEF68E2A (Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588* __this, String_t* ___0_key, int32_t* ___1_value, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588*, String_t*, int32_t*, const RuntimeMethod*))Dictionary_2_TryGetValue_m9EA0DABB8074517548421E779A8E1543E77EB958_gshared)(__this, ___0_key, ___1_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A List_1_get_Item_mDA78DC851C2A2AFD4B6D69851028086A16C36306 (List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52 (int32_t ___0_val1, int32_t ___1_val2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3 (String_t* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mA842674624E531600D0F997B6CD23D4B2BAE8C37_inline (List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* __this, ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A ___0_item, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_mFBFA41C3C6DC2DBAD72DEA40463D4F8F203DC63D_inline (List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD*, const RuntimeMethod*))List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline)(__this, method);
+}
+inline void Dictionary_2_set_Item_m038480C0EC13713DBD89A53BE69FF0359501B4C2 (Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588* __this, String_t* ___0_key, int32_t ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588*, String_t*, int32_t, const RuntimeMethod*))Dictionary_2_set_Item_m702162A35B879618F5E72CBF58B2017707A6C189_gshared)(__this, ___0_key, ___1_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_m142CA713CAD941C2CE16D570F1DEDB16F7C8F835 (List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* __this, int32_t ___0_index, ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceProfilerNative_EmitFrameMetaData_TisScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A_m293AE4760D4E4889888ADC97565D52332D24D051 (Guid_t ___0_id, int32_t ___1_tag, List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* ___2_data, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC ProfilerCategory_get_Scripts_m84B0F774438E512DFAF8FD21E0FBE76F00419AFE (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF (CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771* __this, String_t* ___0_name, uint8_t ___1_dataUnit, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomProfilerMarker_1__ctor_m7BF3BE565B57672A5CC0BCBF661FDDFAEE947046 (CustomProfilerMarker_1_tA0C51BD2D723FBDE0847F94BDB56E3F12AF06980* __this, String_t* ___0_name, uint8_t ___1_dataUnit, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Guid__ctor_mAE66BA1C43B4194F4F7991E2E30370E36CBBF830 (Guid_t* __this, String_t* ___0_g, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m66BFBA8EAE64C9504052C5568DA201CD863C522D (List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* __this, const RuntimeMethod* method) ;
+inline void Dictionary_2__ctor_mA3C3860EDE2CDD08BBD68C389377BC89D029D968 (Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588*, const RuntimeMethod*))Dictionary_2__ctor_mE83809F5083F83F04BBB31442CBAB69AA41057E3_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScaler__ctor_m51F8EC53334CCA0838FAD3547EE0C5364B87AE25 (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScaler_Awake_m15E33ACE962BE81B69D4A163A235B8D4C9E933F7 (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScaler_ApplyProfileSettings_m286F287A65484676DDB7005BDA53D00E576F7FEC (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* __this, AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___0_setting, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceRenderSettings_set_DecalsDrawDistance_m57C8E91830C372C53D23C53B4CAF6B0E6DB04DAD_inline (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AdaptivePerformanceRenderSettings_get_DecalsDrawDistance_m8AF659B95A9FE171DEB3E3E78D8D9E9E998979F0_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AdaptivePerformanceScaler_ScaleChanged_m6339C89CD10B18F834CAF4BC3256DD50DCD48F94 (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Application_set_targetFrameRate_mB90EEA60DAE55CD71C38D4B7DFDBE2B34EA6B46F (int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Application_get_targetFrameRate_m5A5B0FC0DFE1EBC940FF49B8237A243F45A630E1 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AdaptivePerformanceScaler_get_IndexerOperationMode_mBCEB5F4041C9D0A80EECE589EAE4DB10FF07E01C (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AdaptivePerformanceIndexer_get_PerformanceAction_m070F83F7D035C744F091DF808F3D663EE4863DAE (AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QualitySettings_set_lodBias_m27C5C958D35E5FE52BB117C3E4069211A690336B (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float QualitySettings_get_lodBias_mFC5A527CC65FE124E6C58757AA11ADCB6F8C9BCD (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Camera_set_layerCullDistances_m4D2749319E09EC88A62CF39446E906E0D4D5391D (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* __this, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveLayerCulling_AsignDefaultValues_m92AA35C0C32EF9B8A0AC95D4C192B1C026998F39 (AdaptiveLayerCulling_t03DF0515F8F69D5FA9D089E93990A1CAC5BC279F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* Camera_get_layerCullDistances_m4D86AC0001E2A5697803433A168A3AA1D794CBCB (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceRenderSettings_set_LutBias_mD3A16CA083C9AF38DEA523BE00E2F26C624EA0B7_inline (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AdaptivePerformanceRenderSettings_get_LutBias_mA1A9D48AD9489390B87E4584569CDE3B68B2FEE1_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceRenderSettings_set_AntiAliasingQualityBias_mC38843192FE28E73C0E5383EDD2A78A65FFF510A_inline (int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AdaptivePerformanceRenderSettings_get_AntiAliasingQualityBias_mEBB5ED9C94908FFBF82393A9C82028602D29B9C3_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AdaptivePerformanceIndexer_get_IdleScale_mF6AD91F7FF6421BF7BA09C5F9253527033291485_inline (AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Min_m888083F74FF5655778F0403BB5E9608BEFDEA8CB_inline (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnDemandRendering_set_renderFrameInterval_mF83F4C6B6C3AE02ED0D4A61388DFE892170B21B8 (int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t OnDemandRendering_get_renderFrameInterval_mC9E8FC6225DCCB074FD3D7BD128734DA321A2CCD_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AdaptivePerformanceScaler_get_CurrentLevel_m85B3844B68CC8F4073075D39C956CD544A4521F2_inline (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Time_set_fixedDeltaTime_m8D8417B234CFF76AF81890D5AF67D8C54EFD189F (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_fixedDeltaTime_m43136893D00AF5D5FE80AD05609558F6E2381381 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveResolution_OnDestroy_m7DEE3DAA369DF15CB793DBD2996030D246A325F6 (AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AdaptiveResolution_IsDynamicResolutionSupported_mB169FE2C1DAB2C59DCD6228489850575929E99B3 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_m918500C1EFB475181349A79989BB79BB36102894 (String_t* ___0_format, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScalableBufferManager_ResizeBuffers_m3E75B5044AD106F7413273B884D313FEE11FEA0A (float ___0_widthScale, float ___1_heightScale, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceRenderSettings_set_RenderScaleMultiplier_mED0853ADAA11163505F525E9CC38EB9A43A7B1EF (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ScalableBufferManager_get_widthScaleFactor_m544DB29370FFD51C8E445BA407B0199116F79EAC (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Resolution_tDF215F567EEFFD07B9A8FB7CEACC08EA6B8B9525 Screen_get_currentResolution_m8FE4C43E4F6EF28E0B85EB94B6C69D1EC5687CCD (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Resolution_get_width_mC55423852D453EEC0B66E692AA3E7F5DE772FB24_inline (Resolution_tDF215F567EEFFD07B9A8FB7CEACC08EA6B8B9525* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ScalableBufferManager_get_heightScaleFactor_mD47126B1D94893B4DC53B57D7678631A058A264B (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Resolution_get_height_mD46754FA3634CA816BE91D1610D1FEBDECCEBE5B_inline (Resolution_tDF215F567EEFFD07B9A8FB7CEACC08EA6B8B9525* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8 (String_t* ___0_format, RuntimeObject* ___1_arg0, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SystemInfo_get_graphicsDeviceType_m2D54A0B94D138727041B29B127D8837165686545 (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceRenderSettings_set_MainLightShadowCascadesCountBias_mACC6785D5482F1D76BA0EEC603A2CFA4C1F52839_inline (int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AdaptivePerformanceRenderSettings_get_MainLightShadowCascadesCountBias_m3947CFDDEBDAEB4946390D6B4974FE71EE198FE7_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceRenderSettings_set_MaxShadowDistanceMultiplier_mD3B0B18E766D1E623C62FEEF8206F7D6E12F663D (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AdaptivePerformanceRenderSettings_get_MaxShadowDistanceMultiplier_mEE56BC01EF9E54E376E829FDA3AD3847C3CF097B_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceRenderSettings_set_ShadowQualityBias_m3E614A29D222410A3245DDC805C52C6593CA4E74_inline (int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AdaptivePerformanceRenderSettings_get_ShadowQualityBias_m8BBA723E51D4603E8F2FBA544145F96075EF0C29_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceRenderSettings_set_MainLightShadowmapResolutionMultiplier_mB000630F0D477CE82AB63A8979C1F5BE9D70B17F (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AdaptivePerformanceRenderSettings_get_MainLightShadowmapResolutionMultiplier_m1C321FC5CE335F500CC453F77D2C5D65AC09FE04_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceRenderSettings_set_SkipFrontToBackSorting_m37BE2B5695FCE439B89E4ED93DD766B5940892CB_inline (bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AdaptivePerformanceRenderSettings_get_SkipFrontToBackSorting_m4E9D5CD20F1869E93DB9FFAD874B607668732D25_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveTransparency_OnDestroy_m42CB56FD4C953B516971ED2B8635DF1A7122F689 (AdaptiveTransparency_tBE9252AF20FDA3FC53FFEC377B4FB02DC14B7E1E* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceRenderSettings_set_SkipTransparentObjects_m3CA3F342845A9D3C790D08E4EB24F0D9FA22DDAB_inline (bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Camera_set_farClipPlane_m84EF39B09573168734613481FD979BFF31C60139 (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Camera_get_farClipPlane_m1D7128B85B5DB866F75FBE8CEBA48335716B67BD (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* __this, const RuntimeMethod* method) ;
+inline void AdaptivePerformanceSubsystemBase_3__ctor_m7CD7EE2DCBF2076E978CC2A7AA8035F145D8EB19 (AdaptivePerformanceSubsystemBase_3_t293E823C3F3068E541C187D465B11F5A60FA60A5* __this, const RuntimeMethod* method)
+{
+	((  void (*) (AdaptivePerformanceSubsystemBase_3_t293E823C3F3068E541C187D465B11F5A60FA60A5*, const RuntimeMethod*))AdaptivePerformanceSubsystemBase_3__ctor_mE449B5C9302D980A5804EFD76F684E1F0F3CACEE_gshared)(__this, method);
+}
+inline APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B* SubsystemWithProvider_3_get_provider_m62A4A023CAEDC5873E1D3C5C56BD6B2788F0F8E9_inline (SubsystemWithProvider_3_t6D46FA89F0C5C3D13496BD54E4F94F94859596BB* __this, const RuntimeMethod* method)
+{
+	return ((  APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B* (*) (SubsystemWithProvider_3_t6D46FA89F0C5C3D13496BD54E4F94F94859596BB*, const RuntimeMethod*))SubsystemWithProvider_3_get_provider_mF41F7632D6BEB0A719F560AB367845F2FEA66B84_gshared_inline)(__this, method);
+}
+inline void SubsystemProvider_1__ctor_m93932EBC18C19FC78118CB92BC372C5509DFA3B8 (SubsystemProvider_1_t23B1212EE93CDE7A93AC42422CEE3D03362A28A9* __this, const RuntimeMethod* method)
+{
+	((  void (*) (SubsystemProvider_1_t23B1212EE93CDE7A93AC42422CEE3D03362A28A9*, const RuntimeMethod*))SubsystemProvider_1__ctor_mB8ED0B938B337D0CB048ED5C5D6727B34B6A2EE5_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceSubsystemDescriptor__ctor_mCD79238EABFCCEE582E5318CEC49E0E82AFBB3E7 (AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* __this, Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA ___0_cinfo, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SubsystemDescriptorStore_RegisterDescriptor_m6DEC96199F95ACCD68822060CEB79CA77AF44F12 (SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5* ___0_descriptor, const RuntimeMethod* method) ;
+inline void List_1__ctor_m54723A5A9FBA7A5FE5E431B3008904C5533E91DC (List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF*, const RuntimeMethod*))List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared)(__this, method);
+}
+inline void SubsystemManager_GetSubsystemDescriptors_TisAdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16_m4E9B7260E5DC3A9E301D525C76323E354D25B223 (List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF* ___0_descriptors, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF*, const RuntimeMethod*))SubsystemManager_GetSubsystemDescriptors_TisIl2CppSharedGenericObject_mB9DA634B838A51556836E3E1B30945FE2C52F28C_gshared)(___0_descriptors, method);
+}
+inline void SubsystemDescriptorWithProvider_2__ctor_m0A4FD51B531669028A39F8CF3DBBB080DA527254 (SubsystemDescriptorWithProvider_2_t0ED3136D58032F3B2C26ABE5BEBCA17BEBEB16B2* __this, const RuntimeMethod* method)
+{
+	((  void (*) (SubsystemDescriptorWithProvider_2_t0ED3136D58032F3B2C26ABE5BEBCA17BEBEB16B2*, const RuntimeMethod*))SubsystemDescriptorWithProvider_2__ctor_m2FB606F7CFF4E84B9BF1EBE10240059ED8E89880_gshared)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Cinfo_get_id_m65946F15BF304FEAAD403ED3EDC213CD9369554B_inline (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SubsystemDescriptorWithProvider_set_id_m4E93140B46C960FFB4723062C55D05D7B551A57B_inline (SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Type_t* Cinfo_get_providerType_mCADBAB20C4FA5BE5D0578C0DCF82512690A9312F_inline (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SubsystemDescriptorWithProvider_set_providerType_m27A630CAFBA225796667E17DE114673056339EA4_inline (SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5* __this, Type_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Type_t* Cinfo_get_subsystemTypeOverride_m46B1FA46EF70E4BBCFA83B3EBB6A39F5FA852AF9_inline (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SubsystemDescriptorWithProvider_set_subsystemTypeOverride_m34C15BBBE4EB41226EF1C0A0C8BB73A0955E0F3E_inline (SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5* __this, Type_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF* AdaptivePerformanceSubsystemRegistry_GetRegisteredDescriptors_m378756B043A73C0752118822CF978F72AB715D7A (const RuntimeMethod* method) ;
+inline Enumerator_t0022B4F71F9EAA946CBBB00F7C8B315DD6E3320C List_1_GetEnumerator_m4E011EC1BAD2A487C38C928324F99DD174083B85 (List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_t0022B4F71F9EAA946CBBB00F7C8B315DD6E3320C (*) (List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF*, const RuntimeMethod*))List_1_GetEnumerator_mD48177D95D4B5D6A9D8E84E2477668C2850DD5D9_gshared)(__this, method);
+}
+inline void Enumerator_Dispose_mBB51DABB69D1B85E2B845410B2D6B0B2A32BA5D8 (Enumerator_t0022B4F71F9EAA946CBBB00F7C8B315DD6E3320C* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_t0022B4F71F9EAA946CBBB00F7C8B315DD6E3320C*, const RuntimeMethod*))Enumerator_Dispose_mFE1EBE6F6425283FEAEAE7C79D02CDE4F9D367E8_fshared)(__this, method);
+}
+inline AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* Enumerator_get_Current_m84977A6C06EBD7E4AB1B21B61554CE521BEC5FC4_inline (Enumerator_t0022B4F71F9EAA946CBBB00F7C8B315DD6E3320C* __this, const RuntimeMethod* method)
+{
+	return ((  AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* (*) (Enumerator_t0022B4F71F9EAA946CBBB00F7C8B315DD6E3320C*, const RuntimeMethod*))Enumerator_get_Current_mA50CED82C4671CC4E1D82333FAC2587F700565D0_gshared_inline)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* SubsystemDescriptorWithProvider_get_id_m9E92FDF45FE9BFB0B28C2AE3EFE475998D01BBC7_inline (SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5* __this, const RuntimeMethod* method) ;
+inline bool Enumerator_MoveNext_m5CCBC7439F2BB2B5846BC87DF1F8E09BA3A7CDBC (Enumerator_t0022B4F71F9EAA946CBBB00F7C8B315DD6E3320C* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Enumerator_t0022B4F71F9EAA946CBBB00F7C8B315DD6E3320C*, const RuntimeMethod*))Enumerator_MoveNext_m2B096A69E95EF2C7A223BA853D66AEC59C4A5C25_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* AdaptivePerformanceSubsystemRegistry_RegisterDescriptor_m76159F8419FDF70F1439A8B7AD1468EBFC4C8F12 (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA ___0_cinfo, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_id_m84D2153E2A1BDECFE6493B5E5FA8776F7913DB70_inline (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_providerType_mEFBA8B8060FF6D27D59585F09D0F26A1C5F69AF9_inline (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA* __this, Type_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverride_m79DBC8798C850ADD6DC96CF64DE6509356C1217A_inline (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA* __this, Type_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* AdaptivePerformanceSubsystemDescriptor_RegisterDescriptor_m4827B36442D4E792CB9192D5B4DA0E3734872773 (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA ___0_cinfo, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceSubsystem__ctor_m345DCFBE5D449D24BBFBBDFD1373DE112BA0E71B (AdaptivePerformanceSubsystem_tBE818A622D29C1A560C740447BA4F0D7343B5214* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void APProvider__ctor_m6513EC5733422321D9673F0876F098510A6A9FBD (APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_PerformanceLevelControlAvailable_m2CC4B0A75E3AFD5BC120AF54616CD414711D6C43_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_CpuPerformanceBoost_m3E92E90A8057FC58D14F8C3F5DC3145D1FB22B00_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_GpuPerformanceBoost_mD2BF46BD6AC8C2AADAB68CF2BD18C40B0C4178F4_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_TemperatureLevel_m555EBE87D974B33FEF190D7C2840D0EB74F3F73D_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_TemperatureTrend_m73694AFE0CEA81D0DC5111AE58EA8987618A6A80_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PerformanceDataRecord_get_ChangeFlags_m16CFF24389B0D33368CDE68198379619E0EEFBCA_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_ChangeFlags_mF8B8F3339A8BE3D98ADC7A99EC7D19D2F404939B_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool PerformanceDataRecord_get_PerformanceLevelControlAvailable_m3AA579DD438FCA8CD6B6CFE65D769F6CBCDB1A25_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_CpuPerformanceLevel_mA326744A851E95BA8E849DAD1E37578AAFD99435_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_GpuPerformanceLevel_m231FA3B8CA050FDB3762ECC3338570CB511E989B_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BasicProvider_get_MaxCpuPerformanceLevel_m84992F94F4D29ED088A9758ED6032E308037AD10 (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BasicProvider_get_MaxGpuPerformanceLevel_m379755AD000DA60FAC2BE9797FDE10630CE190AE (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Version__ctor_m7D8EE608025AE8D7AD8867718BC0AC96A2CFC1F5 (Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* __this, int32_t ___0_major, int32_t ___1_minor, int32_t ___2_build, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_mD75C5E39F124B6F6FB70462FEAA1C26E6D600B70 (List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* __this, ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A ___0_item, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66547
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PerModeScalerSettings__ctor_mFAC0D1F860E4A2B30F7506AC392D15DC4AE422EB (PerModeScalerSettings_t3551C62BC43BA7657909BB9B165C7F742D4C70EE* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66548
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SharedScalerState__ctor_m77ED033ADDECDDAA9CC5DB3C3DF6476D2E2497A0 (SharedScalerState_tDCC30D6639928B6CC0673EC6F884A783E117B7B1* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66549
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m7E15489AC0DAB4E5978FFF66443344F60FF5794A (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* L_0 = (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25*)il2cpp_codegen_object_new(U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25_il2cpp_TypeInfo_var);
+		U3CU3Ec__ctor_m9D555EF682B2DFC5627D23834D2E036409C9012C(L_0, NULL);
+		((U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25_il2cpp_TypeInfo_var))->___U3CU3E9 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25_il2cpp_TypeInfo_var))->___U3CU3E9), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 66550
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m9D555EF682B2DFC5627D23834D2E036409C9012C (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 66551
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_0_m0E4925F7E5F830FD438BF2D5D6AB54F8054B5F1B (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8ADC1761F734FD5D3BA96BD72147C8FD0451F36E);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:363>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral8ADC1761F734FD5D3BA96BD72147C8FD0451F36E);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 7);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< float >::Invoke(17, L_6, (15.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(19, L_7, (60.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_8, ((int32_t)45));
+		return L_8;
+	}
+}
+// Method Definition Index: 66552
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_1_mBA313B14E620EEC691F08403511A0C4B346EC5D4 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8ADC1761F734FD5D3BA96BD72147C8FD0451F36E);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:377>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral8ADC1761F734FD5D3BA96BD72147C8FD0451F36E);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 7);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< float >::Invoke(17, L_6, (30.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(19, L_7, (30.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_8, 1);
+		return L_8;
+	}
+}
+// Method Definition Index: 66553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_2_m29E24754D8257D8C5223ABB7D6A6C8959FFBF351 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF248FC9A3B99A408838E0C7A1B1019FD7EBCC5AC);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:395>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteralF248FC9A3B99A408838E0C7A1B1019FD7EBCC5AC);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 6);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, ((int32_t)9));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.5f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (1.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66554
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_3_mF8D7A3E285F2D5E18EB507B0C00FEA56817BC893 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF248FC9A3B99A408838E0C7A1B1019FD7EBCC5AC);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:398>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteralF248FC9A3B99A408838E0C7A1B1019FD7EBCC5AC);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 6);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.5f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (0.5f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66555
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_4_m60B8616DF7BD4C9069E5F301829A184D973DD4D6 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE388D17835332E550F166A86D448DC530F993FF6);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:407>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteralE388D17835332E550F166A86D448DC530F993FF6);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (1.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66556
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_5_mDC6F2E03788EA2BDA35DDF39467B1FBC8B57F7B6 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE388D17835332E550F166A86D448DC530F993FF6);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:410>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteralE388D17835332E550F166A86D448DC530F993FF6);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (0.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66557
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_6_m16138538330A0BDA443AF2F8CF2FA3A1F496C8A8 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB9224F1101469CE6402B33995DE063ACE95B27C5);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:419>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteralB9224F1101469CE6402B33995DE063ACE95B27C5);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.400000006f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (1.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66558
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_7_mE3B14889055699577B160FF939586D28E54F21D2 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB9224F1101469CE6402B33995DE063ACE95B27C5);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:422>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteralB9224F1101469CE6402B33995DE063ACE95B27C5);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.400000006f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (0.400000006f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66559
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_8_m1C9B815E911053807307781B74277CCE00347651 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFCAF06E8E1FA175CF619155CB2EEA0D3F8C46ABC);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:431>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteralFCAF06E8E1FA175CF619155CB2EEA0D3F8C46ABC);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (1.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66560
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_9_m6D3E5D20079803C80FFDC8B628325BCC2A50A507 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFCAF06E8E1FA175CF619155CB2EEA0D3F8C46ABC);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:434>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteralFCAF06E8E1FA175CF619155CB2EEA0D3F8C46ABC);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (0.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66561
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_10_m9EF33A83F3E3028ED671F445BC575EC0ED5DBA15 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral12CA6ADDAD9731A641A05ADAD44E83BB50DC5037);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:443>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral12CA6ADDAD9731A641A05ADAD44E83BB50DC5037);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 6);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (1.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66562
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_11_mE1292E388B51BF7B18D6B375B3F2D6F041B4A3DA (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral12CA6ADDAD9731A641A05ADAD44E83BB50DC5037);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:446>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral12CA6ADDAD9731A641A05ADAD44E83BB50DC5037);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 6);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (0.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66563
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_12_mA040E98ABF6964EEA41A3597D873B6E0B5300CB1 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral853A9F890B7A62103E2DA4D88598550FEF14A96C);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:455>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral853A9F890B7A62103E2DA4D88598550FEF14A96C);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (1.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66564
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_13_m1F088466BFA8466EF456960EE81BA4ACAA4F978B (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral853A9F890B7A62103E2DA4D88598550FEF14A96C);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:458>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral853A9F890B7A62103E2DA4D88598550FEF14A96C);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (0.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66565
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_14_m796735CAB8B5D637425E6A400D956CE99F0C2BA5 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0D6D01F990FD92ECA780E51008830C79F8745021);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:467>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral0D6D01F990FD92ECA780E51008830C79F8745021);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.150000006f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (1.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66566
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_15_m2A443BCFF5CE6B95EE7D5A07D241E2D1D13B38A4 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0D6D01F990FD92ECA780E51008830C79F8745021);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:470>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral0D6D01F990FD92ECA780E51008830C79F8745021);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.150000006f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (0.150000006f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66567
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_16_mB95EE294F8F04CA3AC546332E0203658070633EE (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral391ABBEA97397F56825F51B32390FAE173FDA5B9);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:479>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral391ABBEA97397F56825F51B32390FAE173FDA5B9);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.150000006f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (1.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66568
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_17_mF5B6ADA6D2E61B8C6B4A89D119C24CFC05DBD6C0 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral391ABBEA97397F56825F51B32390FAE173FDA5B9);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:482>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral391ABBEA97397F56825F51B32390FAE173FDA5B9);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.150000006f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (0.150000006f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66569
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_18_mA313095B9DEF9BB91C03337D8F7BD94B78EE044C (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralBC842E98B3298FC326FB5B7C4F396E36AB78A6EA);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:491>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteralBC842E98B3298FC326FB5B7C4F396E36AB78A6EA);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (1.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66570
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_19_mD9A24AC5CC40A1919764F98D6A4EBD10ED9C04E4 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralBC842E98B3298FC326FB5B7C4F396E36AB78A6EA);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:494>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteralBC842E98B3298FC326FB5B7C4F396E36AB78A6EA);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (0.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66571
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_20_m54490386283B246CA53DD6C77C6247E02A32EFEE (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF0C8B88E789EF2CA8C75105A445BF77B90E19FE3);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:503>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteralF0C8B88E789EF2CA8C75105A445BF77B90E19FE3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (1.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66572
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_21_mF03D17E5CC2CF2186F0854D72DCAA6B06C77C76B (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF0C8B88E789EF2CA8C75105A445BF77B90E19FE3);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:506>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteralF0C8B88E789EF2CA8C75105A445BF77B90E19FE3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (0.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66573
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_22_m4D0A67A6A26DAA865F3D867A4CD97A95D1E1F195 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0D93ED636075E623081409150A223B81D62A0BC4);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:515>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral0D93ED636075E623081409150A223B81D62A0BC4);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (1.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66574
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_23_mF712794C5AB9EF3EFDF96FE824FAFD89460194D7 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0D93ED636075E623081409150A223B81D62A0BC4);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:518>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral0D93ED636075E623081409150A223B81D62A0BC4);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (0.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66575
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_24_mFFD578B4614A1BE655CFBA9C73DDD6DC902262ED (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4CB97CA155405AB24C1707844F9E91B8745C3E8F);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:527>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral4CB97CA155405AB24C1707844F9E91B8745C3E8F);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, ((int32_t)40));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (50.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (1000.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66576
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_25_mF7EFFCD366EB72B1E3800A0436B023D9CC17A518 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4CB97CA155405AB24C1707844F9E91B8745C3E8F);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:530>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral4CB97CA155405AB24C1707844F9E91B8745C3E8F);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (50.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (50.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66577
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_26_m44208346BCEFEDD522B64B515BFB395CDC74D265 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFD256C25FFCB5B88B4F3503AB1C2F86C343A3DE7);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:539>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteralFD256C25FFCB5B88B4F3503AB1C2F86C343A3DE7);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 5);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.5f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (1.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66578
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_27_m2722F15454EF467A24D2024BCADB8663EB1E65E8 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFD256C25FFCB5B88B4F3503AB1C2F86C343A3DE7);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:542>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteralFD256C25FFCB5B88B4F3503AB1C2F86C343A3DE7);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.5f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (0.5f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66579
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_28_mAAA485DF88EA34E38E12D077E0C872E93F10CDE7 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral72028A36447AF378ACA48B17DE072331555F2935);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:551>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral72028A36447AF378ACA48B17DE072331555F2935);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, ((int32_t)20));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.00999999978f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (1.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66580
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_29_m104CEDD5AAB08BEFD91C7BC0868827E3ACD8823C (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral72028A36447AF378ACA48B17DE072331555F2935);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:554>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral72028A36447AF378ACA48B17DE072331555F2935);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.00999999978f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (0.00999999978f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66581
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_30_m44FBCDD9C4089752E122DD66A5F5310B9C05CC1F (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1B1889DD957D0331955CF5DFFDA9DCE2E54A3201);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:563>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral1B1889DD957D0331955CF5DFFDA9DCE2E54A3201);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, ((int32_t)40));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.00999999978f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (1.0f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66582
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_31_mC197F40789F3A8A7C165FB7AA9BA92F3F4D0A446 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1B1889DD957D0331955CF5DFFDA9DCE2E54A3201);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:566>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral1B1889DD957D0331955CF5DFFDA9DCE2E54A3201);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_6, 1);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(17, L_7, (0.00999999978f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< float >::Invoke(19, L_8, (0.00999999978f));
+		return L_8;
+	}
+}
+// Method Definition Index: 66583
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_32_m566E8162003BB60532D4B810DE060FB27B85C520 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral519758FC878CDCCEC4DD92E909BF09066D34E36D);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:575>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral519758FC878CDCCEC4DD92E909BF09066D34E36D);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 7);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< float >::Invoke(17, L_6, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(19, L_7, (60.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_8, ((int32_t)59));
+		return L_8;
+	}
+}
+// Method Definition Index: 66584
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec_U3C_cctorU3Eb__97_33_mFC23C88122291F447F44C47A93AAD934A6FE6BB7 (U3CU3Ec_tEE3B276174BD37FC0C4685D6CFA9F78420A97F25* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral519758FC878CDCCEC4DD92E909BF09066D34E36D);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:578>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)il2cpp_codegen_object_new(AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019(L_0, NULL);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(5, L_1, _stringLiteral519758FC878CDCCEC4DD92E909BF09066D34E36D);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_2 = L_1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< bool >::Invoke(7, L_2, (bool)0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2;
+		NullCheck(L_3);
+		VirtualActionInvoker1< float >::Invoke(9, L_3, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4 = L_3;
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(11, L_4, 2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int32_t >::Invoke(13, L_5, 7);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_6 = L_5;
+		NullCheck(L_6);
+		VirtualActionInvoker1< float >::Invoke(17, L_6, (1.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_7 = L_6;
+		NullCheck(L_7);
+		VirtualActionInvoker1< float >::Invoke(19, L_7, (60.0f));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_8 = L_7;
+		NullCheck(L_8);
+		VirtualActionInvoker1< int32_t >::Invoke(15, L_8, ((int32_t)59));
+		return L_8;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66585
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass17_0__ctor_mF30763027DEAC06679EABC5EC577D18933107AE2 (U3CU3Ec__DisplayClass17_0_tEAEABB03B840175A22DC646E97BDBE4C30527D41* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 66586
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec__DisplayClass17_0_U3CGetWrapperU3Eb__0_m6084B26A10AA4D1E8811195A6BBAD02B5DF331EC (U3CU3Ec__DisplayClass17_0_tEAEABB03B840175A22DC646E97BDBE4C30527D41* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:648>
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_0 = __this->___U3CU3E4__this;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = AdaptivePerformanceScalerSettings_get_OperationMode_mE1470EFC3C532E861F90585DE651707939943A13_inline(L_0, NULL);
+		if ((!(((uint32_t)L_1) == ((uint32_t)1))))
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:650>
+		PerModeScalerSettings_t3551C62BC43BA7657909BB9B165C7F742D4C70EE* L_2 = __this->___battery;
+		NullCheck(L_2);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_3 = L_2->___settings;
+		return L_3;
+	}
+
+IL_001a:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:651>
+		PerModeScalerSettings_t3551C62BC43BA7657909BB9B165C7F742D4C70EE* L_4 = __this->___normal;
+		NullCheck(L_4);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_5 = L_4->___settings;
+		return L_5;
+	}
+}
+// Method Definition Index: 66587
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* U3CU3Ec__DisplayClass17_0_U3CGetWrapperU3Eb__1_m2C3F9E64EF67E7E5B4001134A0B745C694D6A399 (U3CU3Ec__DisplayClass17_0_tEAEABB03B840175A22DC646E97BDBE4C30527D41* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:654>
+		SharedScalerState_tDCC30D6639928B6CC0673EC6F884A783E117B7B1* L_0 = __this->___shared;
+		NullCheck(L_0);
+		String_t* L_1 = L_0->___displayName;
+		return L_1;
+	}
+}
+// Method Definition Index: 66588
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass17_0_U3CGetWrapperU3Eb__2_m252B814147433822825DCCE7920A9E30F4D9B235 (U3CU3Ec__DisplayClass17_0_tEAEABB03B840175A22DC646E97BDBE4C30527D41* __this, String_t* ___0_val, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:655>
+		SharedScalerState_tDCC30D6639928B6CC0673EC6F884A783E117B7B1* L_0 = __this->___shared;
+		String_t* L_1 = ___0_val;
+		NullCheck(L_0);
+		L_0->___displayName = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&L_0->___displayName), (void*)L_1);
+		return;
+	}
+}
+// Method Definition Index: 66589
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec__DisplayClass17_0_U3CGetWrapperU3Eb__3_m0C9471E3C6B8A5F4292641A8E374B2DAEC78550F (U3CU3Ec__DisplayClass17_0_tEAEABB03B840175A22DC646E97BDBE4C30527D41* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:656>
+		PerModeScalerSettings_t3551C62BC43BA7657909BB9B165C7F742D4C70EE* L_0 = __this->___normal;
+		NullCheck(L_0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0->___settings;
+		return L_1;
+	}
+}
+// Method Definition Index: 66590
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* U3CU3Ec__DisplayClass17_0_U3CGetWrapperU3Eb__4_m8258248315751A88F981F39FC61B584AF4712FFA (U3CU3Ec__DisplayClass17_0_tEAEABB03B840175A22DC646E97BDBE4C30527D41* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:657>
+		PerModeScalerSettings_t3551C62BC43BA7657909BB9B165C7F742D4C70EE* L_0 = __this->___battery;
+		NullCheck(L_0);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_1 = L_0->___settings;
+		return L_1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66591
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AdaptivePerformanceScalerSettingsBase_get_name_mDA139B69C2A2CF5042FF77DD3813DB12709A1B38 (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1186>
+		String_t* L_0 = __this->___m_Name;
+		return L_0;
+	}
+}
+// Method Definition Index: 66592
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerSettingsBase_set_name_mA2F26AA4FD8C0FA5D48A2BC6DA2591202B4D3ADE (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, String_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1187>
+		String_t* L_0 = ___0_value;
+		__this->___m_Name = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Name), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1187>
+		return;
+	}
+}
+// Method Definition Index: 66593
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AdaptivePerformanceScalerSettingsBase_get_enabled_m7EAC860D9CAF5D3DEF8558777DB495C48A4FABDB (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1198>
+		bool L_0 = __this->___m_Enabled;
+		return L_0;
+	}
+}
+// Method Definition Index: 66594
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerSettingsBase_set_enabled_m9B3D9F22066BFBB500FA12882D1B46A2C14560CC (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1199>
+		bool L_0 = ___0_value;
+		__this->___m_Enabled = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1199>
+		return;
+	}
+}
+// Method Definition Index: 66595
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AdaptivePerformanceScalerSettingsBase_get_scale_m30A22B35DC63B6B13CC38F3999D6A9B9DC52AA57 (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1210>
+		float L_0 = __this->___m_Scale;
+		return L_0;
+	}
+}
+// Method Definition Index: 66596
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerSettingsBase_set_scale_mAA0FBD9983CA1C43C5EDE2D69D92BE9DE376DF2F (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1211>
+		float L_0 = ___0_value;
+		__this->___m_Scale = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1211>
+		return;
+	}
+}
+// Method Definition Index: 66597
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AdaptivePerformanceScalerSettingsBase_get_visualImpact_mD506BFABB808C296ACE06C8FE56B5774B23EB30F (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1222>
+		int32_t L_0 = __this->___m_VisualImpact;
+		return L_0;
+	}
+}
+// Method Definition Index: 66598
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerSettingsBase_set_visualImpact_m6938FAE2E15AE444753F392F099E28F84172C2EC (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1223>
+		int32_t L_0 = ___0_value;
+		__this->___m_VisualImpact = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1223>
+		return;
+	}
+}
+// Method Definition Index: 66599
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AdaptivePerformanceScalerSettingsBase_get_target_m0ECA4023E45D4CE99ED0BB7B6589D17CDB5258F4 (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1234>
+		int32_t L_0 = __this->___m_Target;
+		return L_0;
+	}
+}
+// Method Definition Index: 66600
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerSettingsBase_set_target_m6FC1DEE2FDC983EBF6DEADE07BD21FCE60FFCACB (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1235>
+		int32_t L_0 = ___0_value;
+		__this->___m_Target = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1235>
+		return;
+	}
+}
+// Method Definition Index: 66601
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AdaptivePerformanceScalerSettingsBase_get_maxLevel_m070597DC2DC46B2261582C6BA4CEDCE16DE1F2F7 (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1246>
+		int32_t L_0 = __this->___m_MaxLevel;
+		return L_0;
+	}
+}
+// Method Definition Index: 66602
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerSettingsBase_set_maxLevel_m723FBA5B594501C50D5C39B4B65D5D9AAEED705B (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1247>
+		int32_t L_0 = ___0_value;
+		__this->___m_MaxLevel = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1247>
+		return;
+	}
+}
+// Method Definition Index: 66603
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AdaptivePerformanceScalerSettingsBase_get_minBound_m644BC59DCE80AC5DB824864F609508090DDAF480 (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1258>
+		float L_0 = __this->___m_MinBound;
+		return L_0;
+	}
+}
+// Method Definition Index: 66604
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerSettingsBase_set_minBound_mB4C22A39A44394DD4A6B663570087694E39C7AD2 (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1259>
+		float L_0 = ___0_value;
+		__this->___m_MinBound = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1259>
+		return;
+	}
+}
+// Method Definition Index: 66605
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AdaptivePerformanceScalerSettingsBase_get_maxBound_m36378F0DFE5BDADAEFA3FA0D8DA8AB095F2AF8B5 (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1270>
+		float L_0 = __this->___m_MaxBound;
+		return L_0;
+	}
+}
+// Method Definition Index: 66606
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerSettingsBase_set_maxBound_mF2D8D8468AC27667DB038FF31944D5FB7FC195B7 (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1271>
+		float L_0 = ___0_value;
+		__this->___m_MaxBound = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1271>
+		return;
+	}
+}
+// Method Definition Index: 66607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* AdaptivePerformanceScalerSettingsBase_GetNormalModeSetting_m81018A5FDC897A9AFBDE90F1741515A1E81CA9C5 (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1297>
+		return __this;
+	}
+}
+// Method Definition Index: 66608
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* AdaptivePerformanceScalerSettingsBase_GetBatteryModeSetting_mE4AB64346810658E3C44B753C53C2F18AE5EACB9 (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1306>
+		return __this;
+	}
+}
+// Method Definition Index: 66609
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerSettingsBase__ctor_m0C179409FDBA22AC392E8533EB25F1C141CD0019 (AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9DE6D4768EA039BD98423DCFF6932448B95053AB);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1179>
+		__this->___m_Name = _stringLiteral9DE6D4768EA039BD98423DCFF6932448B95053AB;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Name), (void*)_stringLiteral9DE6D4768EA039BD98423DCFF6932448B95053AB);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1203>
+		__this->___m_Scale = (-1.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1227>
+		__this->___m_Target = 1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1239>
+		__this->___m_MaxLevel = 1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1251>
+		__this->___m_MinBound = (-1.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1263>
+		__this->___m_MaxBound = (-1.0f);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66610
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_Awake_mE79F4A91AF478BDE15766E60883F5690795B0EEC (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* V_0 = NULL;
+	int32_t V_1 = 0;
+	AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* G_B5_0 = NULL;
+	AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* G_B4_0 = NULL;
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1324>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_0;
+		L_0 = IAdaptivePerformanceSettings_get_ScalerProfiles_mA65CC841C6917423736E33CDACC08B2B7C02C6B5_inline(__this, NULL);
+		if (L_0)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1325>
+		return;
+	}
+
+IL_0009:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1326>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_1;
+		L_1 = IAdaptivePerformanceSettings_get_ScalerProfiles_mA65CC841C6917423736E33CDACC08B2B7C02C6B5_inline(__this, NULL);
+		V_0 = L_1;
+		V_1 = 0;
+		goto IL_0026;
+	}
+
+IL_0014:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1326>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_2 = V_0;
+		int32_t L_3 = V_1;
+		NullCheck(L_2);
+		int32_t L_4 = L_3;
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1327>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_6 = L_5;
+		if (L_6)
+		{
+			G_B5_0 = L_6;
+			goto IL_001d;
+		}
+		G_B4_0 = L_6;
+	}
+	{
+		goto IL_0022;
+	}
+
+IL_001d:
+	{
+		NullCheck((AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12*)G_B5_0);
+		AdaptivePerformanceScalerSettings_MigrateToPerModeLayout_m87C25CAB5C6332BFA9E1BEA3A82CEEB2D425CBD4((AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12*)G_B5_0, NULL);
+	}
+
+IL_0022:
+	{
+		int32_t L_7 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_7, 1));
+	}
+
+IL_0026:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1326>
+		int32_t L_8 = V_1;
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_9 = V_0;
+		NullCheck(L_9);
+		int32_t L_10 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_9)->max_length),NULL));
+		if ((((int32_t)L_8) < ((int32_t)L_10)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1328>
+		return;
+	}
+}
+// Method Definition Index: 66611
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IAdaptivePerformanceSettings_get_logging_mEC77B6BE0A5200063A95F505842AB09EF6827E4E (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1342>
+		bool L_0 = __this->___m_Logging;
+		return L_0;
+	}
+}
+// Method Definition Index: 66612
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_set_logging_m9A1EBC5C43092EF22AC96DEF4923A62692256917 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1343>
+		bool L_0 = ___0_value;
+		__this->___m_Logging = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1343>
+		return;
+	}
+}
+// Method Definition Index: 66613
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IAdaptivePerformanceSettings_get_automaticPerformanceMode_mD793954A9D97EADF3CB538A7B9A0AE65DB244D5D (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1355>
+		bool L_0 = __this->___m_AutomaticPerformanceModeEnabled;
+		return L_0;
+	}
+}
+// Method Definition Index: 66614
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_set_automaticPerformanceMode_m0108325DE0E60DC3D18C4C7FD163DAE09619F4AB (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1356>
+		bool L_0 = ___0_value;
+		__this->___m_AutomaticPerformanceModeEnabled = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1356>
+		return;
+	}
+}
+// Method Definition Index: 66615
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IAdaptivePerformanceSettings_get_automaticGameMode_mD95EB502B0BF1E6D48F66256038CA9051D088AD9 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1367>
+		bool L_0 = __this->___m_AutomaticGameModeEnabled;
+		return L_0;
+	}
+}
+// Method Definition Index: 66616
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_set_automaticGameMode_mC66A440FBBB9782095C94A2CF5FC7964C6CD7C55 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1368>
+		bool L_0 = ___0_value;
+		__this->___m_AutomaticGameModeEnabled = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1368>
+		return;
+	}
+}
+// Method Definition Index: 66617
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IAdaptivePerformanceSettings_get_enableBoostOnStartup_m927E5BDED84D834A0EA4571831CA7A9661833698 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1379>
+		bool L_0 = __this->___m_EnableBoostOnStartup;
+		return L_0;
+	}
+}
+// Method Definition Index: 66618
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_set_enableBoostOnStartup_m8EA8C79855672398415DFF320AD052136690E640 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1380>
+		bool L_0 = ___0_value;
+		__this->___m_EnableBoostOnStartup = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1380>
+		return;
+	}
+}
+// Method Definition Index: 66619
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IAdaptivePerformanceSettings_get_statsLoggingFrequencyInFrames_m0B28DA9AB5EECBA35C8F4D7596F0D66B79817A1A (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1394>
+		int32_t L_0 = __this->___m_StatsLoggingFrequencyInFrames;
+		return L_0;
+	}
+}
+// Method Definition Index: 66620
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_set_statsLoggingFrequencyInFrames_m4434640565A8D24B6DEDC48E81FB0F73BB11D02A (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1395>
+		int32_t L_0 = ___0_value;
+		__this->___m_StatsLoggingFrequencyInFrames = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1395>
+		return;
+	}
+}
+// Method Definition Index: 66621
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceIndexerSettings_t23D2D645298FDEC410FC3F0D64198581FD2BC2BA* IAdaptivePerformanceSettings_get_indexerSettings_m5CDEB12F27EE7A0CD92161FF47A497603E82B56D (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1406>
+		AdaptivePerformanceIndexerSettings_t23D2D645298FDEC410FC3F0D64198581FD2BC2BA* L_0 = __this->___m_IndexerSettings;
+		return L_0;
+	}
+}
+// Method Definition Index: 66622
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_set_indexerSettings_m821A451FBC879C8D75A2704C993CE76B781108DD (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, AdaptivePerformanceIndexerSettings_t23D2D645298FDEC410FC3F0D64198581FD2BC2BA* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1407>
+		AdaptivePerformanceIndexerSettings_t23D2D645298FDEC410FC3F0D64198581FD2BC2BA* L_0 = ___0_value;
+		__this->___m_IndexerSettings = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_IndexerSettings), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1407>
+		return;
+	}
+}
+// Method Definition Index: 66623
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1415>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_0;
+		L_0 = IAdaptivePerformanceSettings_get_ActiveScalerProfile_m39E3173B3E19F790D9602A1A342D07C3BD7B94A1_inline(__this, NULL);
+		return (AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12*)L_0;
+	}
+}
+// Method Definition Index: 66624
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_set_scalerSettings_m3147A89365AA1D769FF6664D4BAC3872A191D20C (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* V_0 = NULL;
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1419>
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_0 = ___0_value;
+		V_0 = ((AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6*)IsInstClass((RuntimeObject*)L_0, AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6_il2cpp_TypeInfo_var));
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1421>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_2 = V_0;
+		IAdaptivePerformanceSettings_set_ActiveScalerProfile_mA22C2EDBEEC6E50BFD5F0F3C328586F7A25FF658_inline(__this, L_2, NULL);
+		return;
+	}
+
+IL_0012:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1423>
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_3 = ___0_value;
+		if (!L_3)
+		{
+			goto IL_0051;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1426>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_4;
+		L_4 = IAdaptivePerformanceSettings_get_ActiveScalerProfile_m39E3173B3E19F790D9602A1A342D07C3BD7B94A1_inline(__this, NULL);
+		if (L_4)
+		{
+			goto IL_003c;
+		}
+	}
+	{
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_5 = __this->___m_scalerProfileList;
+		if (!L_5)
+		{
+			goto IL_003c;
+		}
+	}
+	{
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_6 = __this->___m_scalerProfileList;
+		NullCheck(L_6);
+		if (!(((RuntimeArray*)L_6)->max_length))
+		{
+			goto IL_003c;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1428>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_7 = __this->___m_scalerProfileList;
+		NullCheck(L_7);
+		int32_t L_8 = 0;
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_9 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
+		IAdaptivePerformanceSettings_set_ActiveScalerProfile_mA22C2EDBEEC6E50BFD5F0F3C328586F7A25FF658_inline(__this, L_9, NULL);
+	}
+
+IL_003c:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1430>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_10;
+		L_10 = IAdaptivePerformanceSettings_get_ActiveScalerProfile_m39E3173B3E19F790D9602A1A342D07C3BD7B94A1_inline(__this, NULL);
+		if (!L_10)
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1432>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_11;
+		L_11 = IAdaptivePerformanceSettings_get_ActiveScalerProfile_m39E3173B3E19F790D9602A1A342D07C3BD7B94A1_inline(__this, NULL);
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_12 = ___0_value;
+		NullCheck((AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12*)L_11);
+		AdaptivePerformanceScalerSettings_ApplySettings_m0784F3CD94884D013A17B9872CAC63FF0863CFB0((AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12*)L_11, L_12, NULL);
+		return;
+	}
+
+IL_0051:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1437>
+		IAdaptivePerformanceSettings_set_ActiveScalerProfile_mA22C2EDBEEC6E50BFD5F0F3C328586F7A25FF658_inline(__this, (AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6*)NULL, NULL);
+	}
+
+IL_0058:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1439>
+		return;
+	}
+}
+// Method Definition Index: 66625
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* IAdaptivePerformanceSettings_get_ScalerProfiles_mA65CC841C6917423736E33CDACC08B2B7C02C6B5 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1446>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_0 = __this->___m_scalerProfileList;
+		return L_0;
+	}
+}
+// Method Definition Index: 66626
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* IAdaptivePerformanceSettings_get_ActiveScalerProfile_m39E3173B3E19F790D9602A1A342D07C3BD7B94A1 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1462>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_0 = __this->___m_ActiveScalerProfile;
+		return L_0;
+	}
+}
+// Method Definition Index: 66627
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_set_ActiveScalerProfile_mA22C2EDBEEC6E50BFD5F0F3C328586F7A25FF658 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1463>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_0 = ___0_value;
+		__this->___m_ActiveScalerProfile = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ActiveScalerProfile), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 66628
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* IAdaptivePerformanceSettings_get_ActiveModeProvider_mEDEC28B19B9CC52069366C7B0982275DE0DEE296 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1473>
+		RuntimeObject* L_0 = __this->___m_ActiveModeProvider;
+		return L_0;
+	}
+}
+// Method Definition Index: 66629
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_set_ActiveModeProvider_mF75726FDB5BDC58FA8992DAFBD2F44D799028ABE (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1477>
+		RuntimeObject* L_0 = ___0_value;
+		__this->___m_ActiveModeProvider = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ActiveModeProvider), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1478>
+		return;
+	}
+}
+// Method Definition Index: 66630
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* IAdaptivePerformanceSettings_get_AddedScalerViaScan_m1F958CB89985BC484A09533ED8F4BB19B8A8CE58 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1487>
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_0 = __this->___m_AddedScalerViaScan;
+		return L_0;
+	}
+}
+// Method Definition Index: 66631
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_set_AddedScalerViaScan_m317E4797E0DC4DDF8BD7D1F536AE783DA96D4E8D (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1488>
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_0 = ___0_value;
+		__this->___m_AddedScalerViaScan = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_AddedScalerViaScan), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1488>
+		return;
+	}
+}
+// Method Definition Index: 66632
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801* IAdaptivePerformanceSettings_get_BatteryModeProvider_mDDDB4F2B3BAC1C25A3DE5EA6CCF87F03765ACA41 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1511>
+		AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801* L_0 = __this->___m_BatteryModeProvider;
+		return L_0;
+	}
+}
+// Method Definition Index: 66633
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceNormalModeProvider_t55274D342AA2919B5F48F80C882E83C97CDF4259* IAdaptivePerformanceSettings_get_NormalModeProvider_m4136F339695386BCD21B64464297B71E8B1FE44B (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1518>
+		AdaptivePerformanceNormalModeProvider_t55274D342AA2919B5F48F80C882E83C97CDF4259* L_0 = __this->___m_NormalModeProvider;
+		return L_0;
+	}
+}
+// Method Definition Index: 66634
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IAdaptivePerformanceSettings_get_IndexerOperationMode_mB1ACA5B743CA85214FCBA3F9FE3CCC8882861A97 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1529>
+		int32_t L_0 = __this->___m_IndexerOperationMode;
+		return L_0;
+	}
+}
+// Method Definition Index: 66635
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_set_IndexerOperationMode_m3E6B75BF3A2F8E8536A9702AD6B01A4565C00E2C (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1532>
+		int32_t L_0 = ___0_value;
+		__this->___m_IndexerOperationMode = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1533>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_1;
+		L_1 = IAdaptivePerformanceSettings_get_ActiveScalerProfile_m39E3173B3E19F790D9602A1A342D07C3BD7B94A1_inline(__this, NULL);
+		if (!L_1)
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1534>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_2;
+		L_2 = IAdaptivePerformanceSettings_get_ActiveScalerProfile_m39E3173B3E19F790D9602A1A342D07C3BD7B94A1_inline(__this, NULL);
+		int32_t L_3 = ___0_value;
+		NullCheck((AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12*)L_2);
+		AdaptivePerformanceScalerSettings_set_OperationMode_m13ED24F3F33E73268A526362A39FFE23F6CFF481_inline((AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12*)L_2, L_3, NULL);
+	}
+
+IL_001b:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1535>
+		return;
+	}
+}
+// Method Definition Index: 66636
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_AddScalerProfileWithDefaultScalers_m0305213BBA1265C5BB2DCFA57834FF7FDDD16101 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, String_t* ___0_name, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_Resize_TisAdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6_mE40844EC489456E80B43425BF588E9E9CADC903F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6C56FB9F4031E0297F0291EB77E21921835BBF20);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
+	AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* V_0 = NULL;
+	int32_t V_1 = 0;
+	AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* V_2 = NULL;
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1544>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_0;
+		L_0 = IAdaptivePerformanceSettings_get_ScalerProfiles_mA65CC841C6917423736E33CDACC08B2B7C02C6B5_inline(__this, NULL);
+		V_0 = L_0;
+		V_1 = 0;
+		goto IL_0037;
+	}
+
+IL_000b:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1544>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_1 = V_0;
+		int32_t L_2 = V_1;
+		NullCheck(L_1);
+		int32_t L_3 = L_2;
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
+		V_2 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1546>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_5 = V_2;
+		NullCheck(L_5);
+		String_t* L_6;
+		L_6 = AdaptivePerformanceScalerProfile_get_Name_mDB80B3B19A1509D3E4F7E933B882979D61175452_inline(L_5, NULL);
+		String_t* L_7 = ___0_name;
+		bool L_8;
+		L_8 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_6, L_7, NULL);
+		if (!L_8)
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1548>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_9 = V_2;
+		NullCheck(L_9);
+		String_t* L_10;
+		L_10 = AdaptivePerformanceScalerProfile_get_Name_mDB80B3B19A1509D3E4F7E933B882979D61175452_inline(L_9, NULL);
+		String_t* L_11;
+		L_11 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_10, _stringLiteral6C56FB9F4031E0297F0291EB77E21921835BBF20, NULL);
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9((RuntimeObject*)L_11, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1549>
+		return;
+	}
+
+IL_0033:
+	{
+		int32_t L_12 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_12, 1));
+	}
+
+IL_0037:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1544>
+		int32_t L_13 = V_1;
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_14 = V_0;
+		NullCheck(L_14);
+		int32_t L_15 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_14)->max_length),NULL));
+		if ((((int32_t)L_13) < ((int32_t)L_15)))
+		{
+			goto IL_000b;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1552>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94** L_16 = (AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94**)(&__this->___m_scalerProfileList);
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_17 = __this->___m_scalerProfileList;
+		NullCheck(L_17);
+		int32_t L_18 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_17)->max_length),NULL));
+		Array_Resize_TisAdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6_mE40844EC489456E80B43425BF588E9E9CADC903F(L_16, ((int32_t)il2cpp_codegen_add(L_18, 1)), Array_Resize_TisAdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6_mE40844EC489456E80B43425BF588E9E9CADC903F_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1553>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_19 = __this->___m_scalerProfileList;
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_20 = L_19;
+		NullCheck(L_20);
+		int32_t L_21 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_20)->max_length),NULL));
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_22 = (AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6*)il2cpp_codegen_object_new(AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerProfile__ctor_mF2478CB17EFD0E10601B3A29D9568B41DE178D0B(L_22, NULL);
+		NullCheck(L_20);
+		ArrayElementTypeCheck (L_20, L_22);
+		(L_20)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_21, 1))), (AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6*)L_22);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1554>
+		String_t* L_23 = ___0_name;
+		bool L_24;
+		L_24 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_23, NULL);
+		if (L_24)
+		{
+			goto IL_007d;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1556>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_25 = __this->___m_scalerProfileList;
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_26 = L_25;
+		NullCheck(L_26);
+		int32_t L_27 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_26)->max_length),NULL));
+		NullCheck(L_26);
+		int32_t L_28 = ((int32_t)il2cpp_codegen_subtract(L_27, 1));
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_29 = (L_26)->GetAt(static_cast<il2cpp_array_size_t>(L_28));
+		String_t* L_30 = ___0_name;
+		NullCheck(L_29);
+		AdaptivePerformanceScalerProfile_set_Name_m97EA6B652686180A380BCA9D9F2678DD25A5668F_inline(L_29, L_30, NULL);
+	}
+
+IL_007d:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1558>
+		return;
+	}
+}
+// Method Definition Index: 66637
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_DeleteScalerProfileAt_m7C38FA508A6F76E52760DBD03EF9BDB61738F4EE (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, int32_t ___0_index, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1565>
+		int32_t L_0 = ___0_index;
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_1;
+		L_1 = IAdaptivePerformanceSettings_get_ScalerProfiles_mA65CC841C6917423736E33CDACC08B2B7C02C6B5_inline(__this, NULL);
+		NullCheck(L_1);
+		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
+		if ((((int32_t)L_0) >= ((int32_t)L_2)))
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		int32_t L_3 = ___0_index;
+		if ((((int32_t)L_3) >= ((int32_t)0)))
+		{
+			goto IL_0010;
+		}
+	}
+
+IL_000f:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1565>
+		return;
+	}
+
+IL_0010:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1566>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_4;
+		L_4 = IAdaptivePerformanceSettings_get_ScalerProfiles_mA65CC841C6917423736E33CDACC08B2B7C02C6B5_inline(__this, NULL);
+		NullCheck(L_4);
+		int32_t L_5 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_4)->max_length),NULL));
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_6 = (AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94*)(AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94*)SZArrayNew(AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_subtract(L_5, 1)));
+		V_0 = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1567>
+		V_1 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1568>
+		V_2 = 0;
+		goto IL_003d;
+	}
+
+IL_0026:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1570>
+		int32_t L_7 = V_2;
+		int32_t L_8 = ___0_index;
+		if ((((int32_t)L_7) == ((int32_t)L_8)))
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1572>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_9 = V_0;
+		int32_t L_10 = V_1;
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_11;
+		L_11 = IAdaptivePerformanceSettings_get_ScalerProfiles_mA65CC841C6917423736E33CDACC08B2B7C02C6B5_inline(__this, NULL);
+		int32_t L_12 = V_2;
+		NullCheck(L_11);
+		int32_t L_13 = L_12;
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_14 = (L_11)->GetAt(static_cast<il2cpp_array_size_t>(L_13));
+		NullCheck(L_9);
+		ArrayElementTypeCheck (L_9, L_14);
+		(L_9)->SetAt(static_cast<il2cpp_array_size_t>(L_10), (AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6*)L_14);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1573>
+		int32_t L_15 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_15, 1));
+	}
+
+IL_0039:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1568>
+		int32_t L_16 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_16, 1));
+	}
+
+IL_003d:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1568>
+		int32_t L_17 = V_2;
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_18;
+		L_18 = IAdaptivePerformanceSettings_get_ScalerProfiles_mA65CC841C6917423736E33CDACC08B2B7C02C6B5_inline(__this, NULL);
+		NullCheck(L_18);
+		int32_t L_19 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_18)->max_length),NULL));
+		if ((((int32_t)L_17) < ((int32_t)L_19)))
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1576>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_20 = V_0;
+		__this->___m_scalerProfileList = L_20;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_scalerProfileList), (void*)L_20);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1577>
+		return;
+	}
+}
+// Method Definition Index: 66638
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_LoadScalerProfile_m53F573CF35F1127CAE215F7D5BA011E19AC60C7F (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, String_t* ___0_scalerProfileName, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1572A4AA832F8112E4814205C788C8E5BB2729D8);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1E474CD1F681E537673C56EFB7D004175C5FF6E9);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral38331D8DFC0BF56A86787B976D6E401183BFD8C9);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral389748DB93AE40EE556525621937B04870D49935);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4EB466CE846990B544F0A3B4B4CA468A7FFB00E6);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8F75ECDB116DCBBF6FC5A38C92B230BE664085FE);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA0A68774524BF20386F5F54775D1259D1ACF4CDF);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA8FC93E23C7D7A332490C20B004B1573EE372EC);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFD24B013E2C845111588A1BE07E0D340F60B080D);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_StaticInit);
+	int32_t V_0 = 0;
+	AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* V_1 = NULL;
+	int32_t V_2 = 0;
+	AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801* G_B32_0 = NULL;
+	AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801* G_B31_0 = NULL;
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1586>
+		String_t* L_0 = ___0_scalerProfileName;
+		if (!L_0)
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		String_t* L_1 = ___0_scalerProfileName;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_1, NULL);
+		if ((((int32_t)L_2) > ((int32_t)0)))
+		{
+			goto IL_001c;
+		}
+	}
+
+IL_000c:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1588>
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_3;
+		L_3 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		CHECKED_LOCAL_INIT(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_StaticInit,(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		APLog_Debug_mDC85EE0824118772CA816579C4D55ABB42B30CF5(_stringLiteral38331D8DFC0BF56A86787B976D6E401183BFD8C9, L_3, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1589>
+		return;
+	}
+
+IL_001c:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1591>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_4 = __this->___m_scalerProfileList;
+		NullCheck(L_4);
+		if ((((RuntimeArray*)L_4)->max_length))
+		{
+			goto IL_0035;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1593>
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_5;
+		L_5 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		CHECKED_LOCAL_INIT(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_StaticInit,(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		APLog_Debug_mDC85EE0824118772CA816579C4D55ABB42B30CF5(_stringLiteral1572A4AA832F8112E4814205C788C8E5BB2729D8, L_5, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1594>
+		return;
+	}
+
+IL_0035:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1597>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_6;
+		L_6 = IAdaptivePerformanceSettings_get_ActiveScalerProfile_m39E3173B3E19F790D9602A1A342D07C3BD7B94A1_inline(__this, NULL);
+		if (!L_6)
+		{
+			goto IL_0075;
+		}
+	}
+	{
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_7;
+		L_7 = IAdaptivePerformanceSettings_get_ActiveScalerProfile_m39E3173B3E19F790D9602A1A342D07C3BD7B94A1_inline(__this, NULL);
+		NullCheck(L_7);
+		String_t* L_8;
+		L_8 = AdaptivePerformanceScalerProfile_get_Name_mDB80B3B19A1509D3E4F7E933B882979D61175452_inline(L_7, NULL);
+		String_t* L_9 = ___0_scalerProfileName;
+		bool L_10;
+		L_10 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_8, L_9, NULL);
+		if (!L_10)
+		{
+			goto IL_0075;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1599>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_11;
+		L_11 = IAdaptivePerformanceSettings_get_ActiveScalerProfile_m39E3173B3E19F790D9602A1A342D07C3BD7B94A1_inline(__this, NULL);
+		NullCheck(L_11);
+		String_t* L_12;
+		L_12 = AdaptivePerformanceScalerProfile_get_Name_mDB80B3B19A1509D3E4F7E933B882979D61175452_inline(L_11, NULL);
+		String_t* L_13;
+		L_13 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral8F75ECDB116DCBBF6FC5A38C92B230BE664085FE, L_12, _stringLiteralA0A68774524BF20386F5F54775D1259D1ACF4CDF, NULL);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14;
+		L_14 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		CHECKED_LOCAL_INIT(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_StaticInit,(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		APLog_Debug_mDC85EE0824118772CA816579C4D55ABB42B30CF5(L_13, L_14, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1600>
+		return;
+	}
+
+IL_0075:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1603>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_15 = __this->___m_scalerProfileList;
+		NullCheck(L_15);
+		int32_t L_16 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_15)->max_length),NULL));
+		if ((!(((uint32_t)L_16) == ((uint32_t)1))))
+		{
+			goto IL_008f;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1604>
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_17;
+		L_17 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		CHECKED_LOCAL_INIT(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_StaticInit,(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		APLog_Debug_mDC85EE0824118772CA816579C4D55ABB42B30CF5(_stringLiteral389748DB93AE40EE556525621937B04870D49935, L_17, NULL);
+	}
+
+IL_008f:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1606>
+		V_0 = 0;
+		goto IL_015a;
+	}
+
+IL_0096:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1608>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_18 = __this->___m_scalerProfileList;
+		int32_t L_19 = V_0;
+		NullCheck(L_18);
+		int32_t L_20 = L_19;
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_21 = (L_18)->GetAt(static_cast<il2cpp_array_size_t>(L_20));
+		V_1 = L_21;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1609>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_22 = V_1;
+		if (L_22)
+		{
+			goto IL_00b2;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1611>
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_23;
+		L_23 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		CHECKED_LOCAL_INIT(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_StaticInit,(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		APLog_Debug_mDC85EE0824118772CA816579C4D55ABB42B30CF5(_stringLiteral4EB466CE846990B544F0A3B4B4CA468A7FFB00E6, L_23, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1612>
+		return;
+	}
+
+IL_00b2:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1614>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_24 = V_1;
+		NullCheck(L_24);
+		String_t* L_25;
+		L_25 = AdaptivePerformanceScalerProfile_get_Name_mDB80B3B19A1509D3E4F7E933B882979D61175452_inline(L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_00c8;
+		}
+	}
+	{
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_26 = V_1;
+		NullCheck(L_26);
+		String_t* L_27;
+		L_27 = AdaptivePerformanceScalerProfile_get_Name_mDB80B3B19A1509D3E4F7E933B882979D61175452_inline(L_26, NULL);
+		NullCheck(L_27);
+		int32_t L_28;
+		L_28 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_27, NULL);
+		if ((((int32_t)L_28) > ((int32_t)0)))
+		{
+			goto IL_00d8;
+		}
+	}
+
+IL_00c8:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1616>
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_29;
+		L_29 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		CHECKED_LOCAL_INIT(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_StaticInit,(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		APLog_Debug_mDC85EE0824118772CA816579C4D55ABB42B30CF5(_stringLiteral1E474CD1F681E537673C56EFB7D004175C5FF6E9, L_29, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1617>
+		return;
+	}
+
+IL_00d8:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1619>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_30 = V_1;
+		NullCheck(L_30);
+		String_t* L_31;
+		L_31 = AdaptivePerformanceScalerProfile_get_Name_mDB80B3B19A1509D3E4F7E933B882979D61175452_inline(L_30, NULL);
+		String_t* L_32 = ___0_scalerProfileName;
+		bool L_33;
+		L_33 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_31, L_32, NULL);
+		if (!L_33)
+		{
+			goto IL_0156;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1621>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_34;
+		L_34 = IAdaptivePerformanceSettings_get_ActiveScalerProfile_m39E3173B3E19F790D9602A1A342D07C3BD7B94A1_inline(__this, NULL);
+		if (!L_34)
+		{
+			goto IL_00f9;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1623>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_35;
+		L_35 = IAdaptivePerformanceSettings_get_ActiveScalerProfile_m39E3173B3E19F790D9602A1A342D07C3BD7B94A1_inline(__this, NULL);
+		NullCheck(L_35);
+		AdaptivePerformanceScalerProfile_RemoveAllAddedScalersFromIndexer_mB9CB7493A10F7C9AFC1009E7C8F5B45D7721C247(L_35, NULL);
+	}
+
+IL_00f9:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1627>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_36 = V_1;
+		NullCheck(L_36);
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_37;
+		L_37 = AdaptivePerformanceScalerProfile_get_AddedScalers_m7441D95203EB78348781DCDB4D0831F1F32F8227_inline(L_36, NULL);
+		if (!L_37)
+		{
+			goto IL_013c;
+		}
+	}
+	{
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_38 = V_1;
+		NullCheck(L_38);
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_39;
+		L_39 = AdaptivePerformanceScalerProfile_get_AddedScalers_m7441D95203EB78348781DCDB4D0831F1F32F8227_inline(L_38, NULL);
+		NullCheck(L_39);
+		int32_t L_40;
+		L_40 = List_1_get_Count_m6021634966F98303FFBDEEFDE0EBF2255299FCC4_inline(L_39, NULL);
+		if ((((int32_t)L_40) <= ((int32_t)0)))
+		{
+			goto IL_013c;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1629>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_41 = V_1;
+		NullCheck(L_41);
+		AdaptivePerformanceScalerProfile_EnableAddedScalers_mDDD3028DAB1EF2CA1EB10E1109B07EF1FF36B402(L_41, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1630>
+		V_2 = 0;
+		goto IL_012e;
+	}
+
+IL_0119:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1632>
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_42;
+		L_42 = IAdaptivePerformanceSettings_get_AddedScalerViaScan_m1F958CB89985BC484A09533ED8F4BB19B8A8CE58_inline(__this, NULL);
+		int32_t L_43 = V_2;
+		NullCheck(L_42);
+		AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* L_44;
+		L_44 = List_1_get_Item_m6B1F68F09033E5116F13F3E5E0F56177E7D7E3A8(L_42, L_43, NULL);
+		NullCheck(L_44);
+		AdaptivePerformanceScaler_RemoveScaler_m8DCFC71B608E64E86014CF86C97786B053189291(L_44, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1630>
+		int32_t L_45 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_45, 1));
+	}
+
+IL_012e:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1630>
+		int32_t L_46 = V_2;
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_47;
+		L_47 = IAdaptivePerformanceSettings_get_AddedScalerViaScan_m1F958CB89985BC484A09533ED8F4BB19B8A8CE58_inline(__this, NULL);
+		NullCheck(L_47);
+		int32_t L_48;
+		L_48 = List_1_get_Count_m6021634966F98303FFBDEEFDE0EBF2255299FCC4_inline(L_47, NULL);
+		if ((((int32_t)L_46) < ((int32_t)L_48)))
+		{
+			goto IL_0119;
+		}
+	}
+
+IL_013c:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1635>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_49 = V_1;
+		IAdaptivePerformanceSettings_set_ActiveScalerProfile_mA22C2EDBEEC6E50BFD5F0F3C328586F7A25FF658_inline(__this, L_49, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1641>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_50;
+		L_50 = IAdaptivePerformanceSettings_get_ActiveScalerProfile_m39E3173B3E19F790D9602A1A342D07C3BD7B94A1_inline(__this, NULL);
+		int32_t L_51 = __this->___m_IndexerOperationMode;
+		NullCheck((AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12*)L_50);
+		AdaptivePerformanceScalerSettings_set_OperationMode_m13ED24F3F33E73268A526362A39FFE23F6CFF481_inline((AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12*)L_50, L_51, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1642>
+		goto IL_0168;
+	}
+
+IL_0156:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1606>
+		int32_t L_52 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_52, 1));
+	}
+
+IL_015a:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1606>
+		int32_t L_53 = V_0;
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_54 = __this->___m_scalerProfileList;
+		NullCheck(L_54);
+		int32_t L_55 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_54)->max_length),NULL));
+		if ((((int32_t)L_53) < ((int32_t)L_55)))
+		{
+			goto IL_0096;
+		}
+	}
+
+IL_0168:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1645>
+		bool L_56;
+		L_56 = IAdaptivePerformanceSettings_ApplyScalerProfileToAllScalers_m9534DBCA9B8AED6F0A886B141A43D5721C0125B5(__this, NULL);
+		if (!L_56)
+		{
+			goto IL_018a;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1646>
+		String_t* L_57 = ___0_scalerProfileName;
+		String_t* L_58;
+		L_58 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralFD24B013E2C845111588A1BE07E0D340F60B080D, L_57, _stringLiteralDA8FC93E23C7D7A332490C20B004B1573EE372EC, NULL);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_59;
+		L_59 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		CHECKED_LOCAL_INIT(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_StaticInit,(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		APLog_Debug_mDC85EE0824118772CA816579C4D55ABB42B30CF5(L_58, L_59, NULL);
+	}
+
+IL_018a:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1651>
+		int32_t L_60;
+		L_60 = IAdaptivePerformanceSettings_get_IndexerOperationMode_mB1ACA5B743CA85214FCBA3F9FE3CCC8882861A97_inline(__this, NULL);
+		if ((!(((uint32_t)L_60) == ((uint32_t)1))))
+		{
+			goto IL_01a3;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1652>
+		AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801* L_61;
+		L_61 = IAdaptivePerformanceSettings_get_BatteryModeProvider_mDDDB4F2B3BAC1C25A3DE5EA6CCF87F03765ACA41_inline(__this, NULL);
+		AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801* L_62 = L_61;
+		if (L_62)
+		{
+			G_B32_0 = L_62;
+			goto IL_019e;
+		}
+		G_B31_0 = L_62;
+	}
+	{
+		return;
+	}
+
+IL_019e:
+	{
+		NullCheck(G_B32_0);
+		AdaptivePerformanceBatteryModeProvider_OnScalerProfileChanged_m435FF9EF6E3A51527DEB2A2BCE2CD8FB1707C0FE(G_B32_0, NULL);
+	}
+
+IL_01a3:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1653>
+		return;
+	}
+}
+// Method Definition Index: 66639
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IAdaptivePerformanceSettings_ApplyScalerProfileToAllScalers_m9534DBCA9B8AED6F0A886B141A43D5721C0125B5 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IAdaptivePerformance_t4F4FD4EFC18BAE882FBF5AD3FE705980F568C652_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_AddRange_mE9E101C901DB3643F1C1BB354175397196D8DFD7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m8D27B8EB80A8E40E06195A583C1BC0FF5C5929C2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Predicate_1_tBF7EBA5C2A3E42224A083F9EBC1E9B19E6708EC6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass55_0_U3CApplyScalerProfileToAllScalersU3Eb__0_mD0F4233756E16C39E7EF8A474F315985BF0FB8B1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass55_0_t91E074D8E138B9598485EFFDCC2ACD069C25948B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9F6AF448E9DB3F49DD37C104CD1F1EC2F058FA4E);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticInit);
+	CHECKED_LOCAL(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_StaticInit);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	bool V_0 = false;
+	List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* V_1 = NULL;
+	List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* V_2 = NULL;
+	PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7* V_3 = NULL;
+	int32_t V_4 = 0;
+	U3CU3Ec__DisplayClass55_0_t91E074D8E138B9598485EFFDCC2ACD069C25948B* V_5 = NULL;
+	AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* V_6 = NULL;
+	AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* V_7 = NULL;
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1657>
+		V_0 = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1659>
+		CHECKED_LOCAL_INIT(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticInit,(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		RuntimeObject* L_0;
+		L_0 = Holder_get_Instance_m1E365C536DFB873655EE11CE03D9E8376F88AB43_inline(NULL);
+		if (!L_0)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		CHECKED_LOCAL_INIT(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticInit,(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		RuntimeObject* L_1;
+		L_1 = Holder_get_Instance_m1E365C536DFB873655EE11CE03D9E8376F88AB43_inline(NULL);
+		NullCheck(L_1);
+		AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* L_2;
+		L_2 = InterfaceFuncInvoker0< AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* >::Invoke(5, IAdaptivePerformance_t4F4FD4EFC18BAE882FBF5AD3FE705980F568C652_il2cpp_TypeInfo_var, L_1);
+		if (L_2)
+		{
+			goto IL_0017;
+		}
+	}
+
+IL_0015:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1660>
+		bool L_3 = V_0;
+		return L_3;
+	}
+
+IL_0017:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1662>
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_4 = (List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC*)il2cpp_codegen_object_new(List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC_il2cpp_TypeInfo_var);
+		List_1__ctor_m8D27B8EB80A8E40E06195A583C1BC0FF5C5929C2(L_4, List_1__ctor_m8D27B8EB80A8E40E06195A583C1BC0FF5C5929C2_RuntimeMethod_var);
+		V_1 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1663>
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_5 = (List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC*)il2cpp_codegen_object_new(List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC_il2cpp_TypeInfo_var);
+		List_1__ctor_m8D27B8EB80A8E40E06195A583C1BC0FF5C5929C2(L_5, List_1__ctor_m8D27B8EB80A8E40E06195A583C1BC0FF5C5929C2_RuntimeMethod_var);
+		V_2 = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1664>
+		CHECKED_LOCAL_INIT(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticInit,(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		RuntimeObject* L_6;
+		L_6 = Holder_get_Instance_m1E365C536DFB873655EE11CE03D9E8376F88AB43_inline(NULL);
+		NullCheck(L_6);
+		AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* L_7;
+		L_7 = InterfaceFuncInvoker0< AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* >::Invoke(5, IAdaptivePerformance_t4F4FD4EFC18BAE882FBF5AD3FE705980F568C652_il2cpp_TypeInfo_var, L_6);
+		NullCheck(L_7);
+		AdaptivePerformanceIndexer_GetUnappliedScalers_mF1448787B929CC1573A91F6AEA5B57755BBDD96C(L_7, (&V_2), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1665>
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_8 = V_1;
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_9 = V_2;
+		NullCheck(L_8);
+		List_1_AddRange_mE9E101C901DB3643F1C1BB354175397196D8DFD7(L_8, (RuntimeObject*)L_9, List_1_AddRange_mE9E101C901DB3643F1C1BB354175397196D8DFD7_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1666>
+		RuntimeObject* L_10;
+		L_10 = Holder_get_Instance_m1E365C536DFB873655EE11CE03D9E8376F88AB43_inline(NULL);
+		NullCheck(L_10);
+		AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* L_11;
+		L_11 = InterfaceFuncInvoker0< AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* >::Invoke(5, IAdaptivePerformance_t4F4FD4EFC18BAE882FBF5AD3FE705980F568C652_il2cpp_TypeInfo_var, L_10);
+		NullCheck(L_11);
+		AdaptivePerformanceIndexer_GetAppliedScalers_m517C2C3C3DA0475642FC747C5873944C36F6D818(L_11, (&V_2), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1667>
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_12 = V_1;
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_13 = V_2;
+		NullCheck(L_12);
+		List_1_AddRange_mE9E101C901DB3643F1C1BB354175397196D8DFD7(L_12, (RuntimeObject*)L_13, List_1_AddRange_mE9E101C901DB3643F1C1BB354175397196D8DFD7_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1668>
+		RuntimeObject* L_14;
+		L_14 = Holder_get_Instance_m1E365C536DFB873655EE11CE03D9E8376F88AB43_inline(NULL);
+		NullCheck(L_14);
+		AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* L_15;
+		L_15 = InterfaceFuncInvoker0< AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* >::Invoke(5, IAdaptivePerformance_t4F4FD4EFC18BAE882FBF5AD3FE705980F568C652_il2cpp_TypeInfo_var, L_14);
+		NullCheck(L_15);
+		AdaptivePerformanceIndexer_GetDisabledScalers_m6E2473325473D8805DE11CC024163C2F16444E1B(L_15, (&V_2), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1669>
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_16 = V_1;
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_17 = V_2;
+		NullCheck(L_16);
+		List_1_AddRange_mE9E101C901DB3643F1C1BB354175397196D8DFD7(L_16, (RuntimeObject*)L_17, List_1_AddRange_mE9E101C901DB3643F1C1BB354175397196D8DFD7_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1671>
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_18 = V_1;
+		NullCheck(L_18);
+		int32_t L_19;
+		L_19 = List_1_get_Count_m6021634966F98303FFBDEEFDE0EBF2255299FCC4_inline(L_18, NULL);
+		if ((((int32_t)L_19) > ((int32_t)0)))
+		{
+			goto IL_0085;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1673>
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_20;
+		L_20 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		CHECKED_LOCAL_INIT(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_StaticInit,(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		APLog_Debug_mDC85EE0824118772CA816579C4D55ABB42B30CF5(_stringLiteral9F6AF448E9DB3F49DD37C104CD1F1EC2F058FA4E, L_20, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1674>
+		bool L_21 = V_0;
+		return L_21;
+	}
+
+IL_0085:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1677>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_22 = { reinterpret_cast<intptr_t> (AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12_0_0_0_var) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_23;
+		L_23 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_22, NULL);
+		NullCheck(L_23);
+		PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7* L_24;
+		L_24 = Type_GetProperties_m090A935168ED8AEE2CE95BDF6D69F3AAAF71B2D6(L_23, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1679>
+		V_3 = L_24;
+		V_4 = 0;
+		goto IL_013e;
+	}
+
+IL_009d:
+	{
+		U3CU3Ec__DisplayClass55_0_t91E074D8E138B9598485EFFDCC2ACD069C25948B* L_25 = (U3CU3Ec__DisplayClass55_0_t91E074D8E138B9598485EFFDCC2ACD069C25948B*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass55_0_t91E074D8E138B9598485EFFDCC2ACD069C25948B_il2cpp_TypeInfo_var);
+		U3CU3Ec__DisplayClass55_0__ctor_m846A5AD4694A13AA2028233DC8E09666D942223C(L_25, NULL);
+		V_5 = L_25;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1679>
+		U3CU3Ec__DisplayClass55_0_t91E074D8E138B9598485EFFDCC2ACD069C25948B* L_26 = V_5;
+		PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7* L_27 = V_3;
+		int32_t L_28 = V_4;
+		NullCheck(L_27);
+		int32_t L_29 = L_28;
+		PropertyInfo_t* L_30 = (L_27)->GetAt(static_cast<il2cpp_array_size_t>(L_29));
+		NullCheck(L_26);
+		L_26->___property = L_30;
+		Il2CppCodeGenWriteBarrier((void**)(&L_26->___property), (void*)L_30);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1681>
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_31 = V_1;
+		U3CU3Ec__DisplayClass55_0_t91E074D8E138B9598485EFFDCC2ACD069C25948B* L_32 = V_5;
+		Predicate_1_tBF7EBA5C2A3E42224A083F9EBC1E9B19E6708EC6* L_33 = (Predicate_1_tBF7EBA5C2A3E42224A083F9EBC1E9B19E6708EC6*)il2cpp_codegen_object_new(Predicate_1_tBF7EBA5C2A3E42224A083F9EBC1E9B19E6708EC6_il2cpp_TypeInfo_var);
+		Predicate_1__ctor_mF3207554DC7170B4320CA043006A804A35EFF67F(L_33, (RuntimeObject*)L_32, (intptr_t)((void*)U3CU3Ec__DisplayClass55_0_U3CApplyScalerProfileToAllScalersU3Eb__0_mD0F4233756E16C39E7EF8A474F315985BF0FB8B1_RuntimeMethod_var), NULL);
+		NullCheck(L_31);
+		AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* L_34;
+		L_34 = List_1_Find_m33CA812CC1EB581CFDD2478E8A40278406582A69(L_31, L_33, NULL);
+		V_6 = L_34;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1682>
+		AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* L_35 = V_6;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_36;
+		L_36 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_35, NULL);
+		if (!L_36)
+		{
+			goto IL_0138;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1684>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_37 = { reinterpret_cast<intptr_t> (AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12_0_0_0_var) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_38;
+		L_38 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_37, NULL);
+		U3CU3Ec__DisplayClass55_0_t91E074D8E138B9598485EFFDCC2ACD069C25948B* L_39 = V_5;
+		NullCheck(L_39);
+		PropertyInfo_t* L_40 = L_39->___property;
+		NullCheck((MemberInfo_t*)L_40);
+		String_t* L_41;
+		L_41 = VirtualFuncInvoker0< String_t* >::Invoke(7, (MemberInfo_t*)L_40);
+		NullCheck(L_38);
+		PropertyInfo_t* L_42;
+		L_42 = Type_GetProperty_mD183124FC8A89121E8368058B327A7750B14281D(L_38, L_41, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1685>
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_43;
+		L_43 = IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456(__this, NULL);
+		NullCheck(L_42);
+		RuntimeObject* L_44;
+		L_44 = PropertyInfo_GetValue_m89576462107E2A4DF5B7775216AEC29D74FF6088(L_42, (RuntimeObject*)L_43, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1686>
+		V_7 = ((AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C*)IsInstClass((RuntimeObject*)L_44, AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C_il2cpp_TypeInfo_var));
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_45 = V_7;
+		if (!L_45)
+		{
+			goto IL_0138;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1688>
+		AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* L_46 = V_6;
+		NullCheck(L_46);
+		AdaptivePerformanceScaler_Deactivate_m98DCFA0F5BC85FAAFEA24F6A898AF6A25E044E49(L_46, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1690>
+		AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* L_47 = V_6;
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_48 = V_7;
+		NullCheck(L_48);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_49;
+		L_49 = VirtualFuncInvoker0< AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* >::Invoke(20, L_48);
+		NullCheck(L_47);
+		AdaptivePerformanceScaler_ApplyDefaultSetting_m204740C16BE5461D293C9DA0E61881A481CD93D6_inline(L_47, L_49, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1692>
+		AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* L_50 = V_6;
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_51 = V_7;
+		NullCheck(L_51);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_52;
+		L_52 = VirtualFuncInvoker0< AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* >::Invoke(21, L_51);
+		NullCheck(L_50);
+		AdaptivePerformanceScaler_ApplyBatteryModeSetting_m9CFD473597C4654941DE842A3D51879391712BC0_inline(L_50, L_52, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1697>
+		AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* L_53 = V_6;
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_54 = V_7;
+		NullCheck(L_54);
+		bool L_55;
+		L_55 = VirtualFuncInvoker0< bool >::Invoke(6, L_54);
+		NullCheck(L_53);
+		VirtualActionInvoker1< bool >::Invoke(7, L_53, L_55);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1698>
+		AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* L_56 = V_6;
+		NullCheck(L_56);
+		AdaptivePerformanceScaler_Activate_mA03D8E5BEB97C4562CE7D84D67EDAFA2F221389D(L_56, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1699>
+		V_0 = (bool)1;
+	}
+
+IL_0138:
+	{
+		int32_t L_57 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_57, 1));
+	}
+
+IL_013e:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1679>
+		int32_t L_58 = V_4;
+		PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7* L_59 = V_3;
+		NullCheck(L_59);
+		int32_t L_60 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_59)->max_length),NULL));
+		if ((((int32_t)L_58) < ((int32_t)L_60)))
+		{
+			goto IL_009d;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1703>
+		bool L_61 = V_0;
+		return L_61;
+	}
+}
+// Method Definition Index: 66640
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* IAdaptivePerformanceSettings_GetAvailableScalerProfiles_m86DD9922A9C861D3BA9A567BF3C31679186A1E6B (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4D192DF0E52FE6CD116F149A60CD2174CE44BDF7);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_StaticInit);
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* V_0 = NULL;
+	int32_t V_1 = 0;
+	AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* V_2 = NULL;
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1712>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_0 = __this->___m_scalerProfileList;
+		NullCheck(L_0);
+		int32_t L_1 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_0)->max_length),NULL));
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_2 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)L_1);
+		V_0 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1713>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_3 = __this->___m_scalerProfileList;
+		NullCheck(L_3);
+		if ((((RuntimeArray*)L_3)->max_length))
+		{
+			goto IL_0028;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1715>
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_4;
+		L_4 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		CHECKED_LOCAL_INIT(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_StaticInit,(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		APLog_Debug_mDC85EE0824118772CA816579C4D55ABB42B30CF5(_stringLiteral4D192DF0E52FE6CD116F149A60CD2174CE44BDF7, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1716>
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_5 = V_0;
+		return L_5;
+	}
+
+IL_0028:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1718>
+		V_1 = 0;
+		goto IL_0042;
+	}
+
+IL_002c:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1720>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_6 = __this->___m_scalerProfileList;
+		int32_t L_7 = V_1;
+		NullCheck(L_6);
+		int32_t L_8 = L_7;
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_9 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
+		V_2 = L_9;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1721>
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_10 = V_0;
+		int32_t L_11 = V_1;
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_12 = V_2;
+		NullCheck(L_12);
+		String_t* L_13;
+		L_13 = AdaptivePerformanceScalerProfile_get_Name_mDB80B3B19A1509D3E4F7E933B882979D61175452_inline(L_12, NULL);
+		NullCheck(L_10);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(L_11), (String_t*)L_13);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1718>
+		int32_t L_14 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_14, 1));
+	}
+
+IL_0042:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1718>
+		int32_t L_15 = V_1;
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_16 = __this->___m_scalerProfileList;
+		NullCheck(L_16);
+		int32_t L_17 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_16)->max_length),NULL));
+		if ((((int32_t)L_15) < ((int32_t)L_17)))
+		{
+			goto IL_002c;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1723>
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_18 = V_0;
+		return L_18;
+	}
+}
+// Method Definition Index: 66641
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IAdaptivePerformanceSettings_get_defaultScalerProfilerIndex_m311FA1F6C9431A3A8C009EE7EA5D5B2576361B46 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1733>
+		int32_t L_0 = __this->___m_DefaultScalerProfilerIndex;
+		return L_0;
+	}
+}
+// Method Definition Index: 66642
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_set_defaultScalerProfilerIndex_mFFC4B48183CF21B747D6680D6AED17B7931EFD66 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1734>
+		int32_t L_0 = ___0_value;
+		__this->___m_DefaultScalerProfilerIndex = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1734>
+		return;
+	}
+}
+// Method Definition Index: 66643
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_OnEnable_m5E116FCD101B8898A71BC858EC3804B00103A09E (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1746>
+		int32_t L_0 = __this->___k_AssetVersion;
+		if ((((int32_t)L_0) >= ((int32_t)3)))
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1748>
+		__this->___k_AssetVersion = 2;
+	}
+
+IL_0010:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1750>
+		return;
+	}
+}
+// Method Definition Index: 66644
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings__ctor_mF4E9E7662E7B901ED0E69FF0199059E4260CFB75 (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceNormalModeProvider_t55274D342AA2919B5F48F80C882E83C97CDF4259_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m8D27B8EB80A8E40E06195A583C1BC0FF5C5929C2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1331>
+		__this->___m_Logging = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1347>
+		__this->___m_AutomaticPerformanceModeEnabled = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1372>
+		__this->___m_EnableBoostOnStartup = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1384>
+		__this->___m_StatsLoggingFrequencyInFrames = ((int32_t)50);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1492>
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_0 = (List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC*)il2cpp_codegen_object_new(List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC_il2cpp_TypeInfo_var);
+		List_1__ctor_m8D27B8EB80A8E40E06195A583C1BC0FF5C5929C2(L_0, List_1__ctor_m8D27B8EB80A8E40E06195A583C1BC0FF5C5929C2_RuntimeMethod_var);
+		__this->___m_AddedScalerViaScan = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_AddedScalerViaScan), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1497>
+		AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801* L_1 = (AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801*)il2cpp_codegen_object_new(AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801_il2cpp_TypeInfo_var);
+		AdaptivePerformanceBatteryModeProvider__ctor_mB37881C9530B9B18FAC9D263C41D8C8B4785970B(L_1, NULL);
+		__this->___m_BatteryModeProvider = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_BatteryModeProvider), (void*)L_1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1499>
+		AdaptivePerformanceNormalModeProvider_t55274D342AA2919B5F48F80C882E83C97CDF4259* L_2 = (AdaptivePerformanceNormalModeProvider_t55274D342AA2919B5F48F80C882E83C97CDF4259*)il2cpp_codegen_object_new(AdaptivePerformanceNormalModeProvider_t55274D342AA2919B5F48F80C882E83C97CDF4259_il2cpp_TypeInfo_var);
+		AdaptivePerformanceNormalModeProvider__ctor_m64D527CA901C5FAA355C5FA2664297E0C9823225(L_2, NULL);
+		__this->___m_NormalModeProvider = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_NormalModeProvider), (void*)L_2);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1726>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_3 = (AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94*)(AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94*)SZArrayNew(AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94_il2cpp_TypeInfo_var, (uint32_t)1);
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_4 = L_3;
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_5 = (AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6*)il2cpp_codegen_object_new(AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6_il2cpp_TypeInfo_var);
+		AdaptivePerformanceScalerProfile__ctor_mF2478CB17EFD0E10601B3A29D9568B41DE178D0B(L_5, NULL);
+		NullCheck(L_4);
+		ArrayElementTypeCheck (L_4, L_5);
+		(L_4)->SetAt(static_cast<il2cpp_array_size_t>(0), (AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6*)L_5);
+		__this->___m_scalerProfileList = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_scalerProfileList), (void*)L_4);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1739>
+		__this->___k_AssetVersion = 3;
+		ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF((ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66645
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass55_0__ctor_m846A5AD4694A13AA2028233DC8E09666D942223C (U3CU3Ec__DisplayClass55_0_t91E074D8E138B9598485EFFDCC2ACD069C25948B* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 66646
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass55_0_U3CApplyScalerProfileToAllScalersU3Eb__0_mD0F4233756E16C39E7EF8A474F315985BF0FB8B1 (U3CU3Ec__DisplayClass55_0_t91E074D8E138B9598485EFFDCC2ACD069C25948B* __this, AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* ___0_s, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1681>
+		AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* L_0 = ___0_s;
+		NullCheck((RuntimeObject*)L_0);
+		Type_t* L_1;
+		L_1 = il2cpp_codegen_object_get_type((RuntimeObject*)L_0);
+		NullCheck((RuntimeObject*)L_1);
+		String_t* L_2;
+		L_2 = VirtualFuncInvoker0< String_t* >::Invoke(3, (RuntimeObject*)L_1);
+		PropertyInfo_t* L_3 = __this->___property;
+		NullCheck((MemberInfo_t*)L_3);
+		String_t* L_4;
+		L_4 = VirtualFuncInvoker0< String_t* >::Invoke(7, (MemberInfo_t*)L_3);
+		NullCheck(L_2);
+		bool L_5;
+		L_5 = String_Contains_m6D77B121FADA7CA5F397C0FABB65DA62DF03B6C3(L_2, L_4, NULL);
+		return L_5;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66648
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceProfilerNative_EmitGlobalMetaData_Span_m2FA2DA54098B31C40F22F98BE090F00879AA5676 (void* ___0_id, int32_t ___1_idLen, int32_t ___2_tag, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 ___3_data, int32_t ___4_count, int32_t ___5_elementSize, bool ___6_frameData, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	uint8_t* V_1 = NULL;
+	ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		void* L_0 = ___0_id;
+		int32_t L_1 = ___1_idLen;
+		int32_t L_2 = ___2_tag;
+		Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 L_3 = ___3_data;
+		V_0 = L_3;
+		uint8_t* L_4;
+		L_4 = Span_1_GetPinnableReference_m55DA180AC02A047DAC0626C7B8CBC2E87626DD0C((&V_0), NULL);
+		V_1 = L_4;
+		uint8_t* L_5 = V_1;
+		uintptr_t L_6 = (il2cpp_codegen_conv<uintptr_t,uint8_t*,intptr_t,false,false>(L_5,NULL));
+		int32_t L_7;
+		L_7 = Span_1_get_Length_m8E944E4954E037877A25B9FF6B901F1F901D4769_inline((&V_0), NULL);
+		ManagedSpanWrapper__ctor_m64EF660BE4BF42BC17706387C68D2BCE779802EF((&V_2), (void*)L_6, L_7, NULL);
+		int32_t L_8 = ___4_count;
+		int32_t L_9 = ___5_elementSize;
+		bool L_10 = ___6_frameData;
+		AdaptivePerformanceProfilerNative_EmitGlobalMetaData_Span_Injected_m934400A6218510113E7ED9D8D6A798E6A913648A(L_0, L_1, L_2, (&V_2), L_8, L_9, L_10, NULL);
+		uintptr_t L_11 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
+		V_1 = (uint8_t*)L_11;
+		return;
+	}
+}
+// Method Definition Index: 66649
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceProfilerNative_EmitGlobalMetaData_Span_Injected_m934400A6218510113E7ED9D8D6A798E6A913648A (void* ___0_id, int32_t ___1_idLen, int32_t ___2_tag, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___3_data, int32_t ___4_count, int32_t ___5_elementSize, bool ___6_frameData, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef void (*AdaptivePerformanceProfilerNative_EmitGlobalMetaData_Span_Injected_m934400A6218510113E7ED9D8D6A798E6A913648A_ftn) (void*, int32_t, int32_t, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455*, int32_t, int32_t, bool);
+	static AdaptivePerformanceProfilerNative_EmitGlobalMetaData_Span_Injected_m934400A6218510113E7ED9D8D6A798E6A913648A_ftn _il2cpp_icall_func;
+	if (!_il2cpp_icall_func)
+	_il2cpp_icall_func = (AdaptivePerformanceProfilerNative_EmitGlobalMetaData_Span_Injected_m934400A6218510113E7ED9D8D6A798E6A913648A_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AdaptivePerformance.AdaptivePerformanceProfilerNative::EmitGlobalMetaData_Span_Injected(System.Void*,System.Int32,System.Int32,UnityEngine.Bindings.ManagedSpanWrapper&,System.Int32,System.Int32,System.Boolean)");
+	_il2cpp_icall_func(___0_id, ___1_idLen, ___2_tag, ___3_data, ___4_count, ___5_elementSize, ___6_frameData);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66650
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceProfilerStats_EmitScalerDataToProfilerStream_m75B344CA3DE9F587A0C4FF8C646CB10979F7DD1A (String_t* ___0_scalerName, bool ___1_enabled, int32_t ___2_overrideLevel, int32_t ___3_currentLevel, float ___4_scale, bool ___5_applied, int32_t ___6_maxLevel, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_m835BB1E6EA8A8BF1242B51E28FD65B43FEF68E2A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_m038480C0EC13713DBD89A53BE69FF0359501B4C2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_mA842674624E531600D0F997B6CD23D4B2BAE8C37_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticInit);
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	int32_t V_0 = 0;
+	ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:222>
+		bool L_0;
+		L_0 = Profiler_get_enabled_mEDFF5039F8E763A1B7700FAB358F9DC986370628(NULL);
+		if (!L_0)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		String_t* L_1 = ___0_scalerName;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_1, NULL);
+		if (L_2)
+		{
+			goto IL_0010;
+		}
+	}
+
+IL_000f:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:223>
+		return;
+	}
+
+IL_0010:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:225>
+		V_0 = (-1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:226>
+		il2cpp_codegen_initobj((&V_1), sizeof(ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:230>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticInit,(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588* L_3 = ((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___scalerInfosIndex;
+		String_t* L_4 = ___0_scalerName;
+		NullCheck(L_3);
+		bool L_5;
+		L_5 = Dictionary_2_TryGetValue_m835BB1E6EA8A8BF1242B51E28FD65B43FEF68E2A(L_3, L_4, (&V_2), Dictionary_2_TryGetValue_m835BB1E6EA8A8BF1242B51E28FD65B43FEF68E2A_RuntimeMethod_var);
+		if (!L_5)
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:232>
+		int32_t L_6 = V_2;
+		V_0 = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:233>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticInit,(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* L_7 = ((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___scalerInfos;
+		int32_t L_8 = V_0;
+		NullCheck(L_7);
+		ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A L_9;
+		L_9 = List_1_get_Item_mDA78DC851C2A2AFD4B6D69851028086A16C36306(L_7, L_8, NULL);
+		V_1 = L_9;
+		goto IL_00a0;
+	}
+
+IL_0039:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:238>
+		il2cpp_codegen_initobj((&V_1), sizeof(ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:239>
+		String_t* L_10 = ___0_scalerName;
+		NullCheck(L_10);
+		int32_t L_11;
+		L_11 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_10, NULL);
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_12;
+		L_12 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(L_11, ((int32_t)320), NULL);
+		V_3 = L_12;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:240>
+		V_4 = 0;
+		goto IL_0076;
+	}
+
+IL_0057:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:241>
+		U3CscalerNameU3Ee__FixedBuffer_tE49106E61AF80D651A1E51FBD7AAF36EEF9CDB0B* L_13 = (U3CscalerNameU3Ee__FixedBuffer_tE49106E61AF80D651A1E51FBD7AAF36EEF9CDB0B*)(&(&V_1)->___scalerName);
+		uint8_t* L_14 = (uint8_t*)(&L_13->___FixedElementField);
+		int32_t L_15 = V_4;
+		String_t* L_16 = ___0_scalerName;
+		int32_t L_17 = V_4;
+		NullCheck(L_16);
+		Il2CppChar L_18;
+		L_18 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_16, L_17, NULL);
+		uint8_t L_19 = (il2cpp_codegen_conv<uint8_t,Il2CppChar,int32_t,false,false>(L_18,NULL));
+		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_14, L_15)))) = ((int8_t)L_19);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:240>
+		int32_t L_20 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_20, 1));
+	}
+
+IL_0076:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:240>
+		int32_t L_21 = V_4;
+		int32_t L_22 = V_3;
+		if ((((int32_t)L_21) < ((int32_t)L_22)))
+		{
+			goto IL_0057;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:242>
+		int32_t L_23 = V_3;
+		V_5 = L_23;
+		goto IL_0097;
+	}
+
+IL_0080:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:243>
+		U3CscalerNameU3Ee__FixedBuffer_tE49106E61AF80D651A1E51FBD7AAF36EEF9CDB0B* L_24 = (U3CscalerNameU3Ee__FixedBuffer_tE49106E61AF80D651A1E51FBD7AAF36EEF9CDB0B*)(&(&V_1)->___scalerName);
+		uint8_t* L_25 = (uint8_t*)(&L_24->___FixedElementField);
+		int32_t L_26 = V_5;
+		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_25, L_26)))) = ((int8_t)0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:242>
+		int32_t L_27 = V_5;
+		V_5 = ((int32_t)il2cpp_codegen_add(L_27, 1));
+	}
+
+IL_0097:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:242>
+		int32_t L_28 = V_5;
+		if ((((int32_t)L_28) < ((int32_t)((int32_t)320))))
+		{
+			goto IL_0080;
+		}
+	}
+
+IL_00a0:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:247>
+		bool L_29 = ___1_enabled;
+		(&V_1)->___enabled = ((!(((uint32_t)L_29) <= ((uint32_t)0)))? 1 : 0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:248>
+		int32_t L_30 = ___2_overrideLevel;
+		(&V_1)->___overrideLevel = L_30;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:249>
+		int32_t L_31 = ___3_currentLevel;
+		(&V_1)->___currentLevel = L_31;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:250>
+		float L_32 = ___4_scale;
+		(&V_1)->___scale = L_32;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:251>
+		int32_t L_33 = ___6_maxLevel;
+		(&V_1)->___maxLevel = L_33;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:252>
+		bool L_34 = ___5_applied;
+		(&V_1)->___applied = ((!(((uint32_t)L_34) <= ((uint32_t)0)))? 1 : 0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:254>
+		int32_t L_35 = V_0;
+		if ((!(((uint32_t)L_35) == ((uint32_t)(-1)))))
+		{
+			goto IL_0100;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:255>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticInit,(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* L_36 = ((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___scalerInfos;
+		ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A L_37 = V_1;
+		NullCheck(L_36);
+		List_1_Add_mA842674624E531600D0F997B6CD23D4B2BAE8C37_inline(L_36, L_37, List_1_Add_mA842674624E531600D0F997B6CD23D4B2BAE8C37_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:256>
+		Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588* L_38 = ((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___scalerInfosIndex;
+		String_t* L_39 = ___0_scalerName;
+		List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* L_40 = ((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___scalerInfos;
+		NullCheck(L_40);
+		int32_t L_41;
+		L_41 = List_1_get_Count_mFBFA41C3C6DC2DBAD72DEA40463D4F8F203DC63D_inline(L_40, NULL);
+		NullCheck(L_38);
+		Dictionary_2_set_Item_m038480C0EC13713DBD89A53BE69FF0359501B4C2(L_38, L_39, ((int32_t)il2cpp_codegen_subtract(L_41, 1)), Dictionary_2_set_Item_m038480C0EC13713DBD89A53BE69FF0359501B4C2_RuntimeMethod_var);
+		return;
+	}
+
+IL_0100:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:259>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticInit,(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* L_42 = ((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___scalerInfos;
+		int32_t L_43 = V_0;
+		ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A L_44 = V_1;
+		NullCheck(L_42);
+		List_1_set_Item_m142CA713CAD941C2CE16D570F1DEDB16F7C8F835(L_42, L_43, L_44, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:261>
+		return;
+	}
+}
+// Method Definition Index: 66651
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceProfilerStats_FlushScalerDataToProfilerStream_mC85FD8471B27AEFFF8A878F8FB97C662F2193C85 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceProfilerNative_EmitFrameMetaData_TisScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A_m293AE4760D4E4889888ADC97565D52332D24D051_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:268>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticInit,(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Guid_t L_0 = ((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___kAdaptivePerformanceProfilerModuleGuid;
+		int32_t L_1 = ((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___kScalerDataTag;
+		List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* L_2 = ((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___scalerInfos;
+		AdaptivePerformanceProfilerNative_EmitFrameMetaData_TisScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A_m293AE4760D4E4889888ADC97565D52332D24D051(L_0, L_1, L_2, AdaptivePerformanceProfilerNative_EmitFrameMetaData_TisScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A_m293AE4760D4E4889888ADC97565D52332D24D051_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:269>
+		return;
+	}
+}
+// Method Definition Index: 66652
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceProfilerStats__cctor_m8270572C5D826BF2DE4D26CB670ED2E8B4CBBC67 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CustomProfilerMarker_1__ctor_m7BF3BE565B57672A5CC0BCBF661FDDFAEE947046_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_mA3C3860EDE2CDD08BBD68C389377BC89D029D968_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m66BFBA8EAE64C9504052C5568DA201CD863C522D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral122E41983F0C4CFCBA2EE2B86D73EAEDE17F1445);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1DC94ED97382AEFF5C88A0CFEA74BDE5DB7BF60E);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral28B2EC9221E65E4CB6689FE3F302D330C507CBF9);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral532C5C172A5DC89F3BEFDA1009C5E892ADDCDCE2);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral557526280584B92B2F8B37E4D9475AAAB26C4710);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7AB9D6672FA1F03F20A0833387CBDDE652037151);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7FC0B6F87B4601A029AA190A804BF1682C62A6B1);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA249F54969690BDE5588E358FF3B98C56E89D6BE);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA41560538B6207B3B2C6A5CBFD4304C7640B9486);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB1B44040563153ADF830CFA2665FFA747B601B88);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB2F63526DF042A4D590522118358CCE1C96BC5CB);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB515A7A911E4D87B68A1F38E143F11C5767452B5);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB9B2EA25C689DE0BEF7B355F9319DD2AFB6F6E87);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE1487A418DFD27C9DD2B557E0A2AD118EE0B77CC);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFD4B1FD6BD3514D900FF8542FF63301B5F58785B);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFE957E0A0E7C8C8269AEF8F0D6525E66502B29A4);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:23>
+		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_0;
+		L_0 = ProfilerCategory_get_Scripts_m84B0F774438E512DFAF8FD21E0FBE76F00419AFE(NULL);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___AdaptivePerformanceProfilerCategory = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:85>
+		CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF((&L_1), _stringLiteralA249F54969690BDE5588E358FF3B98C56E89D6BE, 1, CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF_RuntimeMethod_var);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___CurrentCPUMarker = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:90>
+		CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF((&L_2), _stringLiteralA41560538B6207B3B2C6A5CBFD4304C7640B9486, 1, CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF_RuntimeMethod_var);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___AvgCPUMarker = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:95>
+		CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 L_3;
+		memset((&L_3), 0, sizeof(L_3));
+		CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF((&L_3), _stringLiteral7FC0B6F87B4601A029AA190A804BF1682C62A6B1, 1, CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF_RuntimeMethod_var);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___CurrentGPUMarker = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:100>
+		CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF((&L_4), _stringLiteral122E41983F0C4CFCBA2EE2B86D73EAEDE17F1445, 1, CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF_RuntimeMethod_var);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___AvgGPUMarker = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:105>
+		CustomProfilerMarker_1_tA0C51BD2D723FBDE0847F94BDB56E3F12AF06980 L_5;
+		memset((&L_5), 0, sizeof(L_5));
+		CustomProfilerMarker_1__ctor_m7BF3BE565B57672A5CC0BCBF661FDDFAEE947046((&L_5), _stringLiteralB515A7A911E4D87B68A1F38E143F11C5767452B5, 3, CustomProfilerMarker_1__ctor_m7BF3BE565B57672A5CC0BCBF661FDDFAEE947046_RuntimeMethod_var);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___CurrentCPULevelMarker = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:110>
+		CustomProfilerMarker_1_tA0C51BD2D723FBDE0847F94BDB56E3F12AF06980 L_6;
+		memset((&L_6), 0, sizeof(L_6));
+		CustomProfilerMarker_1__ctor_m7BF3BE565B57672A5CC0BCBF661FDDFAEE947046((&L_6), _stringLiteral28B2EC9221E65E4CB6689FE3F302D330C507CBF9, 3, CustomProfilerMarker_1__ctor_m7BF3BE565B57672A5CC0BCBF661FDDFAEE947046_RuntimeMethod_var);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___CurrentGPULevelMarker = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:115>
+		CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 L_7;
+		memset((&L_7), 0, sizeof(L_7));
+		CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF((&L_7), _stringLiteralB2F63526DF042A4D590522118358CCE1C96BC5CB, 1, CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF_RuntimeMethod_var);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___CurrentFrametimeMarker = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:120>
+		CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 L_8;
+		memset((&L_8), 0, sizeof(L_8));
+		CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF((&L_8), _stringLiteralB1B44040563153ADF830CFA2665FFA747B601B88, 1, CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF_RuntimeMethod_var);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___AvgFrametimeMarker = L_8;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:125>
+		CustomProfilerMarker_1_tA0C51BD2D723FBDE0847F94BDB56E3F12AF06980 L_9;
+		memset((&L_9), 0, sizeof(L_9));
+		CustomProfilerMarker_1__ctor_m7BF3BE565B57672A5CC0BCBF661FDDFAEE947046((&L_9), _stringLiteral1DC94ED97382AEFF5C88A0CFEA74BDE5DB7BF60E, 3, CustomProfilerMarker_1__ctor_m7BF3BE565B57672A5CC0BCBF661FDDFAEE947046_RuntimeMethod_var);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___WarningLevelMarker = L_9;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:130>
+		CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 L_10;
+		memset((&L_10), 0, sizeof(L_10));
+		CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF((&L_10), _stringLiteral532C5C172A5DC89F3BEFDA1009C5E892ADDCDCE2, 3, CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF_RuntimeMethod_var);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___TemperatureLevelMarker = L_10;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:135>
+		CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 L_11;
+		memset((&L_11), 0, sizeof(L_11));
+		CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF((&L_11), _stringLiteralFE957E0A0E7C8C8269AEF8F0D6525E66502B29A4, 3, CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF_RuntimeMethod_var);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___TemperatureTrendMarker = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:140>
+		CustomProfilerMarker_1_tA0C51BD2D723FBDE0847F94BDB56E3F12AF06980 L_12;
+		memset((&L_12), 0, sizeof(L_12));
+		CustomProfilerMarker_1__ctor_m7BF3BE565B57672A5CC0BCBF661FDDFAEE947046((&L_12), _stringLiteral7AB9D6672FA1F03F20A0833387CBDDE652037151, 3, CustomProfilerMarker_1__ctor_m7BF3BE565B57672A5CC0BCBF661FDDFAEE947046_RuntimeMethod_var);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___BottleneckMarker = L_12;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:145>
+		CustomProfilerMarker_1_tA0C51BD2D723FBDE0847F94BDB56E3F12AF06980 L_13;
+		memset((&L_13), 0, sizeof(L_13));
+		CustomProfilerMarker_1__ctor_m7BF3BE565B57672A5CC0BCBF661FDDFAEE947046((&L_13), _stringLiteralFD4B1FD6BD3514D900FF8542FF63301B5F58785B, 3, CustomProfilerMarker_1__ctor_m7BF3BE565B57672A5CC0BCBF661FDDFAEE947046_RuntimeMethod_var);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___PerformanceModeMarker = L_13;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:150>
+		CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 L_14;
+		memset((&L_14), 0, sizeof(L_14));
+		CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF((&L_14), _stringLiteralE1487A418DFD27C9DD2B557E0A2AD118EE0B77CC, 3, CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF_RuntimeMethod_var);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___CpuUtilizationMarker = L_14;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:155>
+		CustomProfilerMarker_1_tC9CA01EF22513B38D377AE8A56914D7206976771 L_15;
+		memset((&L_15), 0, sizeof(L_15));
+		CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF((&L_15), _stringLiteral557526280584B92B2F8B37E4D9475AAAB26C4710, 3, CustomProfilerMarker_1__ctor_mCC6038C77BBECCE6CC923B6AB62F45ED90BA72EF_RuntimeMethod_var);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___GpuUtilizationMarker = L_15;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:160>
+		Guid_t L_16;
+		memset((&L_16), 0, sizeof(L_16));
+		Guid__ctor_mAE66BA1C43B4194F4F7991E2E30370E36CBBF830((&L_16), _stringLiteralB9B2EA25C689DE0BEF7B355F9319DD2AFB6F6E87, NULL);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___kAdaptivePerformanceProfilerModuleGuid = L_16;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:165>
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___kScalerDataTag = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:170>
+		List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* L_17 = (List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD*)il2cpp_codegen_object_new(List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD_il2cpp_TypeInfo_var);
+		List_1__ctor_m66BFBA8EAE64C9504052C5568DA201CD863C522D(L_17, List_1__ctor_m66BFBA8EAE64C9504052C5568DA201CD863C522D_RuntimeMethod_var);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___scalerInfos = L_17;
+		Il2CppCodeGenWriteBarrier((void**)(&((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___scalerInfos), (void*)L_17);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Profiler/AdaptivePerformanceProfilerStats.cs:172>
+		Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588* L_18 = (Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588*)il2cpp_codegen_object_new(Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_mA3C3860EDE2CDD08BBD68C389377BC89D029D968(L_18, Dictionary_2__ctor_mA3C3860EDE2CDD08BBD68C389377BC89D029D968_RuntimeMethod_var);
+		((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___scalerInfosIndex = L_18;
+		Il2CppCodeGenWriteBarrier((void**)(&((AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceProfilerStats_tD6B69CDE031E3176FF2CD76032FCF8868C783635_il2cpp_TypeInfo_var))->___scalerInfosIndex), (void*)L_18);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66656
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveBatching_Awake_m4CD44B701278C77774DC7044123DA26C99B1E7CB (AdaptiveBatching_t91D68D72507355B09AF2276287A900299F644F87* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveBatching.cs:14>
+		return;
+	}
+}
+// Method Definition Index: 66657
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveBatching_OnDisabled_m04250718098C845D02D97072F681C61CAF953C4F (AdaptiveBatching_t91D68D72507355B09AF2276287A900299F644F87* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveBatching.cs:21>
+		return;
+	}
+}
+// Method Definition Index: 66658
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveBatching_OnEnabled_mD8DCF94742FA806E7F5E037C1AEBFA300F661591 (AdaptiveBatching_t91D68D72507355B09AF2276287A900299F644F87* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveBatching.cs:28>
+		return;
+	}
+}
+// Method Definition Index: 66659
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveBatching_OnLevel_m0F09320D778B8C4CD1C315ADF4B7DDA8F2D2EB5E (AdaptiveBatching_t91D68D72507355B09AF2276287A900299F644F87* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveBatching.cs:35>
+		return;
+	}
+}
+// Method Definition Index: 66660
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveBatching__ctor_mD97F33063E14B23515875285725C5148C9E10E54 (AdaptiveBatching_t91D68D72507355B09AF2276287A900299F644F87* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		AdaptivePerformanceScaler__ctor_m51F8EC53334CCA0838FAD3547EE0C5364B87AE25((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66661
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveDecals_Awake_m50219F497CCD0B8C8298F0E9494137C0109B760B (AdaptiveDecals_t3BFA21F4EFC0275B6D40073E35F646C90AFB4F50* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveDecals.cs:15>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_Awake_m15E33ACE962BE81B69D4A163A235B8D4C9E933F7((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveDecals.cs:16>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_0 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveDecals.cs:17>
+		return;
+	}
+
+IL_0015:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveDecals.cs:18>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_2 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		NullCheck(L_2);
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_3;
+		L_3 = IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456(L_2, NULL);
+		NullCheck(L_3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4;
+		L_4 = VirtualFuncInvoker0< AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* >::Invoke(32, L_3);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_ApplyProfileSettings_m286F287A65484676DDB7005BDA53D00E576F7FEC((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveDecals.cs:19>
+		return;
+	}
+}
+// Method Definition Index: 66662
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveDecals_OnDisabled_mD8B3831C5DF444CFA44284501F63E61941EB792B (AdaptiveDecals_t3BFA21F4EFC0275B6D40073E35F646C90AFB4F50* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveDecals.cs:26>
+		float L_0 = __this->___m_DefaultDecalsDistance;
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_DecalsDrawDistance_m57C8E91830C372C53D23C53B4CAF6B0E6DB04DAD_inline(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveDecals.cs:27>
+		return;
+	}
+}
+// Method Definition Index: 66663
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveDecals_OnEnabled_m47783780DBA1E04AFF622F5E64CCB9936CDEC3EF (AdaptiveDecals_t3BFA21F4EFC0275B6D40073E35F646C90AFB4F50* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveDecals.cs:34>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float L_0;
+		L_0 = AdaptivePerformanceRenderSettings_get_DecalsDrawDistance_m8AF659B95A9FE171DEB3E3E78D8D9E9E998979F0_inline(NULL);
+		__this->___m_DefaultDecalsDistance = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveDecals.cs:35>
+		return;
+	}
+}
+// Method Definition Index: 66664
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveDecals_OnLevel_m936D6461205BB1E236BDD55AAE77F26899E1C0A8 (AdaptiveDecals_t3BFA21F4EFC0275B6D40073E35F646C90AFB4F50* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveDecals.cs:42>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		bool L_0;
+		L_0 = AdaptivePerformanceScaler_ScaleChanged_m6339C89CD10B18F834CAF4BC3256DD50DCD48F94((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if (!L_0)
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveDecals.cs:43>
+		float L_1 = __this->___m_DefaultDecalsDistance;
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_2;
+		L_2 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		int32_t L_3 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(((float)il2cpp_codegen_multiply(L_1, L_2)),NULL));
+		float L_4 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_3,NULL));
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_DecalsDrawDistance_m57C8E91830C372C53D23C53B4CAF6B0E6DB04DAD_inline(L_4, NULL);
+	}
+
+IL_001c:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveDecals.cs:44>
+		return;
+	}
+}
+// Method Definition Index: 66665
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveDecals__ctor_mB316BABA8808276D6C79C930520011DCB017AEA7 (AdaptiveDecals_t3BFA21F4EFC0275B6D40073E35F646C90AFB4F50* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		AdaptivePerformanceScaler__ctor_m51F8EC53334CCA0838FAD3547EE0C5364B87AE25((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66666
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveFramerate_SetFrameRate_mF72F9E1BB13D925A85FA4190DBAD8F1B4F09C77D (AdaptiveFramerate_tDA14BBA077CA19614B18F972A4BC1299FABD4973* __this, int32_t ___0_framerate, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:15>
+		int32_t L_0 = ___0_framerate;
+		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Application_set_targetFrameRate_mB90EEA60DAE55CD71C38D4B7DFDBE2B34EA6B46F(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:16>
+		return;
+	}
+}
+// Method Definition Index: 66667
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveFramerate_Awake_m8C9DEAAB3D3DD8D3934C6DE5AE6879EBD2776F88 (AdaptiveFramerate_tDA14BBA077CA19614B18F972A4BC1299FABD4973* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:23>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_Awake_m15E33ACE962BE81B69D4A163A235B8D4C9E933F7((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:24>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_0 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:25>
+		return;
+	}
+
+IL_0015:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:26>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_2 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		NullCheck(L_2);
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_3;
+		L_3 = IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456(L_2, NULL);
+		NullCheck(L_3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4;
+		L_4 = VirtualFuncInvoker0< AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* >::Invoke(4, L_3);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_ApplyProfileSettings_m286F287A65484676DDB7005BDA53D00E576F7FEC((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:27>
+		return;
+	}
+}
+// Method Definition Index: 66668
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveFramerate_OnDisabled_m0799359459CC23656C42C7BDE5F795BEA9104D9F (AdaptiveFramerate_tDA14BBA077CA19614B18F972A4BC1299FABD4973* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:34>
+		int32_t L_0 = __this->___m_DefaultFPS;
+		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Application_set_targetFrameRate_mB90EEA60DAE55CD71C38D4B7DFDBE2B34EA6B46F(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:35>
+		return;
+	}
+}
+// Method Definition Index: 66669
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveFramerate_OnEnabled_mFAF38A3FBBA453F4341373CBE89F92FEC9A11616 (AdaptiveFramerate_tDA14BBA077CA19614B18F972A4BC1299FABD4973* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:42>
+		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_0;
+		L_0 = Application_get_targetFrameRate_m5A5B0FC0DFE1EBC940FF49B8237A243F45A630E1(NULL);
+		__this->___m_DefaultFPS = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:43>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		int32_t L_1;
+		L_1 = AdaptivePerformanceScaler_get_IndexerOperationMode_mBCEB5F4041C9D0A80EECE589EAE4DB10FF07E01C((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if (L_1)
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:44>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_2;
+		L_2 = VirtualFuncInvoker0< float >::Invoke(18, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		int32_t L_3 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(L_2,NULL));
+		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Application_set_targetFrameRate_mB90EEA60DAE55CD71C38D4B7DFDBE2B34EA6B46F(L_3, NULL);
+	}
+
+IL_001f:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:45>
+		return;
+	}
+}
+// Method Definition Index: 66670
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveFramerate_OnLevelIncrease_m13BA5FEA518C5A25D82EF2D06D54CE39D56FA945 (AdaptiveFramerate_tDA14BBA077CA19614B18F972A4BC1299FABD4973* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IAdaptivePerformance_t4F4FD4EFC18BAE882FBF5AD3FE705980F568C652_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticInit);
+	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:52>
+		V_0 = 1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:54>
+		CHECKED_LOCAL_INIT(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticInit,(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		RuntimeObject* L_0;
+		L_0 = Holder_get_Instance_m1E365C536DFB873655EE11CE03D9E8376F88AB43_inline(NULL);
+		NullCheck(L_0);
+		AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* L_1;
+		L_1 = InterfaceFuncInvoker0< AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* >::Invoke(5, IAdaptivePerformance_t4F4FD4EFC18BAE882FBF5AD3FE705980F568C652_il2cpp_TypeInfo_var, L_0);
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = AdaptivePerformanceIndexer_get_PerformanceAction_m070F83F7D035C744F091DF808F3D663EE4863DAE(L_1, NULL);
+		if ((!(((uint32_t)L_2) == ((uint32_t)3))))
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:55>
+		V_0 = 5;
+	}
+
+IL_0016:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:57>
+		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_3;
+		L_3 = Application_get_targetFrameRate_m5A5B0FC0DFE1EBC940FF49B8237A243F45A630E1(NULL);
+		int32_t L_4 = V_0;
+		V_1 = ((int32_t)il2cpp_codegen_subtract(L_3, L_4));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:59>
+		int32_t L_5 = V_1;
+		float L_6 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_5,NULL));
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_7;
+		L_7 = VirtualFuncInvoker0< float >::Invoke(16, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		if ((!(((float)L_6) >= ((float)L_7))))
+		{
+			goto IL_0038;
+		}
+	}
+	{
+		int32_t L_8 = V_1;
+		float L_9 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_8,NULL));
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_10;
+		L_10 = VirtualFuncInvoker0< float >::Invoke(18, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		if ((!(((float)L_9) <= ((float)L_10))))
+		{
+			goto IL_0038;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:60>
+		int32_t L_11 = V_1;
+		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Application_set_targetFrameRate_mB90EEA60DAE55CD71C38D4B7DFDBE2B34EA6B46F(L_11, NULL);
+	}
+
+IL_0038:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:61>
+		return;
+	}
+}
+// Method Definition Index: 66671
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveFramerate_OnLevelDecrease_mE11C42BF3D58EF5C9740D705A54D4392415B16A6 (AdaptiveFramerate_tDA14BBA077CA19614B18F972A4BC1299FABD4973* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
+	int32_t V_0 = 0;
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:68>
+		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_0;
+		L_0 = Application_get_targetFrameRate_m5A5B0FC0DFE1EBC940FF49B8237A243F45A630E1(NULL);
+		V_0 = ((int32_t)il2cpp_codegen_add(L_0, 5));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:69>
+		int32_t L_1 = V_0;
+		float L_2 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_1,NULL));
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_3;
+		L_3 = VirtualFuncInvoker0< float >::Invoke(16, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		if ((!(((float)L_2) >= ((float)L_3))))
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		int32_t L_4 = V_0;
+		float L_5 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_4,NULL));
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_6;
+		L_6 = VirtualFuncInvoker0< float >::Invoke(18, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		if ((!(((float)L_5) <= ((float)L_6))))
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:70>
+		int32_t L_7 = V_0;
+		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Application_set_targetFrameRate_mB90EEA60DAE55CD71C38D4B7DFDBE2B34EA6B46F(L_7, NULL);
+	}
+
+IL_0022:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveFramerate.cs:71>
+		return;
+	}
+}
+// Method Definition Index: 66672
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveFramerate__ctor_mB3D3848907A7084ACF8DD3C70CB9556701687221 (AdaptiveFramerate_tDA14BBA077CA19614B18F972A4BC1299FABD4973* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		AdaptivePerformanceScaler__ctor_m51F8EC53334CCA0838FAD3547EE0C5364B87AE25((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66673
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveLOD_Awake_mD4EC19503B4B7BF66F0840C925B975FF856BA042 (AdaptiveLOD_tB3A713DA86ABE8E2764970B1F4C1D4E1270127BC* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLOD.cs:15>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_Awake_m15E33ACE962BE81B69D4A163A235B8D4C9E933F7((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLOD.cs:16>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_0 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLOD.cs:17>
+		return;
+	}
+
+IL_0015:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLOD.cs:18>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_2 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		NullCheck(L_2);
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_3;
+		L_3 = IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456(L_2, NULL);
+		NullCheck(L_3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4;
+		L_4 = VirtualFuncInvoker0< AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* >::Invoke(10, L_3);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_ApplyProfileSettings_m286F287A65484676DDB7005BDA53D00E576F7FEC((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLOD.cs:19>
+		return;
+	}
+}
+// Method Definition Index: 66674
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveLOD_OnDisabled_mADB12B73B445532E5CF60E6C819EC4109A29AED0 (AdaptiveLOD_tB3A713DA86ABE8E2764970B1F4C1D4E1270127BC* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&QualitySettings_tDBD713439F753EF95C66BCCF809E3491BB5D1429_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(QualitySettings_tDBD713439F753EF95C66BCCF809E3491BB5D1429_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLOD.cs:26>
+		float L_0 = __this->___m_DefaultLodBias;
+		CHECKED_LOCAL_INIT(QualitySettings_tDBD713439F753EF95C66BCCF809E3491BB5D1429_StaticInit,(QualitySettings_tDBD713439F753EF95C66BCCF809E3491BB5D1429_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		QualitySettings_set_lodBias_m27C5C958D35E5FE52BB117C3E4069211A690336B(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLOD.cs:27>
+		return;
+	}
+}
+// Method Definition Index: 66675
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveLOD_OnEnabled_m77F07C13C6F87D3BAF2E2E36DC791DBE1E2FEA98 (AdaptiveLOD_tB3A713DA86ABE8E2764970B1F4C1D4E1270127BC* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&QualitySettings_tDBD713439F753EF95C66BCCF809E3491BB5D1429_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(QualitySettings_tDBD713439F753EF95C66BCCF809E3491BB5D1429_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLOD.cs:34>
+		CHECKED_LOCAL_INIT(QualitySettings_tDBD713439F753EF95C66BCCF809E3491BB5D1429_StaticInit,(QualitySettings_tDBD713439F753EF95C66BCCF809E3491BB5D1429_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float L_0;
+		L_0 = QualitySettings_get_lodBias_mFC5A527CC65FE124E6C58757AA11ADCB6F8C9BCD(NULL);
+		__this->___m_DefaultLodBias = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLOD.cs:35>
+		return;
+	}
+}
+// Method Definition Index: 66676
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveLOD_OnLevel_mA3C1F3E4E962569AA71B660E24B57EF62E49B635 (AdaptiveLOD_tB3A713DA86ABE8E2764970B1F4C1D4E1270127BC* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&QualitySettings_tDBD713439F753EF95C66BCCF809E3491BB5D1429_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(QualitySettings_tDBD713439F753EF95C66BCCF809E3491BB5D1429_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLOD.cs:42>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		bool L_0;
+		L_0 = AdaptivePerformanceScaler_ScaleChanged_m6339C89CD10B18F834CAF4BC3256DD50DCD48F94((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if (!L_0)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLOD.cs:43>
+		float L_1 = __this->___m_DefaultLodBias;
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_2;
+		L_2 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		CHECKED_LOCAL_INIT(QualitySettings_tDBD713439F753EF95C66BCCF809E3491BB5D1429_StaticInit,(QualitySettings_tDBD713439F753EF95C66BCCF809E3491BB5D1429_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		QualitySettings_set_lodBias_m27C5C958D35E5FE52BB117C3E4069211A690336B(((float)il2cpp_codegen_multiply(L_1, L_2)), NULL);
+	}
+
+IL_001a:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLOD.cs:44>
+		return;
+	}
+}
+// Method Definition Index: 66677
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveLOD__ctor_m404B68A41FFBB2507CFB8FB044585F4FE9D2079B (AdaptiveLOD_tB3A713DA86ABE8E2764970B1F4C1D4E1270127BC* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		AdaptivePerformanceScaler__ctor_m51F8EC53334CCA0838FAD3547EE0C5364B87AE25((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66678
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveLayerCulling_Awake_m4E0D50D736920E32525F52DA1C435EDA8B6E44B5 (AdaptiveLayerCulling_t03DF0515F8F69D5FA9D089E93990A1CAC5BC279F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:18>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_Awake_m15E33ACE962BE81B69D4A163A235B8D4C9E933F7((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:19>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_0 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:20>
+		return;
+	}
+
+IL_0015:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:21>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_2 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		NullCheck(L_2);
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_3;
+		L_3 = IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456(L_2, NULL);
+		NullCheck(L_3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4;
+		L_4 = VirtualFuncInvoker0< AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* >::Invoke(34, L_3);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_ApplyProfileSettings_m286F287A65484676DDB7005BDA53D00E576F7FEC((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:22>
+		return;
+	}
+}
+// Method Definition Index: 66679
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveLayerCulling_OnDisabled_mDB92BA3D992E500E33A65B8575FD1F9B6B80760F (AdaptiveLayerCulling_t03DF0515F8F69D5FA9D089E93990A1CAC5BC279F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit);
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:29>
+		__this->___init = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:30>
+		CHECKED_LOCAL_INIT(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit,(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0;
+		L_0 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = __this->___m_defaultDistances;
+		if (L_2)
+		{
+			goto IL_001c;
+		}
+	}
+
+IL_001b:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:31>
+		return;
+	}
+
+IL_001c:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:32>
+		CHECKED_LOCAL_INIT(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit,(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_3;
+		L_3 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_4 = __this->___m_defaultDistances;
+		NullCheck(L_3);
+		Camera_set_layerCullDistances_m4D2749319E09EC88A62CF39446E906E0D4D5391D(L_3, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:33>
+		return;
+	}
+}
+// Method Definition Index: 66680
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveLayerCulling_OnEnabled_m4D5D7E93488989C50A1548137EF5E610FFBBC466 (AdaptiveLayerCulling_t03DF0515F8F69D5FA9D089E93990A1CAC5BC279F* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:40>
+		AdaptiveLayerCulling_AsignDefaultValues_m92AA35C0C32EF9B8A0AC95D4C192B1C026998F39(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:41>
+		return;
+	}
+}
+// Method Definition Index: 66681
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveLayerCulling_OnLevel_m49C35C3C6C40C286F11807DDC2CA7D0D00B12D0B (AdaptiveLayerCulling_t03DF0515F8F69D5FA9D089E93990A1CAC5BC279F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit);
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	int32_t V_0 = 0;
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:48>
+		CHECKED_LOCAL_INIT(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit,(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0;
+		L_0 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, NULL);
+		if (L_1)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:49>
+		return;
+	}
+
+IL_000d:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:51>
+		AdaptiveLayerCulling_AsignDefaultValues_m92AA35C0C32EF9B8A0AC95D4C192B1C026998F39(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:53>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		bool L_2;
+		L_2 = AdaptivePerformanceScaler_ScaleChanged_m6339C89CD10B18F834CAF4BC3256DD50DCD48F94((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if (!L_2)
+		{
+			goto IL_005e;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:55>
+		V_0 = ((int32_t)31);
+		goto IL_004a;
+	}
+
+IL_0020:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:57>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_3 = __this->___m_defaultDistances;
+		int32_t L_4 = V_0;
+		NullCheck(L_3);
+		int32_t L_5 = L_4;
+		float L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		if ((((float)L_6) == ((float)(0.0f))))
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:60>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_7 = __this->___m_scaledDistances;
+		int32_t L_8 = V_0;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_9 = __this->___m_defaultDistances;
+		int32_t L_10 = V_0;
+		NullCheck(L_9);
+		int32_t L_11 = L_10;
+		float L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_13;
+		L_13 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (float)((float)il2cpp_codegen_multiply(L_12, L_13)));
+	}
+
+IL_0046:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:55>
+		int32_t L_14 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_subtract(L_14, 1));
+	}
+
+IL_004a:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:55>
+		int32_t L_15 = V_0;
+		if ((((int32_t)L_15) >= ((int32_t)0)))
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:62>
+		CHECKED_LOCAL_INIT(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit,(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_16;
+		L_16 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_17 = __this->___m_scaledDistances;
+		NullCheck(L_16);
+		Camera_set_layerCullDistances_m4D2749319E09EC88A62CF39446E906E0D4D5391D(L_16, L_17, NULL);
+	}
+
+IL_005e:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:64>
+		return;
+	}
+}
+// Method Definition Index: 66682
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveLayerCulling_AsignDefaultValues_m92AA35C0C32EF9B8A0AC95D4C192B1C026998F39 (AdaptiveLayerCulling_t03DF0515F8F69D5FA9D089E93990A1CAC5BC279F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	CHECKED_LOCAL(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:68>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = __this->___m_cachedCamera;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_1)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_2 = __this->___m_cachedCamera;
+		CHECKED_LOCAL_INIT(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit,(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_3;
+		L_3 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_3, NULL);
+		if (!L_4)
+		{
+			goto IL_0032;
+		}
+	}
+
+IL_0020:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:70>
+		CHECKED_LOCAL_INIT(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit,(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_5;
+		L_5 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		__this->___m_cachedCamera = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_cachedCamera), (void*)L_5);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:71>
+		__this->___init = (bool)0;
+	}
+
+IL_0032:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:74>
+		bool L_6 = __this->___init;
+		if (L_6)
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		CHECKED_LOCAL_INIT(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit,(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_7;
+		L_7 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_8;
+		L_8 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_7, NULL);
+		if (L_8)
+		{
+			goto IL_0047;
+		}
+	}
+
+IL_0046:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:75>
+		return;
+	}
+
+IL_0047:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:77>
+		CHECKED_LOCAL_INIT(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit,(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_9;
+		L_9 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		NullCheck(L_9);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_10;
+		L_10 = Camera_get_layerCullDistances_m4D86AC0001E2A5697803433A168A3AA1D794CBCB(L_9, NULL);
+		__this->___m_defaultDistances = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_defaultDistances), (void*)L_10);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:78>
+		__this->___init = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:79>
+		return;
+	}
+}
+// Method Definition Index: 66683
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveLayerCulling__ctor_m73E997CAAFEA86D79D00E8FAB49F6C91A6FE1D5E (AdaptiveLayerCulling_t03DF0515F8F69D5FA9D089E93990A1CAC5BC279F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:8>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)((int32_t)32));
+		__this->___m_defaultDistances = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_defaultDistances), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLayerCulling.cs:9>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)((int32_t)32));
+		__this->___m_scaledDistances = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_scaledDistances), (void*)L_1);
+		AdaptivePerformanceScaler__ctor_m51F8EC53334CCA0838FAD3547EE0C5364B87AE25((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66684
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveLut_Awake_mF0E0211B9E67067AB457C991EAFA97DCC300CA2E (AdaptiveLut_t78034C927C75792040B9184C56B5FF813238A8E4* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLut.cs:15>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_Awake_m15E33ACE962BE81B69D4A163A235B8D4C9E933F7((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLut.cs:16>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_0 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLut.cs:17>
+		return;
+	}
+
+IL_0015:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLut.cs:18>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_2 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		NullCheck(L_2);
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_3;
+		L_3 = IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456(L_2, NULL);
+		NullCheck(L_3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4;
+		L_4 = VirtualFuncInvoker0< AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* >::Invoke(12, L_3);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_ApplyProfileSettings_m286F287A65484676DDB7005BDA53D00E576F7FEC((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLut.cs:19>
+		return;
+	}
+}
+// Method Definition Index: 66685
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveLut_OnDisabled_m7704C59ECD7FA531EC3B2EE0E178120B1715E4D4 (AdaptiveLut_t78034C927C75792040B9184C56B5FF813238A8E4* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLut.cs:26>
+		float L_0 = __this->___m_DefaultLutBias;
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_LutBias_mD3A16CA083C9AF38DEA523BE00E2F26C624EA0B7_inline(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLut.cs:27>
+		return;
+	}
+}
+// Method Definition Index: 66686
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveLut_OnEnabled_m29F36417C041E58318AD40343FE1BC3C3072D94E (AdaptiveLut_t78034C927C75792040B9184C56B5FF813238A8E4* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLut.cs:34>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float L_0;
+		L_0 = AdaptivePerformanceRenderSettings_get_LutBias_mA1A9D48AD9489390B87E4584569CDE3B68B2FEE1_inline(NULL);
+		__this->___m_DefaultLutBias = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLut.cs:35>
+		return;
+	}
+}
+// Method Definition Index: 66687
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveLut_OnLevel_m5B7AAAD7F9384AD04B7FB93715CB3D57D9661762 (AdaptiveLut_t78034C927C75792040B9184C56B5FF813238A8E4* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLut.cs:42>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		bool L_0;
+		L_0 = AdaptivePerformanceScaler_ScaleChanged_m6339C89CD10B18F834CAF4BC3256DD50DCD48F94((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if (!L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLut.cs:43>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_1;
+		L_1 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_LutBias_mD3A16CA083C9AF38DEA523BE00E2F26C624EA0B7_inline(L_1, NULL);
+	}
+
+IL_0013:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveLut.cs:44>
+		return;
+	}
+}
+// Method Definition Index: 66688
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveLut__ctor_mE9838E199BB91F4041B2D25815616E45159467B8 (AdaptiveLut_t78034C927C75792040B9184C56B5FF813238A8E4* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		AdaptivePerformanceScaler__ctor_m51F8EC53334CCA0838FAD3547EE0C5364B87AE25((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66689
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveMSAA_Awake_m23D5AE62F8D34FF70FD4335A521809D172EC95F9 (AdaptiveMSAA_tFBB856D6DEAD863316874FC1505738155C8514E5* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveMSAA.cs:15>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_Awake_m15E33ACE962BE81B69D4A163A235B8D4C9E933F7((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveMSAA.cs:16>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_0 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveMSAA.cs:17>
+		return;
+	}
+
+IL_0015:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveMSAA.cs:18>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_2 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		NullCheck(L_2);
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_3;
+		L_3 = IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456(L_2, NULL);
+		NullCheck(L_3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4;
+		L_4 = VirtualFuncInvoker0< AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* >::Invoke(14, L_3);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_ApplyProfileSettings_m286F287A65484676DDB7005BDA53D00E576F7FEC((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveMSAA.cs:19>
+		return;
+	}
+}
+// Method Definition Index: 66690
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveMSAA_OnDisabled_m2AFC874947E508D6925182EABC89246C23CE5D60 (AdaptiveMSAA_tFBB856D6DEAD863316874FC1505738155C8514E5* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveMSAA.cs:26>
+		int32_t L_0 = __this->___m_DefaultAA;
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_AntiAliasingQualityBias_mC38843192FE28E73C0E5383EDD2A78A65FFF510A_inline(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveMSAA.cs:27>
+		return;
+	}
+}
+// Method Definition Index: 66691
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveMSAA_OnEnabled_mD61543AC8A3351FB4597EABAA31F4058B54F0224 (AdaptiveMSAA_tFBB856D6DEAD863316874FC1505738155C8514E5* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveMSAA.cs:34>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_0;
+		L_0 = AdaptivePerformanceRenderSettings_get_AntiAliasingQualityBias_mEBB5ED9C94908FFBF82393A9C82028602D29B9C3_inline(NULL);
+		__this->___m_DefaultAA = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveMSAA.cs:35>
+		return;
+	}
+}
+// Method Definition Index: 66692
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveMSAA_OnLevel_mA07342627F4DA4F1B70B8138365AE2B7CF55B7D9 (AdaptiveMSAA_tFBB856D6DEAD863316874FC1505738155C8514E5* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveMSAA.cs:42>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		bool L_0;
+		L_0 = AdaptivePerformanceScaler_ScaleChanged_m6339C89CD10B18F834CAF4BC3256DD50DCD48F94((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if (!L_0)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveMSAA.cs:43>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_1;
+		L_1 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		int32_t L_2 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(((float)il2cpp_codegen_multiply((2.0f), L_1)),NULL));
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_AntiAliasingQualityBias_mC38843192FE28E73C0E5383EDD2A78A65FFF510A_inline(L_2, NULL);
+	}
+
+IL_001a:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveMSAA.cs:44>
+		return;
+	}
+}
+// Method Definition Index: 66693
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveMSAA__ctor_mA587923EAC9C46B25BFA48710F5FFBF2E27B6319 (AdaptiveMSAA_tFBB856D6DEAD863316874FC1505738155C8514E5* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		AdaptivePerformanceScaler__ctor_m51F8EC53334CCA0838FAD3547EE0C5364B87AE25((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66694
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveOnDemandRendering_Awake_mB010368750D60B25954A7130C0794A5B1C4E323D (AdaptiveOnDemandRendering_tD0E4AD7804921AE9C7A0ECD5CC2548A556794AB6* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:19>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_Awake_m15E33ACE962BE81B69D4A163A235B8D4C9E933F7((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:20>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_0 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:21>
+		return;
+	}
+
+IL_0015:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:22>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_2 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		NullCheck(L_2);
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_3;
+		L_3 = IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456(L_2, NULL);
+		NullCheck(L_3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4;
+		L_4 = VirtualFuncInvoker0< AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* >::Invoke(36, L_3);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_ApplyProfileSettings_m286F287A65484676DDB7005BDA53D00E576F7FEC((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:23>
+		return;
+	}
+}
+// Method Definition Index: 66695
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveOnDemandRendering_OnOperationMode_m28FB55ABAEA42FA6157418B0231C7CABC2058CA2 (AdaptiveOnDemandRendering_tD0E4AD7804921AE9C7A0ECD5CC2548A556794AB6* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IAdaptivePerformance_t4F4FD4EFC18BAE882FBF5AD3FE705980F568C652_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticInit);
+	CHECKED_LOCAL(OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:28>
+		CHECKED_LOCAL_INIT(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticInit,(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		RuntimeObject* L_0;
+		L_0 = Holder_get_Instance_m1E365C536DFB873655EE11CE03D9E8376F88AB43_inline(NULL);
+		if (!L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		CHECKED_LOCAL_INIT(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticInit,(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		RuntimeObject* L_1;
+		L_1 = Holder_get_Instance_m1E365C536DFB873655EE11CE03D9E8376F88AB43_inline(NULL);
+		NullCheck(L_1);
+		AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* L_2;
+		L_2 = InterfaceFuncInvoker0< AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* >::Invoke(5, IAdaptivePerformance_t4F4FD4EFC18BAE882FBF5AD3FE705980F568C652_il2cpp_TypeInfo_var, L_1);
+		if (L_2)
+		{
+			goto IL_0014;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:29>
+		return;
+	}
+
+IL_0014:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:31>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		int32_t L_3;
+		L_3 = AdaptivePerformanceScaler_get_IndexerOperationMode_mBCEB5F4041C9D0A80EECE589EAE4DB10FF07E01C((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if ((!(((uint32_t)L_3) == ((uint32_t)1))))
+		{
+			goto IL_0060;
+		}
+	}
+	{
+		int32_t L_4 = __this->___m_IdleScale;
+		CHECKED_LOCAL_INIT(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticInit,(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		RuntimeObject* L_5;
+		L_5 = Holder_get_Instance_m1E365C536DFB873655EE11CE03D9E8376F88AB43_inline(NULL);
+		NullCheck(L_5);
+		AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* L_6;
+		L_6 = InterfaceFuncInvoker0< AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* >::Invoke(5, IAdaptivePerformance_t4F4FD4EFC18BAE882FBF5AD3FE705980F568C652_il2cpp_TypeInfo_var, L_5);
+		NullCheck(L_6);
+		int32_t L_7;
+		L_7 = AdaptivePerformanceIndexer_get_IdleScale_mF6AD91F7FF6421BF7BA09C5F9253527033291485_inline(L_6, NULL);
+		if ((((int32_t)L_4) == ((int32_t)L_7)))
+		{
+			goto IL_0060;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:33>
+		CHECKED_LOCAL_INIT(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticInit,(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		RuntimeObject* L_8;
+		L_8 = Holder_get_Instance_m1E365C536DFB873655EE11CE03D9E8376F88AB43_inline(NULL);
+		NullCheck(L_8);
+		AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* L_9;
+		L_9 = InterfaceFuncInvoker0< AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* >::Invoke(5, IAdaptivePerformance_t4F4FD4EFC18BAE882FBF5AD3FE705980F568C652_il2cpp_TypeInfo_var, L_8);
+		NullCheck(L_9);
+		int32_t L_10;
+		L_10 = AdaptivePerformanceIndexer_get_IdleScale_mF6AD91F7FF6421BF7BA09C5F9253527033291485_inline(L_9, NULL);
+		__this->___m_IdleScale = L_10;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:34>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_11;
+		L_11 = VirtualFuncInvoker0< float >::Invoke(18, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		int32_t L_12 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(L_11,NULL));
+		int32_t L_13 = __this->___m_IdleScale;
+		int32_t L_14;
+		L_14 = Mathf_Min_m888083F74FF5655778F0403BB5E9608BEFDEA8CB_inline(L_12, L_13, NULL);
+		CHECKED_LOCAL_INIT(OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_StaticInit,(OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		OnDemandRendering_set_renderFrameInterval_mF83F4C6B6C3AE02ED0D4A61388DFE892170B21B8(L_14, NULL);
+	}
+
+IL_0060:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:36>
+		return;
+	}
+}
+// Method Definition Index: 66696
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveOnDemandRendering_OnDisabled_m44F33CB45336FA0E64FFEBAC8FDB569A2A04CCB4 (AdaptiveOnDemandRendering_tD0E4AD7804921AE9C7A0ECD5CC2548A556794AB6* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:43>
+		int32_t L_0 = __this->___m_DefaultRenderingInterval;
+		CHECKED_LOCAL_INIT(OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_StaticInit,(OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		OnDemandRendering_set_renderFrameInterval_mF83F4C6B6C3AE02ED0D4A61388DFE892170B21B8(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:44>
+		__this->___m_IdleScale = 1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:45>
+		return;
+	}
+}
+// Method Definition Index: 66697
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveOnDemandRendering_OnEnabled_mB024CB867969825D258FEED8195D738A0E154C5E (AdaptiveOnDemandRendering_tD0E4AD7804921AE9C7A0ECD5CC2548A556794AB6* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:55>
+		CHECKED_LOCAL_INIT(OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_StaticInit,(OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_0;
+		L_0 = OnDemandRendering_get_renderFrameInterval_mC9E8FC6225DCCB074FD3D7BD128734DA321A2CCD_inline(NULL);
+		__this->___m_DefaultRenderingInterval = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:57>
+		return;
+	}
+}
+// Method Definition Index: 66698
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveOnDemandRendering_OnLevel_m07F28C52C9400DE1924698022349FD141956F45E (AdaptiveOnDemandRendering_tD0E4AD7804921AE9C7A0ECD5CC2548A556794AB6* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:64>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		bool L_0;
+		L_0 = AdaptivePerformanceScaler_ScaleChanged_m6339C89CD10B18F834CAF4BC3256DD50DCD48F94((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if (!L_0)
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:66>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		int32_t L_1;
+		L_1 = AdaptivePerformanceScaler_get_IndexerOperationMode_mBCEB5F4041C9D0A80EECE589EAE4DB10FF07E01C((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if (L_1)
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:67>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		int32_t L_2;
+		L_2 = AdaptivePerformanceScaler_get_CurrentLevel_m85B3844B68CC8F4073075D39C956CD544A4521F2_inline((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		int32_t L_3;
+		L_3 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(1, ((int32_t)il2cpp_codegen_add(L_2, 1)), NULL);
+		CHECKED_LOCAL_INIT(OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_StaticInit,(OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		OnDemandRendering_set_renderFrameInterval_mF83F4C6B6C3AE02ED0D4A61388DFE892170B21B8(L_3, NULL);
+	}
+
+IL_0023:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:69>
+		return;
+	}
+}
+// Method Definition Index: 66699
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveOnDemandRendering__ctor_m2913E94AE0065AF43908B55ABF724CB94DD8A549 (AdaptiveOnDemandRendering_tD0E4AD7804921AE9C7A0ECD5CC2548A556794AB6* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveOnDemandRendering.cs:12>
+		__this->___m_IdleScale = 1;
+		AdaptivePerformanceScaler__ctor_m51F8EC53334CCA0838FAD3547EE0C5364B87AE25((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66700
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePhysics_Awake_m5EF2415217076F9C39C08FAD18C4736FE0D6B7C3 (AdaptivePhysics_tCC934AD0DCBDC97FD8F3F8FE023EC980F97A42D2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:16>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_Awake_m15E33ACE962BE81B69D4A163A235B8D4C9E933F7((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:17>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_0 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:18>
+		return;
+	}
+
+IL_0015:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:19>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_2 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		NullCheck(L_2);
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_3;
+		L_3 = IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456(L_2, NULL);
+		NullCheck(L_3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4;
+		L_4 = VirtualFuncInvoker0< AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* >::Invoke(30, L_3);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_ApplyProfileSettings_m286F287A65484676DDB7005BDA53D00E576F7FEC((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:20>
+		return;
+	}
+}
+// Method Definition Index: 66701
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePhysics_OnOperationMode_m7C5AB33BE025F93A3D981B6F72D2D822A0FBEBC4 (AdaptivePhysics_tCC934AD0DCBDC97FD8F3F8FE023EC980F97A42D2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IAdaptivePerformance_t4F4FD4EFC18BAE882FBF5AD3FE705980F568C652_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:25>
+		CHECKED_LOCAL_INIT(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticInit,(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		RuntimeObject* L_0;
+		L_0 = Holder_get_Instance_m1E365C536DFB873655EE11CE03D9E8376F88AB43_inline(NULL);
+		if (!L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		CHECKED_LOCAL_INIT(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticInit,(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		RuntimeObject* L_1;
+		L_1 = Holder_get_Instance_m1E365C536DFB873655EE11CE03D9E8376F88AB43_inline(NULL);
+		NullCheck(L_1);
+		AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* L_2;
+		L_2 = InterfaceFuncInvoker0< AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* >::Invoke(5, IAdaptivePerformance_t4F4FD4EFC18BAE882FBF5AD3FE705980F568C652_il2cpp_TypeInfo_var, L_1);
+		if (L_2)
+		{
+			goto IL_0014;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:26>
+		return;
+	}
+
+IL_0014:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:28>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		int32_t L_3;
+		L_3 = AdaptivePerformanceScaler_get_IndexerOperationMode_mBCEB5F4041C9D0A80EECE589EAE4DB10FF07E01C((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if ((!(((uint32_t)L_3) == ((uint32_t)1))))
+		{
+			goto IL_0067;
+		}
+	}
+	{
+		int32_t L_4 = __this->___m_idleScale;
+		CHECKED_LOCAL_INIT(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticInit,(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		RuntimeObject* L_5;
+		L_5 = Holder_get_Instance_m1E365C536DFB873655EE11CE03D9E8376F88AB43_inline(NULL);
+		NullCheck(L_5);
+		AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* L_6;
+		L_6 = InterfaceFuncInvoker0< AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* >::Invoke(5, IAdaptivePerformance_t4F4FD4EFC18BAE882FBF5AD3FE705980F568C652_il2cpp_TypeInfo_var, L_5);
+		NullCheck(L_6);
+		int32_t L_7;
+		L_7 = AdaptivePerformanceIndexer_get_IdleScale_mF6AD91F7FF6421BF7BA09C5F9253527033291485_inline(L_6, NULL);
+		if ((((int32_t)L_4) == ((int32_t)L_7)))
+		{
+			goto IL_0067;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:31>
+		CHECKED_LOCAL_INIT(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticInit,(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		RuntimeObject* L_8;
+		L_8 = Holder_get_Instance_m1E365C536DFB873655EE11CE03D9E8376F88AB43_inline(NULL);
+		NullCheck(L_8);
+		AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* L_9;
+		L_9 = InterfaceFuncInvoker0< AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* >::Invoke(5, IAdaptivePerformance_t4F4FD4EFC18BAE882FBF5AD3FE705980F568C652_il2cpp_TypeInfo_var, L_8);
+		NullCheck(L_9);
+		int32_t L_10;
+		L_10 = AdaptivePerformanceIndexer_get_IdleScale_mF6AD91F7FF6421BF7BA09C5F9253527033291485_inline(L_9, NULL);
+		__this->___m_idleScale = L_10;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:32>
+		float L_11 = __this->___m_fixedDeltaTimeDefault;
+		int32_t L_12 = __this->___m_idleScale;
+		float L_13 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_12,NULL));
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_14;
+		L_14 = VirtualFuncInvoker0< float >::Invoke(18, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_15;
+		L_15 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(((float)il2cpp_codegen_multiply(L_11, L_13)), L_14, NULL);
+		Time_set_fixedDeltaTime_m8D8417B234CFF76AF81890D5AF67D8C54EFD189F(L_15, NULL);
+	}
+
+IL_0067:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:34>
+		return;
+	}
+}
+// Method Definition Index: 66702
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePhysics_OnDisabled_m910B7B2CAF14062D17C59CA89EE6EB85AF0B8092 (AdaptivePhysics_tCC934AD0DCBDC97FD8F3F8FE023EC980F97A42D2* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:41>
+		float L_0 = __this->___m_fixedDeltaTimeDefault;
+		Time_set_fixedDeltaTime_m8D8417B234CFF76AF81890D5AF67D8C54EFD189F(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:42>
+		__this->___m_idleScale = 1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:43>
+		return;
+	}
+}
+// Method Definition Index: 66703
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePhysics_OnEnabled_mBF37D3CA178846001CC096C64F6EA19E5A645BE4 (AdaptivePhysics_tCC934AD0DCBDC97FD8F3F8FE023EC980F97A42D2* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:50>
+		float L_0;
+		L_0 = Time_get_fixedDeltaTime_m43136893D00AF5D5FE80AD05609558F6E2381381(NULL);
+		__this->___m_fixedDeltaTimeDefault = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:51>
+		return;
+	}
+}
+// Method Definition Index: 66704
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePhysics_OnLevel_mE4747D3842B850825F2369A7683B0748CB791E7D (AdaptivePhysics_tCC934AD0DCBDC97FD8F3F8FE023EC980F97A42D2* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:58>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		bool L_0;
+		L_0 = AdaptivePerformanceScaler_ScaleChanged_m6339C89CD10B18F834CAF4BC3256DD50DCD48F94((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if (!L_0)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:60>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		int32_t L_1;
+		L_1 = AdaptivePerformanceScaler_get_IndexerOperationMode_mBCEB5F4041C9D0A80EECE589EAE4DB10FF07E01C((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if (L_1)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:61>
+		float L_2 = __this->___m_fixedDeltaTimeDefault;
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_3;
+		L_3 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		Time_set_fixedDeltaTime_m8D8417B234CFF76AF81890D5AF67D8C54EFD189F(((float)(L_2/L_3)), NULL);
+	}
+
+IL_0022:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:63>
+		return;
+	}
+}
+// Method Definition Index: 66705
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePhysics__ctor_m9B559D7819DC9638E8AE8F2EC474D30F088DD456 (AdaptivePhysics_tCC934AD0DCBDC97FD8F3F8FE023EC980F97A42D2* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptivePhysics.cs:9>
+		__this->___m_idleScale = 1;
+		AdaptivePerformanceScaler__ctor_m51F8EC53334CCA0838FAD3547EE0C5364B87AE25((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66706
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveResolution_Awake_mCC760FE73963A891BD5D241423884521E4780FE1 (AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:20>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_Awake_m15E33ACE962BE81B69D4A163A235B8D4C9E933F7((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:21>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_0 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:22>
+		return;
+	}
+
+IL_0015:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:23>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_2 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		NullCheck(L_2);
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_3;
+		L_3 = IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456(L_2, NULL);
+		NullCheck(L_3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4;
+		L_4 = VirtualFuncInvoker0< AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* >::Invoke(6, L_3);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_ApplyProfileSettings_m286F287A65484676DDB7005BDA53D00E576F7FEC((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:24>
+		return;
+	}
+}
+// Method Definition Index: 66707
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveResolution_OnDisabled_m5E8DF3A732678B6CDF024B1E04634FB224D6C8F4 (AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:31>
+		AdaptiveResolution_OnDestroy_m7DEE3DAA369DF15CB793DBD2996030D246A325F6(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:32>
+		return;
+	}
+}
+// Method Definition Index: 66708
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveResolution_OnEnabled_m164CB0D185573404D074337D94FBF35425743127 (AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:37>
+		return;
+	}
+}
+// Method Definition Index: 66709
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveResolution_OnValidate_m16405BB0EC2186E80A5EE0080F6510B5EED42A3F (AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:41>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		int32_t L_0;
+		L_0 = VirtualFuncInvoker0< int32_t >::Invoke(14, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		if ((((int32_t)L_0) >= ((int32_t)1)))
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:42>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		VirtualActionInvoker1< int32_t >::Invoke(15, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, 1);
+	}
+
+IL_0010:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:43>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_1;
+		L_1 = VirtualFuncInvoker0< float >::Invoke(18, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_2;
+		L_2 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_1, (0.25f), (1.0f), NULL);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		VirtualActionInvoker1< float >::Invoke(19, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, L_2);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:44>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_3;
+		L_3 = VirtualFuncInvoker0< float >::Invoke(16, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_4;
+		L_4 = VirtualFuncInvoker0< float >::Invoke(18, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_5;
+		L_5 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_3, (0.25f), L_4, NULL);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		VirtualActionInvoker1< float >::Invoke(17, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, L_5);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:45>
+		return;
+	}
+}
+// Method Definition Index: 66710
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveResolution_Start_mF8702DBDDED7A66274D03127C4822C01366F8A4A (AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6A2C5A37B65D5C0EE5D4A4D278D7C3E41B679FE1);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9AECD6CD6D1D6C84754C8902A40C0FC3258E83A8);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:49>
+		int32_t L_0 = ((AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59_StaticFields*)il2cpp_codegen_static_fields_for(AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59_il2cpp_TypeInfo_var))->___instanceCount;
+		((AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59_StaticFields*)il2cpp_codegen_static_fields_for(AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59_il2cpp_TypeInfo_var))->___instanceCount = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:50>
+		int32_t L_1 = ((AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59_StaticFields*)il2cpp_codegen_static_fields_for(AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59_il2cpp_TypeInfo_var))->___instanceCount;
+		if ((((int32_t)L_1) <= ((int32_t)1)))
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:51>
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9((RuntimeObject*)_stringLiteral6A2C5A37B65D5C0EE5D4A4D278D7C3E41B679FE1, NULL);
+	}
+
+IL_001e:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:52>
+		bool L_2;
+		L_2 = AdaptiveResolution_IsDynamicResolutionSupported_mB169FE2C1DAB2C59DCD6228489850575929E99B3(NULL);
+		if (L_2)
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:53>
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_3;
+		L_3 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		String_t* L_4;
+		L_4 = String_Format_m918500C1EFB475181349A79989BB79BB36102894(_stringLiteral9AECD6CD6D1D6C84754C8902A40C0FC3258E83A8, L_3, NULL);
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB((RuntimeObject*)L_4, NULL);
+	}
+
+IL_0039:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:54>
+		return;
+	}
+}
+// Method Definition Index: 66711
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveResolution_OnDestroy_m7DEE3DAA369DF15CB793DBD2996030D246A325F6 (AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7935481BD4850BC25D09698F83FF4579D79AF6CA);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_StaticInit);
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:58>
+		int32_t L_0 = ((AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59_StaticFields*)il2cpp_codegen_static_fields_for(AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59_il2cpp_TypeInfo_var))->___instanceCount;
+		((AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59_StaticFields*)il2cpp_codegen_static_fields_for(AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59_il2cpp_TypeInfo_var))->___instanceCount = ((int32_t)il2cpp_codegen_subtract(L_0, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:59>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_1;
+		L_1 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		if ((!(((float)L_1) == ((float)(1.0f)))))
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:60>
+		return;
+	}
+
+IL_001a:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:62>
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2;
+		L_2 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		CHECKED_LOCAL_INIT(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_StaticInit,(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		APLog_Debug_mDC85EE0824118772CA816579C4D55ABB42B30CF5(_stringLiteral7935481BD4850BC25D09698F83FF4579D79AF6CA, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:63>
+		bool L_3;
+		L_3 = AdaptiveResolution_IsDynamicResolutionSupported_mB169FE2C1DAB2C59DCD6228489850575929E99B3(NULL);
+		if (!L_3)
+		{
+			goto IL_0040;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:64>
+		ScalableBufferManager_ResizeBuffers_m3E75B5044AD106F7413273B884D313FEE11FEA0A((1.0f), (1.0f), NULL);
+		return;
+	}
+
+IL_0040:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:66>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_RenderScaleMultiplier_mED0853ADAA11163505F525E9CC38EB9A43A7B1EF((1.0f), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:67>
+		return;
+	}
+}
+// Method Definition Index: 66712
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveResolution_OnLevel_m067BD52B088BEEF174EB161B203D6897FD4F3016 (AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral27E409BCA45BC69D062A10A274FA831B3E4218A3);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE0F527AF4EDCCA5581EFBD7EC6FB0B54B366447F);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_StaticInit);
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	bool V_0 = false;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	Resolution_tDF215F567EEFFD07B9A8FB7CEACC08EA6B8B9525 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:74>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		bool L_0;
+		L_0 = AdaptivePerformanceScaler_ScaleChanged_m6339C89CD10B18F834CAF4BC3256DD50DCD48F94((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:77>
+		bool L_1;
+		L_1 = AdaptiveResolution_IsDynamicResolutionSupported_mB169FE2C1DAB2C59DCD6228489850575929E99B3(NULL);
+		if (!L_1)
+		{
+			goto IL_00cc;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:79>
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:80>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_3;
+		L_3 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_4;
+		L_4 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		ScalableBufferManager_ResizeBuffers_m3E75B5044AD106F7413273B884D313FEE11FEA0A(L_3, L_4, NULL);
+	}
+
+IL_0025:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:81>
+		float L_5;
+		L_5 = ScalableBufferManager_get_widthScaleFactor_m544DB29370FFD51C8E445BA407B0199116F79EAC(NULL);
+		Resolution_tDF215F567EEFFD07B9A8FB7CEACC08EA6B8B9525 L_6;
+		L_6 = Screen_get_currentResolution_m8FE4C43E4F6EF28E0B85EB94B6C69D1EC5687CCD(NULL);
+		V_3 = L_6;
+		int32_t L_7;
+		L_7 = Resolution_get_width_mC55423852D453EEC0B66E692AA3E7F5DE772FB24_inline((&V_3), NULL);
+		float L_8 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_7,NULL));
+		float L_9;
+		L_9 = ceilf(((float)il2cpp_codegen_multiply(L_5, L_8)));
+		int32_t L_10 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(L_9,NULL));
+		V_1 = L_10;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:82>
+		float L_11;
+		L_11 = ScalableBufferManager_get_heightScaleFactor_mD47126B1D94893B4DC53B57D7678631A058A264B(NULL);
+		Resolution_tDF215F567EEFFD07B9A8FB7CEACC08EA6B8B9525 L_12;
+		L_12 = Screen_get_currentResolution_m8FE4C43E4F6EF28E0B85EB94B6C69D1EC5687CCD(NULL);
+		V_3 = L_12;
+		int32_t L_13;
+		L_13 = Resolution_get_height_mD46754FA3634CA816BE91D1610D1FEBDECCEBE5B_inline((&V_3), NULL);
+		float L_14 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_13,NULL));
+		float L_15;
+		L_15 = ceilf(((float)il2cpp_codegen_multiply(L_11, L_14)));
+		int32_t L_16 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(L_15,NULL));
+		V_2 = L_16;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:83>
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_17 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)7);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_18 = L_17;
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_19;
+		L_19 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_20 = L_19;
+		RuntimeObject* L_21 = Box(Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var, &L_20);
+		NullCheck(L_18);
+		ArrayElementTypeCheck (L_18, L_21);
+		(L_18)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_21);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_22 = L_18;
+		int32_t L_23 = V_1;
+		int32_t L_24 = L_23;
+		RuntimeObject* L_25 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_24);
+		NullCheck(L_22);
+		ArrayElementTypeCheck (L_22, L_25);
+		(L_22)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_25);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_26 = L_22;
+		int32_t L_27 = V_2;
+		int32_t L_28 = L_27;
+		RuntimeObject* L_29 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_28);
+		NullCheck(L_26);
+		ArrayElementTypeCheck (L_26, L_29);
+		(L_26)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_29);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_30 = L_26;
+		float L_31;
+		L_31 = ScalableBufferManager_get_widthScaleFactor_m544DB29370FFD51C8E445BA407B0199116F79EAC(NULL);
+		float L_32 = L_31;
+		RuntimeObject* L_33 = Box(Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var, &L_32);
+		NullCheck(L_30);
+		ArrayElementTypeCheck (L_30, L_33);
+		(L_30)->SetAt(static_cast<il2cpp_array_size_t>(3), (RuntimeObject*)L_33);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_34 = L_30;
+		float L_35;
+		L_35 = ScalableBufferManager_get_heightScaleFactor_mD47126B1D94893B4DC53B57D7678631A058A264B(NULL);
+		float L_36 = L_35;
+		RuntimeObject* L_37 = Box(Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var, &L_36);
+		NullCheck(L_34);
+		ArrayElementTypeCheck (L_34, L_37);
+		(L_34)->SetAt(static_cast<il2cpp_array_size_t>(4), (RuntimeObject*)L_37);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_38 = L_34;
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		int32_t L_39;
+		L_39 = AdaptivePerformanceScaler_get_CurrentLevel_m85B3844B68CC8F4073075D39C956CD544A4521F2_inline((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		int32_t L_40 = L_39;
+		RuntimeObject* L_41 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_40);
+		NullCheck(L_38);
+		ArrayElementTypeCheck (L_38, L_41);
+		(L_38)->SetAt(static_cast<il2cpp_array_size_t>(5), (RuntimeObject*)L_41);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_42 = L_38;
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		int32_t L_43;
+		L_43 = VirtualFuncInvoker0< int32_t >::Invoke(14, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		int32_t L_44 = L_43;
+		RuntimeObject* L_45 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_44);
+		NullCheck(L_42);
+		ArrayElementTypeCheck (L_42, L_45);
+		(L_42)->SetAt(static_cast<il2cpp_array_size_t>(6), (RuntimeObject*)L_45);
+		String_t* L_46;
+		L_46 = String_Format_m918500C1EFB475181349A79989BB79BB36102894(_stringLiteralE0F527AF4EDCCA5581EFBD7EC6FB0B54B366447F, L_42, NULL);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_47;
+		L_47 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		CHECKED_LOCAL_INIT(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_StaticInit,(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		APLog_Debug_mDC85EE0824118772CA816579C4D55ABB42B30CF5(L_46, L_47, NULL);
+		return;
+	}
+
+IL_00cc:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:88>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_48;
+		L_48 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_RenderScaleMultiplier_mED0853ADAA11163505F525E9CC38EB9A43A7B1EF(L_48, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:89>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_49;
+		L_49 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_50 = L_49;
+		RuntimeObject* L_51 = Box(Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var, &L_50);
+		String_t* L_52;
+		L_52 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral27E409BCA45BC69D062A10A274FA831B3E4218A3, L_51, NULL);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_53;
+		L_53 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
+		CHECKED_LOCAL_INIT(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_StaticInit,(APLog_t886072E93B9686351D5D7E4EC4291FAA93FE5BAB_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		APLog_Debug_mDC85EE0824118772CA816579C4D55ABB42B30CF5(L_52, L_53, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:93>
+		return;
+	}
+}
+// Method Definition Index: 66713
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AdaptiveResolution_IsDynamicResolutionSupported_mB169FE2C1DAB2C59DCD6228489850575929E99B3 (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveResolution.cs:102>
+		int32_t L_0;
+		L_0 = SystemInfo_get_graphicsDeviceType_m2D54A0B94D138727041B29B127D8837165686545(NULL);
+		return (bool)((((int32_t)L_0) == ((int32_t)((int32_t)21)))? 1 : 0);
+	}
+}
+// Method Definition Index: 66714
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveResolution__ctor_m5E172C8E92411B7BC9D90ACEE27F1853EE2FD851 (AdaptiveResolution_t5C8A057C3E685AC5F1801E626C2FEADB6AE68D59* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		AdaptivePerformanceScaler__ctor_m51F8EC53334CCA0838FAD3547EE0C5364B87AE25((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66715
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowCascade_Awake_m6C375EA8937B0F766ADD99F1CF2BC75519F707DA (AdaptiveShadowCascade_tDCD7C26DEA832319B498A202D77C2EB71A05B641* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowCascade.cs:15>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_Awake_m15E33ACE962BE81B69D4A163A235B8D4C9E933F7((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowCascade.cs:16>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_0 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowCascade.cs:17>
+		return;
+	}
+
+IL_0015:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowCascade.cs:18>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_2 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		NullCheck(L_2);
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_3;
+		L_3 = IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456(L_2, NULL);
+		NullCheck(L_3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4;
+		L_4 = VirtualFuncInvoker0< AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* >::Invoke(16, L_3);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_ApplyProfileSettings_m286F287A65484676DDB7005BDA53D00E576F7FEC((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowCascade.cs:19>
+		return;
+	}
+}
+// Method Definition Index: 66716
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowCascade_OnDisabled_mF2CA8C02335683BBE8B71056A100EE62C7FE6E8B (AdaptiveShadowCascade_tDCD7C26DEA832319B498A202D77C2EB71A05B641* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowCascade.cs:26>
+		int32_t L_0 = __this->___m_DefaultCascadeCount;
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_MainLightShadowCascadesCountBias_mACC6785D5482F1D76BA0EEC603A2CFA4C1F52839_inline(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowCascade.cs:27>
+		return;
+	}
+}
+// Method Definition Index: 66717
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowCascade_OnEnabled_m9C3AA4E8F52EC100B3D7C4E7F7E7A9835D88DD2D (AdaptiveShadowCascade_tDCD7C26DEA832319B498A202D77C2EB71A05B641* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowCascade.cs:34>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_0;
+		L_0 = AdaptivePerformanceRenderSettings_get_MainLightShadowCascadesCountBias_m3947CFDDEBDAEB4946390D6B4974FE71EE198FE7_inline(NULL);
+		__this->___m_DefaultCascadeCount = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowCascade.cs:35>
+		return;
+	}
+}
+// Method Definition Index: 66718
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowCascade_OnLevel_mA72262CB6E7D3B9A4119EF795ED3986A396EA404 (AdaptiveShadowCascade_tDCD7C26DEA832319B498A202D77C2EB71A05B641* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowCascade.cs:42>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		bool L_0;
+		L_0 = AdaptivePerformanceScaler_ScaleChanged_m6339C89CD10B18F834CAF4BC3256DD50DCD48F94((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if (!L_0)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowCascade.cs:43>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_1;
+		L_1 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		int32_t L_2 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(((float)il2cpp_codegen_multiply((2.0f), L_1)),NULL));
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_MainLightShadowCascadesCountBias_mACC6785D5482F1D76BA0EEC603A2CFA4C1F52839_inline(L_2, NULL);
+	}
+
+IL_001a:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowCascade.cs:44>
+		return;
+	}
+}
+// Method Definition Index: 66719
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowCascade__ctor_m2CF18919135CC3054E68C8431D0C1D65B5C32643 (AdaptiveShadowCascade_tDCD7C26DEA832319B498A202D77C2EB71A05B641* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		AdaptivePerformanceScaler__ctor_m51F8EC53334CCA0838FAD3547EE0C5364B87AE25((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66720
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowDistance_Awake_m23B5C2D162773ED5CECFDBF55189297260AFF97B (AdaptiveShadowDistance_t8E6CB0E8E837194CB156EEDF6727FCBC5FC797E8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowDistance.cs:15>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_Awake_m15E33ACE962BE81B69D4A163A235B8D4C9E933F7((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowDistance.cs:16>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_0 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowDistance.cs:17>
+		return;
+	}
+
+IL_0015:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowDistance.cs:18>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_2 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		NullCheck(L_2);
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_3;
+		L_3 = IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456(L_2, NULL);
+		NullCheck(L_3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4;
+		L_4 = VirtualFuncInvoker0< AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* >::Invoke(18, L_3);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_ApplyProfileSettings_m286F287A65484676DDB7005BDA53D00E576F7FEC((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowDistance.cs:19>
+		return;
+	}
+}
+// Method Definition Index: 66721
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowDistance_OnDisabled_mCD347F780D4DF669C29B847520B0BAEBE57AF7FF (AdaptiveShadowDistance_t8E6CB0E8E837194CB156EEDF6727FCBC5FC797E8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowDistance.cs:26>
+		float L_0 = __this->___m_DefaultShadowDistance;
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_MaxShadowDistanceMultiplier_mD3B0B18E766D1E623C62FEEF8206F7D6E12F663D(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowDistance.cs:27>
+		return;
+	}
+}
+// Method Definition Index: 66722
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowDistance_OnEnabled_m0B11D02580B95C0991003DBAE0D0802C8CAA7356 (AdaptiveShadowDistance_t8E6CB0E8E837194CB156EEDF6727FCBC5FC797E8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowDistance.cs:34>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float L_0;
+		L_0 = AdaptivePerformanceRenderSettings_get_MaxShadowDistanceMultiplier_mEE56BC01EF9E54E376E829FDA3AD3847C3CF097B_inline(NULL);
+		__this->___m_DefaultShadowDistance = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowDistance.cs:35>
+		return;
+	}
+}
+// Method Definition Index: 66723
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowDistance_OnLevel_m29F0915872DFFBBBC49B6FADB25305C3528D83FD (AdaptiveShadowDistance_t8E6CB0E8E837194CB156EEDF6727FCBC5FC797E8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowDistance.cs:42>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		bool L_0;
+		L_0 = AdaptivePerformanceScaler_ScaleChanged_m6339C89CD10B18F834CAF4BC3256DD50DCD48F94((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if (!L_0)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowDistance.cs:43>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_1;
+		L_1 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_MaxShadowDistanceMultiplier_mD3B0B18E766D1E623C62FEEF8206F7D6E12F663D(((float)il2cpp_codegen_multiply((1.0f), L_1)), NULL);
+	}
+
+IL_0019:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowDistance.cs:44>
+		return;
+	}
+}
+// Method Definition Index: 66724
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowDistance__ctor_mC16F29EF2896F25069403656C34192FB67879D3D (AdaptiveShadowDistance_t8E6CB0E8E837194CB156EEDF6727FCBC5FC797E8* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		AdaptivePerformanceScaler__ctor_m51F8EC53334CCA0838FAD3547EE0C5364B87AE25((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66725
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowQuality_Awake_m19C2C01E7644D13356C893172CCFC067B3628E90 (AdaptiveShadowQuality_tBC8711C5BD80B0D6B58C217EEC3DAA4461CAB06E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowQuality.cs:15>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_Awake_m15E33ACE962BE81B69D4A163A235B8D4C9E933F7((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowQuality.cs:16>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_0 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowQuality.cs:17>
+		return;
+	}
+
+IL_0015:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowQuality.cs:18>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_2 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		NullCheck(L_2);
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_3;
+		L_3 = IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456(L_2, NULL);
+		NullCheck(L_3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4;
+		L_4 = VirtualFuncInvoker0< AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* >::Invoke(22, L_3);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_ApplyProfileSettings_m286F287A65484676DDB7005BDA53D00E576F7FEC((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowQuality.cs:19>
+		return;
+	}
+}
+// Method Definition Index: 66726
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowQuality_OnDisabled_m8262B350ED125ABB12DBDB385EA8DECD7C63606E (AdaptiveShadowQuality_tBC8711C5BD80B0D6B58C217EEC3DAA4461CAB06E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowQuality.cs:26>
+		int32_t L_0 = __this->___m_DefaultShadowQualityBias;
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_ShadowQualityBias_m3E614A29D222410A3245DDC805C52C6593CA4E74_inline(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowQuality.cs:27>
+		return;
+	}
+}
+// Method Definition Index: 66727
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowQuality_OnEnabled_mE192D70B05D1FCC6BE23E7BADCBB3F8E8D1DDA20 (AdaptiveShadowQuality_tBC8711C5BD80B0D6B58C217EEC3DAA4461CAB06E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowQuality.cs:34>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_0;
+		L_0 = AdaptivePerformanceRenderSettings_get_ShadowQualityBias_m8BBA723E51D4603E8F2FBA544145F96075EF0C29_inline(NULL);
+		__this->___m_DefaultShadowQualityBias = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowQuality.cs:35>
+		return;
+	}
+}
+// Method Definition Index: 66728
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowQuality_OnLevel_mA2B954E1F7DD81FC2729FADDC9E20C9E8C8CDF19 (AdaptiveShadowQuality_tBC8711C5BD80B0D6B58C217EEC3DAA4461CAB06E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowQuality.cs:42>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		bool L_0;
+		L_0 = AdaptivePerformanceScaler_ScaleChanged_m6339C89CD10B18F834CAF4BC3256DD50DCD48F94((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if (!L_0)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowQuality.cs:43>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_1;
+		L_1 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		int32_t L_2 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(((float)il2cpp_codegen_subtract((3.0f), ((float)il2cpp_codegen_multiply((3.0f), L_1)))),NULL));
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_ShadowQualityBias_m3E614A29D222410A3245DDC805C52C6593CA4E74_inline(L_2, NULL);
+	}
+
+IL_0020:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowQuality.cs:44>
+		return;
+	}
+}
+// Method Definition Index: 66729
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowQuality__ctor_m0A63A05F275DD0605C0415A0092EDA3D94F22B24 (AdaptiveShadowQuality_tBC8711C5BD80B0D6B58C217EEC3DAA4461CAB06E* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		AdaptivePerformanceScaler__ctor_m51F8EC53334CCA0838FAD3547EE0C5364B87AE25((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66730
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowmapResolution_Awake_mBE17EF5E9DF4C77EC889A03E6022609280EE63E1 (AdaptiveShadowmapResolution_t30D2D2953CF2CF5C898298D8C2927F352A6F06AE* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowmapResolution.cs:15>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_Awake_m15E33ACE962BE81B69D4A163A235B8D4C9E933F7((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowmapResolution.cs:16>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_0 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowmapResolution.cs:17>
+		return;
+	}
+
+IL_0015:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowmapResolution.cs:18>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_2 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		NullCheck(L_2);
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_3;
+		L_3 = IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456(L_2, NULL);
+		NullCheck(L_3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4;
+		L_4 = VirtualFuncInvoker0< AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* >::Invoke(20, L_3);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_ApplyProfileSettings_m286F287A65484676DDB7005BDA53D00E576F7FEC((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowmapResolution.cs:19>
+		return;
+	}
+}
+// Method Definition Index: 66731
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowmapResolution_OnDisabled_m6CDAD11E79CC708E1AB407DE51A360A0E923A8A0 (AdaptiveShadowmapResolution_t30D2D2953CF2CF5C898298D8C2927F352A6F06AE* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowmapResolution.cs:26>
+		float L_0 = __this->___m_DefaultShadowmapResolution;
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_MainLightShadowmapResolutionMultiplier_mB000630F0D477CE82AB63A8979C1F5BE9D70B17F(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowmapResolution.cs:27>
+		return;
+	}
+}
+// Method Definition Index: 66732
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowmapResolution_OnEnabled_m3D0D971B34758BD0D8081A8F50B691E9CDDA8C06 (AdaptiveShadowmapResolution_t30D2D2953CF2CF5C898298D8C2927F352A6F06AE* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowmapResolution.cs:34>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float L_0;
+		L_0 = AdaptivePerformanceRenderSettings_get_MainLightShadowmapResolutionMultiplier_m1C321FC5CE335F500CC453F77D2C5D65AC09FE04_inline(NULL);
+		__this->___m_DefaultShadowmapResolution = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowmapResolution.cs:35>
+		return;
+	}
+}
+// Method Definition Index: 66733
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowmapResolution_OnLevel_m68D9EFDF113EFF1A9C94AFDEE85AE7FDC6FFAAED (AdaptiveShadowmapResolution_t30D2D2953CF2CF5C898298D8C2927F352A6F06AE* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowmapResolution.cs:42>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		bool L_0;
+		L_0 = AdaptivePerformanceScaler_ScaleChanged_m6339C89CD10B18F834CAF4BC3256DD50DCD48F94((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if (!L_0)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowmapResolution.cs:43>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_1;
+		L_1 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_MainLightShadowmapResolutionMultiplier_mB000630F0D477CE82AB63A8979C1F5BE9D70B17F(((float)il2cpp_codegen_multiply((1.0f), L_1)), NULL);
+	}
+
+IL_0019:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveShadowmapResolution.cs:44>
+		return;
+	}
+}
+// Method Definition Index: 66734
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveShadowmapResolution__ctor_m2FBEFFE070F0DA8DEB70D5CF8C6BD2A735F20526 (AdaptiveShadowmapResolution_t30D2D2953CF2CF5C898298D8C2927F352A6F06AE* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		AdaptivePerformanceScaler__ctor_m51F8EC53334CCA0838FAD3547EE0C5364B87AE25((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66735
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveSorting_Awake_mAF3022F8EA78F49616420E62D76277CA8EC0C1A4 (AdaptiveSorting_t0402641C65DB6390641D6053FEC6BAC5670787E9* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveSorting.cs:15>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_Awake_m15E33ACE962BE81B69D4A163A235B8D4C9E933F7((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveSorting.cs:16>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_0 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveSorting.cs:17>
+		return;
+	}
+
+IL_0015:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveSorting.cs:18>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_2 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		NullCheck(L_2);
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_3;
+		L_3 = IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456(L_2, NULL);
+		NullCheck(L_3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4;
+		L_4 = VirtualFuncInvoker0< AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* >::Invoke(24, L_3);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_ApplyProfileSettings_m286F287A65484676DDB7005BDA53D00E576F7FEC((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveSorting.cs:19>
+		return;
+	}
+}
+// Method Definition Index: 66736
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveSorting_OnDisabled_m79A4DCD1A942787A73E423098024DE6E100E304E (AdaptiveSorting_t0402641C65DB6390641D6053FEC6BAC5670787E9* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveSorting.cs:26>
+		bool L_0 = __this->___m_DefaultSorting;
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_SkipFrontToBackSorting_m37BE2B5695FCE439B89E4ED93DD766B5940892CB_inline(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveSorting.cs:27>
+		return;
+	}
+}
+// Method Definition Index: 66737
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveSorting_OnEnabled_mC952610E177E0A3174AAFA531F55912281CBE6DC (AdaptiveSorting_t0402641C65DB6390641D6053FEC6BAC5670787E9* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveSorting.cs:34>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_0;
+		L_0 = AdaptivePerformanceRenderSettings_get_SkipFrontToBackSorting_m4E9D5CD20F1869E93DB9FFAD874B607668732D25_inline(NULL);
+		__this->___m_DefaultSorting = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveSorting.cs:35>
+		return;
+	}
+}
+// Method Definition Index: 66738
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveSorting_OnLevel_m415C722534A7C4ED0FCD89C81B36E36B7FD14AEC (AdaptiveSorting_t0402641C65DB6390641D6053FEC6BAC5670787E9* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveSorting.cs:42>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		bool L_0;
+		L_0 = AdaptivePerformanceScaler_ScaleChanged_m6339C89CD10B18F834CAF4BC3256DD50DCD48F94((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if (!L_0)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveSorting.cs:43>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_1;
+		L_1 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_SkipFrontToBackSorting_m37BE2B5695FCE439B89E4ED93DD766B5940892CB_inline((bool)((((float)L_1) < ((float)(1.0f)))? 1 : 0), NULL);
+	}
+
+IL_001a:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveSorting.cs:44>
+		return;
+	}
+}
+// Method Definition Index: 66739
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveSorting__ctor_mF68AD71DFF4D097652AAF7D6DAA2FB7CD8985058 (AdaptiveSorting_t0402641C65DB6390641D6053FEC6BAC5670787E9* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		AdaptivePerformanceScaler__ctor_m51F8EC53334CCA0838FAD3547EE0C5364B87AE25((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66740
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveTransparency_Awake_mA38932C095F764A21124BC37E4FB3E33DD3DE834 (AdaptiveTransparency_tBE9252AF20FDA3FC53FFEC377B4FB02DC14B7E1E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveTransparency.cs:15>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_Awake_m15E33ACE962BE81B69D4A163A235B8D4C9E933F7((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveTransparency.cs:16>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_0 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveTransparency.cs:17>
+		return;
+	}
+
+IL_0015:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveTransparency.cs:18>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_2 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		NullCheck(L_2);
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_3;
+		L_3 = IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456(L_2, NULL);
+		NullCheck(L_3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4;
+		L_4 = VirtualFuncInvoker0< AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* >::Invoke(26, L_3);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_ApplyProfileSettings_m286F287A65484676DDB7005BDA53D00E576F7FEC((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveTransparency.cs:19>
+		return;
+	}
+}
+// Method Definition Index: 66741
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveTransparency_OnDisabled_m4050E909EDEFB043EA79B0ED3DE39681BF4A0499 (AdaptiveTransparency_tBE9252AF20FDA3FC53FFEC377B4FB02DC14B7E1E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveTransparency.cs:26>
+		AdaptiveTransparency_OnDestroy_m42CB56FD4C953B516971ED2B8635DF1A7122F689(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveTransparency.cs:27>
+		return;
+	}
+}
+// Method Definition Index: 66742
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveTransparency_OnDestroy_m42CB56FD4C953B516971ED2B8635DF1A7122F689 (AdaptiveTransparency_tBE9252AF20FDA3FC53FFEC377B4FB02DC14B7E1E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveTransparency.cs:31>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_SkipTransparentObjects_m3CA3F342845A9D3C790D08E4EB24F0D9FA22DDAB_inline((bool)0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveTransparency.cs:32>
+		return;
+	}
+}
+// Method Definition Index: 66743
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveTransparency_OnLevel_mCDF370021022CB17ADF9F0CFBD03BCF17CAEE27F (AdaptiveTransparency_tBE9252AF20FDA3FC53FFEC377B4FB02DC14B7E1E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveTransparency.cs:39>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		bool L_0;
+		L_0 = AdaptivePerformanceScaler_ScaleChanged_m6339C89CD10B18F834CAF4BC3256DD50DCD48F94((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if (!L_0)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveTransparency.cs:40>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_1;
+		L_1 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AdaptivePerformanceRenderSettings_set_SkipTransparentObjects_m3CA3F342845A9D3C790D08E4EB24F0D9FA22DDAB_inline((bool)((((float)L_1) < ((float)(1.0f)))? 1 : 0), NULL);
+	}
+
+IL_001a:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveTransparency.cs:41>
+		return;
+	}
+}
+// Method Definition Index: 66744
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveTransparency__ctor_mE155C4714F31EE5C21E17D9ACDB12D40A87E2DD8 (AdaptiveTransparency_tBE9252AF20FDA3FC53FFEC377B4FB02DC14B7E1E* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		AdaptivePerformanceScaler__ctor_m51F8EC53334CCA0838FAD3547EE0C5364B87AE25((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66745
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveViewDistance_Awake_mBE148F6422EAF5561D442138B85B431D745E8E90 (AdaptiveViewDistance_t493B1D04FB6A098A7DF9B0C9AB2FA2A12630CD0D* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:15>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_Awake_m15E33ACE962BE81B69D4A163A235B8D4C9E933F7((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:16>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_0 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:17>
+		return;
+	}
+
+IL_0015:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:18>
+		IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* L_2 = ((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this)->___m_Settings;
+		NullCheck(L_2);
+		AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* L_3;
+		L_3 = IAdaptivePerformanceSettings_get_scalerSettings_m4FA851568F8DEB303B0500CA07BE89EC8EC3D456(L_2, NULL);
+		NullCheck(L_3);
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_4;
+		L_4 = VirtualFuncInvoker0< AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* >::Invoke(28, L_3);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		AdaptivePerformanceScaler_ApplyProfileSettings_m286F287A65484676DDB7005BDA53D00E576F7FEC((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:19>
+		return;
+	}
+}
+// Method Definition Index: 66746
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveViewDistance_OnDisabled_m02E1279B06D0ACA9750BA743D9B36A244A15841F (AdaptiveViewDistance_t493B1D04FB6A098A7DF9B0C9AB2FA2A12630CD0D* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit);
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:26>
+		CHECKED_LOCAL_INIT(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit,(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0;
+		L_0 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		float L_2 = __this->___m_DefaultFarClipPlane;
+		if ((!(((float)L_2) == ((float)(-1.0f)))))
+		{
+			goto IL_001a;
+		}
+	}
+
+IL_0019:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:27>
+		return;
+	}
+
+IL_001a:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:29>
+		CHECKED_LOCAL_INIT(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit,(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_3;
+		L_3 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		float L_4 = __this->___m_DefaultFarClipPlane;
+		NullCheck(L_3);
+		Camera_set_farClipPlane_m84EF39B09573168734613481FD979BFF31C60139(L_3, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:30>
+		return;
+	}
+}
+// Method Definition Index: 66747
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveViewDistance_OnEnabled_m75042056A4E0717812D0E15B2844357ECD6DC4FA (AdaptiveViewDistance_t493B1D04FB6A098A7DF9B0C9AB2FA2A12630CD0D* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit);
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:37>
+		CHECKED_LOCAL_INIT(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit,(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0;
+		L_0 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, NULL);
+		if (L_1)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:38>
+		return;
+	}
+
+IL_000d:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:40>
+		CHECKED_LOCAL_INIT(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit,(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_2;
+		L_2 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		NullCheck(L_2);
+		float L_3;
+		L_3 = Camera_get_farClipPlane_m1D7128B85B5DB866F75FBE8CEBA48335716B67BD(L_2, NULL);
+		__this->___m_DefaultFarClipPlane = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:41>
+		return;
+	}
+}
+// Method Definition Index: 66748
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveViewDistance_OnLevel_m328BAD5E808305CBA7051C639E8AB8ABB7A6E2BA (AdaptiveViewDistance_t493B1D04FB6A098A7DF9B0C9AB2FA2A12630CD0D* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit);
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:48>
+		CHECKED_LOCAL_INIT(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit,(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0;
+		L_0 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, NULL);
+		if (L_1)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:49>
+		return;
+	}
+
+IL_000d:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:51>
+		float L_2 = __this->___m_DefaultFarClipPlane;
+		if ((!(((float)L_2) == ((float)(-1.0f)))))
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:52>
+		CHECKED_LOCAL_INIT(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit,(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_3;
+		L_3 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		NullCheck(L_3);
+		float L_4;
+		L_4 = Camera_get_farClipPlane_m1D7128B85B5DB866F75FBE8CEBA48335716B67BD(L_3, NULL);
+		__this->___m_DefaultFarClipPlane = L_4;
+	}
+
+IL_002a:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:54>
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		bool L_5;
+		L_5 = AdaptivePerformanceScaler_ScaleChanged_m6339C89CD10B18F834CAF4BC3256DD50DCD48F94((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		if (!L_5)
+		{
+			goto IL_0042;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:55>
+		CHECKED_LOCAL_INIT(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticInit,(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_6;
+		L_6 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		NullCheck((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		float L_7;
+		L_7 = VirtualFuncInvoker0< float >::Invoke(8, (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this);
+		NullCheck(L_6);
+		Camera_set_farClipPlane_m84EF39B09573168734613481FD979BFF31C60139(L_6, L_7, NULL);
+	}
+
+IL_0042:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:56>
+		return;
+	}
+}
+// Method Definition Index: 66749
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptiveViewDistance__ctor_m229EB5D348A3D2891A69EAB783FA01E5D047B2FD (AdaptiveViewDistance_t493B1D04FB6A098A7DF9B0C9AB2FA2A12630CD0D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Scalers/AdaptiveViewDistance.cs:8>
+		__this->___m_DefaultFarClipPlane = (-1.0f);
+		AdaptivePerformanceScaler__ctor_m51F8EC53334CCA0838FAD3547EE0C5364B87AE25((AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+
+
+IL2CPP_EXTERN_C void PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D_marshal_pinvoke(const PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D& unmarshaled, PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D_marshaled_pinvoke& marshaled)
+{
+	marshaled.___U3CChangeFlagsU3Ek__BackingField = unmarshaled.___U3CChangeFlagsU3Ek__BackingField;
+	marshaled.___U3CTemperatureLevelU3Ek__BackingField = unmarshaled.___U3CTemperatureLevelU3Ek__BackingField;
+	marshaled.___U3CTemperatureTrendU3Ek__BackingField = unmarshaled.___U3CTemperatureTrendU3Ek__BackingField;
+	marshaled.___U3CWarningLevelU3Ek__BackingField = unmarshaled.___U3CWarningLevelU3Ek__BackingField;
+	marshaled.___U3CCpuPerformanceLevelU3Ek__BackingField = unmarshaled.___U3CCpuPerformanceLevelU3Ek__BackingField;
+	marshaled.___U3CGpuPerformanceLevelU3Ek__BackingField = unmarshaled.___U3CGpuPerformanceLevelU3Ek__BackingField;
+	marshaled.___U3CPerformanceLevelControlAvailableU3Ek__BackingField = static_cast<int32_t>(unmarshaled.___U3CPerformanceLevelControlAvailableU3Ek__BackingField);
+	marshaled.___U3CCpuFrameTimeU3Ek__BackingField = unmarshaled.___U3CCpuFrameTimeU3Ek__BackingField;
+	marshaled.___U3CGpuFrameTimeU3Ek__BackingField = unmarshaled.___U3CGpuFrameTimeU3Ek__BackingField;
+	marshaled.___U3COverallFrameTimeU3Ek__BackingField = unmarshaled.___U3COverallFrameTimeU3Ek__BackingField;
+	marshaled.___U3CCpuPerformanceBoostU3Ek__BackingField = static_cast<int32_t>(unmarshaled.___U3CCpuPerformanceBoostU3Ek__BackingField);
+	marshaled.___U3CGpuPerformanceBoostU3Ek__BackingField = static_cast<int32_t>(unmarshaled.___U3CGpuPerformanceBoostU3Ek__BackingField);
+	marshaled.___U3CClusterInfoU3Ek__BackingField = unmarshaled.___U3CClusterInfoU3Ek__BackingField;
+	marshaled.___U3CPerformanceModeU3Ek__BackingField = unmarshaled.___U3CPerformanceModeU3Ek__BackingField;
+	marshaled.___U3CCpuUtilizationU3Ek__BackingField = unmarshaled.___U3CCpuUtilizationU3Ek__BackingField;
+	marshaled.___U3CGpuUtilizationU3Ek__BackingField = unmarshaled.___U3CGpuUtilizationU3Ek__BackingField;
+	marshaled.___U3CLowPowerModeU3Ek__BackingField = static_cast<int32_t>(unmarshaled.___U3CLowPowerModeU3Ek__BackingField);
+	EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshal_pinvoke(unmarshaled.___U3CEnergyUsageU3Ek__BackingField, marshaled.___U3CEnergyUsageU3Ek__BackingField);
+}
+IL2CPP_EXTERN_C void PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D_marshal_pinvoke_back(const PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D_marshaled_pinvoke& marshaled, PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D& unmarshaled)
+{
+	int32_t unmarshaledU3CChangeFlagsU3Ek__BackingField_temp_0 = 0;
+	unmarshaledU3CChangeFlagsU3Ek__BackingField_temp_0 = marshaled.___U3CChangeFlagsU3Ek__BackingField;
+	unmarshaled.___U3CChangeFlagsU3Ek__BackingField = unmarshaledU3CChangeFlagsU3Ek__BackingField_temp_0;
+	float unmarshaledU3CTemperatureLevelU3Ek__BackingField_temp_1 = 0.0f;
+	unmarshaledU3CTemperatureLevelU3Ek__BackingField_temp_1 = marshaled.___U3CTemperatureLevelU3Ek__BackingField;
+	unmarshaled.___U3CTemperatureLevelU3Ek__BackingField = unmarshaledU3CTemperatureLevelU3Ek__BackingField_temp_1;
+	float unmarshaledU3CTemperatureTrendU3Ek__BackingField_temp_2 = 0.0f;
+	unmarshaledU3CTemperatureTrendU3Ek__BackingField_temp_2 = marshaled.___U3CTemperatureTrendU3Ek__BackingField;
+	unmarshaled.___U3CTemperatureTrendU3Ek__BackingField = unmarshaledU3CTemperatureTrendU3Ek__BackingField_temp_2;
+	int32_t unmarshaledU3CWarningLevelU3Ek__BackingField_temp_3 = 0;
+	unmarshaledU3CWarningLevelU3Ek__BackingField_temp_3 = marshaled.___U3CWarningLevelU3Ek__BackingField;
+	unmarshaled.___U3CWarningLevelU3Ek__BackingField = unmarshaledU3CWarningLevelU3Ek__BackingField_temp_3;
+	int32_t unmarshaledU3CCpuPerformanceLevelU3Ek__BackingField_temp_4 = 0;
+	unmarshaledU3CCpuPerformanceLevelU3Ek__BackingField_temp_4 = marshaled.___U3CCpuPerformanceLevelU3Ek__BackingField;
+	unmarshaled.___U3CCpuPerformanceLevelU3Ek__BackingField = unmarshaledU3CCpuPerformanceLevelU3Ek__BackingField_temp_4;
+	int32_t unmarshaledU3CGpuPerformanceLevelU3Ek__BackingField_temp_5 = 0;
+	unmarshaledU3CGpuPerformanceLevelU3Ek__BackingField_temp_5 = marshaled.___U3CGpuPerformanceLevelU3Ek__BackingField;
+	unmarshaled.___U3CGpuPerformanceLevelU3Ek__BackingField = unmarshaledU3CGpuPerformanceLevelU3Ek__BackingField_temp_5;
+	bool unmarshaledU3CPerformanceLevelControlAvailableU3Ek__BackingField_temp_6 = false;
+	unmarshaledU3CPerformanceLevelControlAvailableU3Ek__BackingField_temp_6 = static_cast<bool>(marshaled.___U3CPerformanceLevelControlAvailableU3Ek__BackingField);
+	unmarshaled.___U3CPerformanceLevelControlAvailableU3Ek__BackingField = unmarshaledU3CPerformanceLevelControlAvailableU3Ek__BackingField_temp_6;
+	float unmarshaledU3CCpuFrameTimeU3Ek__BackingField_temp_7 = 0.0f;
+	unmarshaledU3CCpuFrameTimeU3Ek__BackingField_temp_7 = marshaled.___U3CCpuFrameTimeU3Ek__BackingField;
+	unmarshaled.___U3CCpuFrameTimeU3Ek__BackingField = unmarshaledU3CCpuFrameTimeU3Ek__BackingField_temp_7;
+	float unmarshaledU3CGpuFrameTimeU3Ek__BackingField_temp_8 = 0.0f;
+	unmarshaledU3CGpuFrameTimeU3Ek__BackingField_temp_8 = marshaled.___U3CGpuFrameTimeU3Ek__BackingField;
+	unmarshaled.___U3CGpuFrameTimeU3Ek__BackingField = unmarshaledU3CGpuFrameTimeU3Ek__BackingField_temp_8;
+	float unmarshaledU3COverallFrameTimeU3Ek__BackingField_temp_9 = 0.0f;
+	unmarshaledU3COverallFrameTimeU3Ek__BackingField_temp_9 = marshaled.___U3COverallFrameTimeU3Ek__BackingField;
+	unmarshaled.___U3COverallFrameTimeU3Ek__BackingField = unmarshaledU3COverallFrameTimeU3Ek__BackingField_temp_9;
+	bool unmarshaledU3CCpuPerformanceBoostU3Ek__BackingField_temp_10 = false;
+	unmarshaledU3CCpuPerformanceBoostU3Ek__BackingField_temp_10 = static_cast<bool>(marshaled.___U3CCpuPerformanceBoostU3Ek__BackingField);
+	unmarshaled.___U3CCpuPerformanceBoostU3Ek__BackingField = unmarshaledU3CCpuPerformanceBoostU3Ek__BackingField_temp_10;
+	bool unmarshaledU3CGpuPerformanceBoostU3Ek__BackingField_temp_11 = false;
+	unmarshaledU3CGpuPerformanceBoostU3Ek__BackingField_temp_11 = static_cast<bool>(marshaled.___U3CGpuPerformanceBoostU3Ek__BackingField);
+	unmarshaled.___U3CGpuPerformanceBoostU3Ek__BackingField = unmarshaledU3CGpuPerformanceBoostU3Ek__BackingField_temp_11;
+	ClusterInfo_tEB8CE53228687A1E926DEF3AB47DEC36DD5AC26F unmarshaledU3CClusterInfoU3Ek__BackingField_temp_12;
+	memset((&unmarshaledU3CClusterInfoU3Ek__BackingField_temp_12), 0, sizeof(unmarshaledU3CClusterInfoU3Ek__BackingField_temp_12));
+	unmarshaledU3CClusterInfoU3Ek__BackingField_temp_12 = marshaled.___U3CClusterInfoU3Ek__BackingField;
+	unmarshaled.___U3CClusterInfoU3Ek__BackingField = unmarshaledU3CClusterInfoU3Ek__BackingField_temp_12;
+	int32_t unmarshaledU3CPerformanceModeU3Ek__BackingField_temp_13 = 0;
+	unmarshaledU3CPerformanceModeU3Ek__BackingField_temp_13 = marshaled.___U3CPerformanceModeU3Ek__BackingField;
+	unmarshaled.___U3CPerformanceModeU3Ek__BackingField = unmarshaledU3CPerformanceModeU3Ek__BackingField_temp_13;
+	float unmarshaledU3CCpuUtilizationU3Ek__BackingField_temp_14 = 0.0f;
+	unmarshaledU3CCpuUtilizationU3Ek__BackingField_temp_14 = marshaled.___U3CCpuUtilizationU3Ek__BackingField;
+	unmarshaled.___U3CCpuUtilizationU3Ek__BackingField = unmarshaledU3CCpuUtilizationU3Ek__BackingField_temp_14;
+	float unmarshaledU3CGpuUtilizationU3Ek__BackingField_temp_15 = 0.0f;
+	unmarshaledU3CGpuUtilizationU3Ek__BackingField_temp_15 = marshaled.___U3CGpuUtilizationU3Ek__BackingField;
+	unmarshaled.___U3CGpuUtilizationU3Ek__BackingField = unmarshaledU3CGpuUtilizationU3Ek__BackingField_temp_15;
+	bool unmarshaledU3CLowPowerModeU3Ek__BackingField_temp_16 = false;
+	unmarshaledU3CLowPowerModeU3Ek__BackingField_temp_16 = static_cast<bool>(marshaled.___U3CLowPowerModeU3Ek__BackingField);
+	unmarshaled.___U3CLowPowerModeU3Ek__BackingField = unmarshaledU3CLowPowerModeU3Ek__BackingField_temp_16;
+	EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B unmarshaledU3CEnergyUsageU3Ek__BackingField_temp_17;
+	memset((&unmarshaledU3CEnergyUsageU3Ek__BackingField_temp_17), 0, sizeof(unmarshaledU3CEnergyUsageU3Ek__BackingField_temp_17));
+	EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshal_pinvoke_back(marshaled.___U3CEnergyUsageU3Ek__BackingField, unmarshaledU3CEnergyUsageU3Ek__BackingField_temp_17);
+	unmarshaled.___U3CEnergyUsageU3Ek__BackingField = unmarshaledU3CEnergyUsageU3Ek__BackingField_temp_17;
+	Il2CppCodeGenWriteBarrier((void**)&(((&unmarshaled.___U3CEnergyUsageU3Ek__BackingField))->___m_Readings), (void*)NULL);
+}
+IL2CPP_EXTERN_C void PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D_marshal_pinvoke_cleanup(PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D_marshaled_pinvoke& marshaled)
+{
+	EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshal_pinvoke_cleanup(marshaled.___U3CEnergyUsageU3Ek__BackingField);
+}
+
+
+IL2CPP_EXTERN_C void PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D_marshal_com(const PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D& unmarshaled, PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D_marshaled_com& marshaled)
+{
+	marshaled.___U3CChangeFlagsU3Ek__BackingField = unmarshaled.___U3CChangeFlagsU3Ek__BackingField;
+	marshaled.___U3CTemperatureLevelU3Ek__BackingField = unmarshaled.___U3CTemperatureLevelU3Ek__BackingField;
+	marshaled.___U3CTemperatureTrendU3Ek__BackingField = unmarshaled.___U3CTemperatureTrendU3Ek__BackingField;
+	marshaled.___U3CWarningLevelU3Ek__BackingField = unmarshaled.___U3CWarningLevelU3Ek__BackingField;
+	marshaled.___U3CCpuPerformanceLevelU3Ek__BackingField = unmarshaled.___U3CCpuPerformanceLevelU3Ek__BackingField;
+	marshaled.___U3CGpuPerformanceLevelU3Ek__BackingField = unmarshaled.___U3CGpuPerformanceLevelU3Ek__BackingField;
+	marshaled.___U3CPerformanceLevelControlAvailableU3Ek__BackingField = static_cast<int32_t>(unmarshaled.___U3CPerformanceLevelControlAvailableU3Ek__BackingField);
+	marshaled.___U3CCpuFrameTimeU3Ek__BackingField = unmarshaled.___U3CCpuFrameTimeU3Ek__BackingField;
+	marshaled.___U3CGpuFrameTimeU3Ek__BackingField = unmarshaled.___U3CGpuFrameTimeU3Ek__BackingField;
+	marshaled.___U3COverallFrameTimeU3Ek__BackingField = unmarshaled.___U3COverallFrameTimeU3Ek__BackingField;
+	marshaled.___U3CCpuPerformanceBoostU3Ek__BackingField = static_cast<int32_t>(unmarshaled.___U3CCpuPerformanceBoostU3Ek__BackingField);
+	marshaled.___U3CGpuPerformanceBoostU3Ek__BackingField = static_cast<int32_t>(unmarshaled.___U3CGpuPerformanceBoostU3Ek__BackingField);
+	marshaled.___U3CClusterInfoU3Ek__BackingField = unmarshaled.___U3CClusterInfoU3Ek__BackingField;
+	marshaled.___U3CPerformanceModeU3Ek__BackingField = unmarshaled.___U3CPerformanceModeU3Ek__BackingField;
+	marshaled.___U3CCpuUtilizationU3Ek__BackingField = unmarshaled.___U3CCpuUtilizationU3Ek__BackingField;
+	marshaled.___U3CGpuUtilizationU3Ek__BackingField = unmarshaled.___U3CGpuUtilizationU3Ek__BackingField;
+	marshaled.___U3CLowPowerModeU3Ek__BackingField = static_cast<int32_t>(unmarshaled.___U3CLowPowerModeU3Ek__BackingField);
+	EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshal_com(unmarshaled.___U3CEnergyUsageU3Ek__BackingField, marshaled.___U3CEnergyUsageU3Ek__BackingField);
+}
+IL2CPP_EXTERN_C void PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D_marshal_com_back(const PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D_marshaled_com& marshaled, PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D& unmarshaled)
+{
+	int32_t unmarshaledU3CChangeFlagsU3Ek__BackingField_temp_0 = 0;
+	unmarshaledU3CChangeFlagsU3Ek__BackingField_temp_0 = marshaled.___U3CChangeFlagsU3Ek__BackingField;
+	unmarshaled.___U3CChangeFlagsU3Ek__BackingField = unmarshaledU3CChangeFlagsU3Ek__BackingField_temp_0;
+	float unmarshaledU3CTemperatureLevelU3Ek__BackingField_temp_1 = 0.0f;
+	unmarshaledU3CTemperatureLevelU3Ek__BackingField_temp_1 = marshaled.___U3CTemperatureLevelU3Ek__BackingField;
+	unmarshaled.___U3CTemperatureLevelU3Ek__BackingField = unmarshaledU3CTemperatureLevelU3Ek__BackingField_temp_1;
+	float unmarshaledU3CTemperatureTrendU3Ek__BackingField_temp_2 = 0.0f;
+	unmarshaledU3CTemperatureTrendU3Ek__BackingField_temp_2 = marshaled.___U3CTemperatureTrendU3Ek__BackingField;
+	unmarshaled.___U3CTemperatureTrendU3Ek__BackingField = unmarshaledU3CTemperatureTrendU3Ek__BackingField_temp_2;
+	int32_t unmarshaledU3CWarningLevelU3Ek__BackingField_temp_3 = 0;
+	unmarshaledU3CWarningLevelU3Ek__BackingField_temp_3 = marshaled.___U3CWarningLevelU3Ek__BackingField;
+	unmarshaled.___U3CWarningLevelU3Ek__BackingField = unmarshaledU3CWarningLevelU3Ek__BackingField_temp_3;
+	int32_t unmarshaledU3CCpuPerformanceLevelU3Ek__BackingField_temp_4 = 0;
+	unmarshaledU3CCpuPerformanceLevelU3Ek__BackingField_temp_4 = marshaled.___U3CCpuPerformanceLevelU3Ek__BackingField;
+	unmarshaled.___U3CCpuPerformanceLevelU3Ek__BackingField = unmarshaledU3CCpuPerformanceLevelU3Ek__BackingField_temp_4;
+	int32_t unmarshaledU3CGpuPerformanceLevelU3Ek__BackingField_temp_5 = 0;
+	unmarshaledU3CGpuPerformanceLevelU3Ek__BackingField_temp_5 = marshaled.___U3CGpuPerformanceLevelU3Ek__BackingField;
+	unmarshaled.___U3CGpuPerformanceLevelU3Ek__BackingField = unmarshaledU3CGpuPerformanceLevelU3Ek__BackingField_temp_5;
+	bool unmarshaledU3CPerformanceLevelControlAvailableU3Ek__BackingField_temp_6 = false;
+	unmarshaledU3CPerformanceLevelControlAvailableU3Ek__BackingField_temp_6 = static_cast<bool>(marshaled.___U3CPerformanceLevelControlAvailableU3Ek__BackingField);
+	unmarshaled.___U3CPerformanceLevelControlAvailableU3Ek__BackingField = unmarshaledU3CPerformanceLevelControlAvailableU3Ek__BackingField_temp_6;
+	float unmarshaledU3CCpuFrameTimeU3Ek__BackingField_temp_7 = 0.0f;
+	unmarshaledU3CCpuFrameTimeU3Ek__BackingField_temp_7 = marshaled.___U3CCpuFrameTimeU3Ek__BackingField;
+	unmarshaled.___U3CCpuFrameTimeU3Ek__BackingField = unmarshaledU3CCpuFrameTimeU3Ek__BackingField_temp_7;
+	float unmarshaledU3CGpuFrameTimeU3Ek__BackingField_temp_8 = 0.0f;
+	unmarshaledU3CGpuFrameTimeU3Ek__BackingField_temp_8 = marshaled.___U3CGpuFrameTimeU3Ek__BackingField;
+	unmarshaled.___U3CGpuFrameTimeU3Ek__BackingField = unmarshaledU3CGpuFrameTimeU3Ek__BackingField_temp_8;
+	float unmarshaledU3COverallFrameTimeU3Ek__BackingField_temp_9 = 0.0f;
+	unmarshaledU3COverallFrameTimeU3Ek__BackingField_temp_9 = marshaled.___U3COverallFrameTimeU3Ek__BackingField;
+	unmarshaled.___U3COverallFrameTimeU3Ek__BackingField = unmarshaledU3COverallFrameTimeU3Ek__BackingField_temp_9;
+	bool unmarshaledU3CCpuPerformanceBoostU3Ek__BackingField_temp_10 = false;
+	unmarshaledU3CCpuPerformanceBoostU3Ek__BackingField_temp_10 = static_cast<bool>(marshaled.___U3CCpuPerformanceBoostU3Ek__BackingField);
+	unmarshaled.___U3CCpuPerformanceBoostU3Ek__BackingField = unmarshaledU3CCpuPerformanceBoostU3Ek__BackingField_temp_10;
+	bool unmarshaledU3CGpuPerformanceBoostU3Ek__BackingField_temp_11 = false;
+	unmarshaledU3CGpuPerformanceBoostU3Ek__BackingField_temp_11 = static_cast<bool>(marshaled.___U3CGpuPerformanceBoostU3Ek__BackingField);
+	unmarshaled.___U3CGpuPerformanceBoostU3Ek__BackingField = unmarshaledU3CGpuPerformanceBoostU3Ek__BackingField_temp_11;
+	ClusterInfo_tEB8CE53228687A1E926DEF3AB47DEC36DD5AC26F unmarshaledU3CClusterInfoU3Ek__BackingField_temp_12;
+	memset((&unmarshaledU3CClusterInfoU3Ek__BackingField_temp_12), 0, sizeof(unmarshaledU3CClusterInfoU3Ek__BackingField_temp_12));
+	unmarshaledU3CClusterInfoU3Ek__BackingField_temp_12 = marshaled.___U3CClusterInfoU3Ek__BackingField;
+	unmarshaled.___U3CClusterInfoU3Ek__BackingField = unmarshaledU3CClusterInfoU3Ek__BackingField_temp_12;
+	int32_t unmarshaledU3CPerformanceModeU3Ek__BackingField_temp_13 = 0;
+	unmarshaledU3CPerformanceModeU3Ek__BackingField_temp_13 = marshaled.___U3CPerformanceModeU3Ek__BackingField;
+	unmarshaled.___U3CPerformanceModeU3Ek__BackingField = unmarshaledU3CPerformanceModeU3Ek__BackingField_temp_13;
+	float unmarshaledU3CCpuUtilizationU3Ek__BackingField_temp_14 = 0.0f;
+	unmarshaledU3CCpuUtilizationU3Ek__BackingField_temp_14 = marshaled.___U3CCpuUtilizationU3Ek__BackingField;
+	unmarshaled.___U3CCpuUtilizationU3Ek__BackingField = unmarshaledU3CCpuUtilizationU3Ek__BackingField_temp_14;
+	float unmarshaledU3CGpuUtilizationU3Ek__BackingField_temp_15 = 0.0f;
+	unmarshaledU3CGpuUtilizationU3Ek__BackingField_temp_15 = marshaled.___U3CGpuUtilizationU3Ek__BackingField;
+	unmarshaled.___U3CGpuUtilizationU3Ek__BackingField = unmarshaledU3CGpuUtilizationU3Ek__BackingField_temp_15;
+	bool unmarshaledU3CLowPowerModeU3Ek__BackingField_temp_16 = false;
+	unmarshaledU3CLowPowerModeU3Ek__BackingField_temp_16 = static_cast<bool>(marshaled.___U3CLowPowerModeU3Ek__BackingField);
+	unmarshaled.___U3CLowPowerModeU3Ek__BackingField = unmarshaledU3CLowPowerModeU3Ek__BackingField_temp_16;
+	EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B unmarshaledU3CEnergyUsageU3Ek__BackingField_temp_17;
+	memset((&unmarshaledU3CEnergyUsageU3Ek__BackingField_temp_17), 0, sizeof(unmarshaledU3CEnergyUsageU3Ek__BackingField_temp_17));
+	EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshal_com_back(marshaled.___U3CEnergyUsageU3Ek__BackingField, unmarshaledU3CEnergyUsageU3Ek__BackingField_temp_17);
+	unmarshaled.___U3CEnergyUsageU3Ek__BackingField = unmarshaledU3CEnergyUsageU3Ek__BackingField_temp_17;
+	Il2CppCodeGenWriteBarrier((void**)&(((&unmarshaled.___U3CEnergyUsageU3Ek__BackingField))->___m_Readings), (void*)NULL);
+}
+IL2CPP_EXTERN_C void PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D_marshal_com_cleanup(PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D_marshaled_com& marshaled)
+{
+	EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B_marshal_com_cleanup(marshaled.___U3CEnergyUsageU3Ek__BackingField);
+}
+// Method Definition Index: 66750
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PerformanceDataRecord_get_ChangeFlags_m16CFF24389B0D33368CDE68198379619E0EEFBCA (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:102>
+		int32_t L_0 = __this->___U3CChangeFlagsU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66751
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_ChangeFlags_mF8B8F3339A8BE3D98ADC7A99EC7D19D2F404939B (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:102>
+		int32_t L_0 = ___0_value;
+		__this->___U3CChangeFlagsU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66752
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float PerformanceDataRecord_get_TemperatureLevel_mD7D105956C00AF1F989D6F919D762822663C2071 (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:110>
+		float L_0 = __this->___U3CTemperatureLevelU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66753
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_TemperatureLevel_m555EBE87D974B33FEF190D7C2840D0EB74F3F73D (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:110>
+		float L_0 = ___0_value;
+		__this->___U3CTemperatureLevelU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66754
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float PerformanceDataRecord_get_TemperatureTrend_m41CD70DD8D390A9E1813649C36BDDF98AF6B6095 (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:118>
+		float L_0 = __this->___U3CTemperatureTrendU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66755
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_TemperatureTrend_m73694AFE0CEA81D0DC5111AE58EA8987618A6A80 (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:118>
+		float L_0 = ___0_value;
+		__this->___U3CTemperatureTrendU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66756
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PerformanceDataRecord_get_WarningLevel_m7DFB2F9E5750A0E6A04F33FB60609D4B22AD6D31 (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:125>
+		int32_t L_0 = __this->___U3CWarningLevelU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66757
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PerformanceDataRecord_get_CpuPerformanceLevel_mA38AF4674DA6C9D0739D2CA4F7607256ACB1428B (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:135>
+		int32_t L_0 = __this->___U3CCpuPerformanceLevelU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66758
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_CpuPerformanceLevel_mA326744A851E95BA8E849DAD1E37578AAFD99435 (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:135>
+		int32_t L_0 = ___0_value;
+		__this->___U3CCpuPerformanceLevelU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66759
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PerformanceDataRecord_get_GpuPerformanceLevel_m5A9883B32A229F94DCAB2661CB1B47C9C2387E36 (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:144>
+		int32_t L_0 = __this->___U3CGpuPerformanceLevelU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66760
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_GpuPerformanceLevel_m231FA3B8CA050FDB3762ECC3338570CB511E989B (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:144>
+		int32_t L_0 = ___0_value;
+		__this->___U3CGpuPerformanceLevelU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66761
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PerformanceDataRecord_get_PerformanceLevelControlAvailable_m3AA579DD438FCA8CD6B6CFE65D769F6CBCDB1A25 (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:150>
+		bool L_0 = __this->___U3CPerformanceLevelControlAvailableU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66762
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_PerformanceLevelControlAvailable_m2CC4B0A75E3AFD5BC120AF54616CD414711D6C43 (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:150>
+		bool L_0 = ___0_value;
+		__this->___U3CPerformanceLevelControlAvailableU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66763
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float PerformanceDataRecord_get_CpuFrameTime_mC99BC5D7B63223056996BAC0A12F434E68525013 (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:156>
+		float L_0 = __this->___U3CCpuFrameTimeU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66764
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float PerformanceDataRecord_get_GpuFrameTime_m58318B0C7F16BD249AD693CB470EB241BA9FBCBA (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:162>
+		float L_0 = __this->___U3CGpuFrameTimeU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66765
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float PerformanceDataRecord_get_OverallFrameTime_m406CC1A17C431C02012EA1D7AB47903B6D4893C2 (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:168>
+		float L_0 = __this->___U3COverallFrameTimeU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66766
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PerformanceDataRecord_get_CpuPerformanceBoost_mA45E36C83B52CF92F51ECBD5A0CBDAD5A393B266 (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:176>
+		bool L_0 = __this->___U3CCpuPerformanceBoostU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66767
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_CpuPerformanceBoost_m3E92E90A8057FC58D14F8C3F5DC3145D1FB22B00 (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:176>
+		bool L_0 = ___0_value;
+		__this->___U3CCpuPerformanceBoostU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66768
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PerformanceDataRecord_get_GpuPerformanceBoost_m3CC356B34062EFAE16AEE0BCC1B38A11506C001C (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:184>
+		bool L_0 = __this->___U3CGpuPerformanceBoostU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66769
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_GpuPerformanceBoost_mD2BF46BD6AC8C2AADAB68CF2BD18C40B0C4178F4 (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:184>
+		bool L_0 = ___0_value;
+		__this->___U3CGpuPerformanceBoostU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66770
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ClusterInfo_tEB8CE53228687A1E926DEF3AB47DEC36DD5AC26F PerformanceDataRecord_get_ClusterInfo_mFD9944138FBC3C9713B51BFFD395537D44F13B94 (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:189>
+		ClusterInfo_tEB8CE53228687A1E926DEF3AB47DEC36DD5AC26F L_0 = __this->___U3CClusterInfoU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66771
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PerformanceDataRecord_get_PerformanceMode_m5B8524965662200C2DCC34C33CA63899598BC55D (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:194>
+		int32_t L_0 = __this->___U3CPerformanceModeU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66772
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float PerformanceDataRecord_get_CpuUtilization_m126999F559CE43FB58D02EC9702D6586511B4C31 (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:203>
+		float L_0 = __this->___U3CCpuUtilizationU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66773
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float PerformanceDataRecord_get_GpuUtilization_mB91F3DF74367A03A9A9ACE6729D8E993B283C18C (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:212>
+		float L_0 = __this->___U3CGpuUtilizationU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66774
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PerformanceDataRecord_get_LowPowerMode_mABF75F45E79571C616CB154D9E63D9C8D0627AB4 (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:219>
+		bool L_0 = __this->___U3CLowPowerModeU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66775
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B PerformanceDataRecord_get_EnergyUsage_m97A90D0E2B480133C0518085CE9324501552FA06 (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:225>
+		EnergyUsage_t31A0FB103C6FC3E227804672DCC54935EABB9F4B L_0 = __this->___U3CEnergyUsageU3Ek__BackingField;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66783
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IDevicePerformanceLevelControl_SetEnergyEfficiencyMode_m7AB2EAD9006347CC82E1DA1BA28C17F38CACFB37 (RuntimeObject* __this, bool ___0_enable, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:307>
+		return (bool)0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66794
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceSubsystem__ctor_m345DCFBE5D449D24BBFBBDFD1373DE112BA0E71B (AdaptivePerformanceSubsystem_tBE818A622D29C1A560C740447BA4F0D7343B5214* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceSubsystemBase_3__ctor_m7CD7EE2DCBF2076E978CC2A7AA8035F145D8EB19_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:497>
+		AdaptivePerformanceSubsystemBase_3__ctor_m7CD7EE2DCBF2076E978CC2A7AA8035F145D8EB19((AdaptivePerformanceSubsystemBase_3_t293E823C3F3068E541C187D465B11F5A60FA60A5*)__this, AdaptivePerformanceSubsystemBase_3__ctor_m7CD7EE2DCBF2076E978CC2A7AA8035F145D8EB19_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:499>
+		return;
+	}
+}
+// Method Definition Index: 66795
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AdaptivePerformanceSubsystem_get_ApplicationLifecycle_m8721ED0497AC5324A06D6A939F6116DC53DABF5B (AdaptivePerformanceSubsystem_tBE818A622D29C1A560C740447BA4F0D7343B5214* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:504>
+		APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B* L_0;
+		L_0 = SubsystemWithProvider_3_get_provider_m62A4A023CAEDC5873E1D3C5C56BD6B2788F0F8E9_inline(__this, NULL);
+		NullCheck(L_0);
+		RuntimeObject* L_1;
+		L_1 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(9, L_0);
+		return L_1;
+	}
+}
+// Method Definition Index: 66796
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AdaptivePerformanceSubsystem_get_PerformanceLevelControl_mE154F70F0362F2220CE9F4DAAFA434318B2A6D34 (AdaptivePerformanceSubsystem_tBE818A622D29C1A560C740447BA4F0D7343B5214* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:512>
+		APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B* L_0;
+		L_0 = SubsystemWithProvider_3_get_provider_m62A4A023CAEDC5873E1D3C5C56BD6B2788F0F8E9_inline(__this, NULL);
+		NullCheck(L_0);
+		RuntimeObject* L_1;
+		L_1 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(10, L_0);
+		return L_1;
+	}
+}
+// Method Definition Index: 66797
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AdaptivePerformanceSubsystem_get_EnergyUsageControl_mBE93DCE6C00EED8409C5489E9FC790B7EAA81AF5 (AdaptivePerformanceSubsystem_tBE818A622D29C1A560C740447BA4F0D7343B5214* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnergyUsageProvider_t923B62850D4B2341BABAF3FEA794B1F3326DABAC_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:517>
+		APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B* L_0;
+		L_0 = SubsystemWithProvider_3_get_provider_m62A4A023CAEDC5873E1D3C5C56BD6B2788F0F8E9_inline(__this, NULL);
+		return ((RuntimeObject*)IsInst((RuntimeObject*)L_0, IEnergyUsageProvider_t923B62850D4B2341BABAF3FEA794B1F3326DABAC_il2cpp_TypeInfo_var));
+	}
+}
+// Method Definition Index: 66798
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* AdaptivePerformanceSubsystem_get_Version_m92648168C42183D59E892D649B34945DBD5EB993 (AdaptivePerformanceSubsystem_tBE818A622D29C1A560C740447BA4F0D7343B5214* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:523>
+		APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B* L_0;
+		L_0 = SubsystemWithProvider_3_get_provider_m62A4A023CAEDC5873E1D3C5C56BD6B2788F0F8E9_inline(__this, NULL);
+		NullCheck(L_0);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_1;
+		L_1 = VirtualFuncInvoker0< Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* >::Invoke(11, L_0);
+		return L_1;
+	}
+}
+// Method Definition Index: 66799
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AdaptivePerformanceSubsystem_get_Capabilities_m075DA9D1775D53E82D2526225F1E4E78FE8312C4 (AdaptivePerformanceSubsystem_tBE818A622D29C1A560C740447BA4F0D7343B5214* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:529>
+		APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B* L_0;
+		L_0 = SubsystemWithProvider_3_get_provider_m62A4A023CAEDC5873E1D3C5C56BD6B2788F0F8E9_inline(__this, NULL);
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(6, L_0);
+		return L_1;
+	}
+}
+// Method Definition Index: 66800
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AdaptivePerformanceSubsystem_get_Stats_mB0852D0ECE7842FE7BD83A7A6FC32504912D1B60 (AdaptivePerformanceSubsystem_tBE818A622D29C1A560C740447BA4F0D7343B5214* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:535>
+		APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B* L_0;
+		L_0 = SubsystemWithProvider_3_get_provider_m62A4A023CAEDC5873E1D3C5C56BD6B2788F0F8E9_inline(__this, NULL);
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = VirtualFuncInvoker0< String_t* >::Invoke(12, L_0);
+		return L_1;
+	}
+}
+// Method Definition Index: 66801
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AdaptivePerformanceSubsystem_get_Initialized_mB84383BC80F9DE976D149890BB79B00CE73768E3 (AdaptivePerformanceSubsystem_tBE818A622D29C1A560C740447BA4F0D7343B5214* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:540>
+		APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B* L_0;
+		L_0 = SubsystemWithProvider_3_get_provider_m62A4A023CAEDC5873E1D3C5C56BD6B2788F0F8E9_inline(__this, NULL);
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = VirtualFuncInvoker0< bool >::Invoke(13, L_0);
+		return L_1;
+	}
+}
+// Method Definition Index: 66802
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D AdaptivePerformanceSubsystem_Update_m2CA01A4B8B5B3F112CADEDE3B59DA5065B723BBC (AdaptivePerformanceSubsystem_tBE818A622D29C1A560C740447BA4F0D7343B5214* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:548>
+		APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B* L_0;
+		L_0 = SubsystemWithProvider_3_get_provider_m62A4A023CAEDC5873E1D3C5C56BD6B2788F0F8E9_inline(__this, NULL);
+		NullCheck(L_0);
+		PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D L_1;
+		L_1 = VirtualFuncInvoker0< PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D >::Invoke(8, L_0);
+		return L_1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66809
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* APProvider_get_Stats_m2D1CC8E1D96E892060D24F53B04E2E976A4DE14C (APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:604>
+		return _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+	}
+}
+// Method Definition Index: 66812
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void APProvider__ctor_m6513EC5733422321D9673F0876F098510A6A9FBD (APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		SubsystemProvider_1__ctor_m93932EBC18C19FC78118CB92BC372C5509DFA3B8((SubsystemProvider_1_t23B1212EE93CDE7A93AC42422CEE3D03362A28A9*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66813
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* AdaptivePerformanceSubsystemRegistry_RegisterDescriptor_m76159F8419FDF70F1439A8B7AD1468EBFC4C8F12 (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA ___0_cinfo, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SubsystemDescriptorStore_tEF3761B84B8C25EA4B93F94A487551820B268250_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(SubsystemDescriptorStore_tEF3761B84B8C25EA4B93F94A487551820B268250_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:17>
+		Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA L_0 = ___0_cinfo;
+		AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* L_1 = (AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16*)il2cpp_codegen_object_new(AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16_il2cpp_TypeInfo_var);
+		AdaptivePerformanceSubsystemDescriptor__ctor_mCD79238EABFCCEE582E5318CEC49E0E82AFBB3E7(L_1, L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:18>
+		AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* L_2 = L_1;
+		CHECKED_LOCAL_INIT(SubsystemDescriptorStore_tEF3761B84B8C25EA4B93F94A487551820B268250_StaticInit,(SubsystemDescriptorStore_tEF3761B84B8C25EA4B93F94A487551820B268250_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		SubsystemDescriptorStore_RegisterDescriptor_m6DEC96199F95ACCD68822060CEB79CA77AF44F12((SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5*)L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:19>
+		return L_2;
+	}
+}
+// Method Definition Index: 66814
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF* AdaptivePerformanceSubsystemRegistry_GetRegisteredDescriptors_m378756B043A73C0752118822CF978F72AB715D7A (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m54723A5A9FBA7A5FE5E431B3008904C5533E91DC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SubsystemManager_GetSubsystemDescriptors_TisAdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16_m4E9B7260E5DC3A9E301D525C76323E354D25B223_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SubsystemManager_t9A7261E4D0B53B996F04B8707D8E1C33AB65E824_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(SubsystemManager_t9A7261E4D0B53B996F04B8707D8E1C33AB65E824_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:28>
+		List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF* L_0 = (List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF*)il2cpp_codegen_object_new(List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF_il2cpp_TypeInfo_var);
+		List_1__ctor_m54723A5A9FBA7A5FE5E431B3008904C5533E91DC(L_0, List_1__ctor_m54723A5A9FBA7A5FE5E431B3008904C5533E91DC_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:29>
+		List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF* L_1 = L_0;
+		CHECKED_LOCAL_INIT(SubsystemManager_t9A7261E4D0B53B996F04B8707D8E1C33AB65E824_StaticInit,(SubsystemManager_t9A7261E4D0B53B996F04B8707D8E1C33AB65E824_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		SubsystemManager_GetSubsystemDescriptors_TisAdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16_m4E9B7260E5DC3A9E301D525C76323E354D25B223(L_1, SubsystemManager_GetSubsystemDescriptors_TisAdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16_m4E9B7260E5DC3A9E301D525C76323E354D25B223_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:30>
+		return L_1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66815
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AdaptivePerformanceSubsystemDescriptor__ctor_mCD79238EABFCCEE582E5318CEC49E0E82AFBB3E7 (AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* __this, Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA ___0_cinfo, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:76>
+		SubsystemDescriptorWithProvider_2__ctor_m0A4FD51B531669028A39F8CF3DBBB080DA527254((SubsystemDescriptorWithProvider_2_t0ED3136D58032F3B2C26ABE5BEBCA17BEBEB16B2*)__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:78>
+		String_t* L_0;
+		L_0 = Cinfo_get_id_m65946F15BF304FEAAD403ED3EDC213CD9369554B_inline((&___0_cinfo), NULL);
+		NullCheck((SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5*)__this);
+		SubsystemDescriptorWithProvider_set_id_m4E93140B46C960FFB4723062C55D05D7B551A57B_inline((SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5*)__this, L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:79>
+		Type_t* L_1;
+		L_1 = Cinfo_get_providerType_mCADBAB20C4FA5BE5D0578C0DCF82512690A9312F_inline((&___0_cinfo), NULL);
+		NullCheck((SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5*)__this);
+		SubsystemDescriptorWithProvider_set_providerType_m27A630CAFBA225796667E17DE114673056339EA4_inline((SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5*)__this, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:80>
+		Type_t* L_2;
+		L_2 = Cinfo_get_subsystemTypeOverride_m46B1FA46EF70E4BBCFA83B3EBB6A39F5FA852AF9_inline((&___0_cinfo), NULL);
+		NullCheck((SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5*)__this);
+		SubsystemDescriptorWithProvider_set_subsystemTypeOverride_m34C15BBBE4EB41226EF1C0A0C8BB73A0955E0F3E_inline((SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5*)__this, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:81>
+		return;
+	}
+}
+// Method Definition Index: 66816
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* AdaptivePerformanceSubsystemDescriptor_RegisterDescriptor_m4827B36442D4E792CB9192D5B4DA0E3734872773 (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA ___0_cinfo, const RuntimeMethod* method) 
+{
+	Enumerator_t0022B4F71F9EAA946CBBB00F7C8B315DD6E3320C V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* V_1 = NULL;
+	AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* V_2 = NULL;
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:90>
+		List_1_t051C65CD9780CF1BC124AF036746EF0173D302FF* L_0;
+		L_0 = AdaptivePerformanceSubsystemRegistry_GetRegisteredDescriptors_m378756B043A73C0752118822CF978F72AB715D7A(NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:91>
+		NullCheck(L_0);
+		Enumerator_t0022B4F71F9EAA946CBBB00F7C8B315DD6E3320C L_1;
+		L_1 = List_1_GetEnumerator_m4E011EC1BAD2A487C38C928324F99DD174083B85(L_0, NULL);
+		V_0 = L_1;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0038:
+			{
+				Enumerator_Dispose_mBB51DABB69D1B85E2B845410B2D6B0B2A32BA5D8((&V_0), NULL);
+				return;
+			}
+		});
+		try
+		{
+			{
+				goto IL_002d_1;
+			}
+
+IL_000d_1:
+			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:91>
+				AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* L_2;
+				L_2 = Enumerator_get_Current_m84977A6C06EBD7E4AB1B21B61554CE521BEC5FC4_inline((&V_0), NULL);
+				V_1 = L_2;
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:94>
+				AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* L_3 = V_1;
+				NullCheck((SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5*)L_3);
+				String_t* L_4;
+				L_4 = SubsystemDescriptorWithProvider_get_id_m9E92FDF45FE9BFB0B28C2AE3EFE475998D01BBC7_inline((SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5*)L_3, NULL);
+				String_t* L_5;
+				L_5 = Cinfo_get_id_m65946F15BF304FEAAD403ED3EDC213CD9369554B_inline((&___0_cinfo), NULL);
+				bool L_6;
+				L_6 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_4, L_5, NULL);
+				if (!L_6)
+				{
+					goto IL_002d_1;
+				}
+			}
+			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:96>
+				AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* L_7 = V_1;
+				V_2 = L_7;
+				goto IL_004d;
+			}
+
+IL_002d_1:
+			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:91>
+				bool L_8;
+				L_8 = Enumerator_MoveNext_m5CCBC7439F2BB2B5846BC87DF1F8E09BA3A7CDBC((&V_0), NULL);
+				if (L_8)
+				{
+					goto IL_000d_1;
+				}
+			}
+			{
+				goto IL_0046;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0046:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:99>
+		Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA L_9 = ___0_cinfo;
+		AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* L_10;
+		L_10 = AdaptivePerformanceSubsystemRegistry_RegisterDescriptor_m76159F8419FDF70F1439A8B7AD1468EBFC4C8F12(L_9, NULL);
+		return L_10;
+	}
+
+IL_004d:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:100>
+		AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* L_11 = V_2;
+		return L_11;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C void Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_marshal_pinvoke(const Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA& unmarshaled, Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_marshaled_pinvoke& marshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA____U3CproviderTypeU3Ek__BackingField_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___U3CproviderTypeU3Ek__BackingFieldException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA____U3CproviderTypeU3Ek__BackingField_FieldInfo_var, Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CproviderTypeU3Ek__BackingFieldException, NULL);
+}
+IL2CPP_EXTERN_C void Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_marshal_pinvoke_back(const Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_marshaled_pinvoke& marshaled, Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA____U3CproviderTypeU3Ek__BackingField_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___U3CproviderTypeU3Ek__BackingFieldException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA____U3CproviderTypeU3Ek__BackingField_FieldInfo_var, Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CproviderTypeU3Ek__BackingFieldException, NULL);
+}
+IL2CPP_EXTERN_C void Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_marshal_pinvoke_cleanup(Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_marshaled_pinvoke& marshaled)
+{
+}
+IL2CPP_EXTERN_C void Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_marshal_com(const Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA& unmarshaled, Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_marshaled_com& marshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA____U3CproviderTypeU3Ek__BackingField_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___U3CproviderTypeU3Ek__BackingFieldException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA____U3CproviderTypeU3Ek__BackingField_FieldInfo_var, Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CproviderTypeU3Ek__BackingFieldException, NULL);
+}
+IL2CPP_EXTERN_C void Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_marshal_com_back(const Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_marshaled_com& marshaled, Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA____U3CproviderTypeU3Ek__BackingField_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___U3CproviderTypeU3Ek__BackingFieldException = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA____U3CproviderTypeU3Ek__BackingField_FieldInfo_var, Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___U3CproviderTypeU3Ek__BackingFieldException, NULL);
+}
+IL2CPP_EXTERN_C void Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_marshal_com_cleanup(Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA_marshaled_com& marshaled)
+{
+}
+// Method Definition Index: 66817
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Cinfo_get_id_m65946F15BF304FEAAD403ED3EDC213CD9369554B (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:47>
+		String_t* L_0 = __this->___U3CidU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66818
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Cinfo_set_id_m84D2153E2A1BDECFE6493B5E5FA8776F7913DB70 (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA* __this, String_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:47>
+		String_t* L_0 = ___0_value;
+		__this->___U3CidU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CidU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 66819
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Cinfo_get_providerType_mCADBAB20C4FA5BE5D0578C0DCF82512690A9312F (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:55>
+		Type_t* L_0 = __this->___U3CproviderTypeU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66820
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Cinfo_set_providerType_mEFBA8B8060FF6D27D59585F09D0F26A1C5F69AF9 (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA* __this, Type_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:55>
+		Type_t* L_0 = ___0_value;
+		__this->___U3CproviderTypeU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CproviderTypeU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 66821
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Cinfo_get_subsystemTypeOverride_m46B1FA46EF70E4BBCFA83B3EBB6A39F5FA852AF9 (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:63>
+		Type_t* L_0 = __this->___U3CsubsystemTypeOverrideU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66822
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverride_m79DBC8798C850ADD6DC96CF64DE6509356C1217A (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA* __this, Type_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:63>
+		Type_t* L_0 = ___0_value;
+		__this->___U3CsubsystemTypeOverrideU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CsubsystemTypeOverrideU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66823
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* BasicProviderDescriptorRegistration_RegisterDescriptor_m7192EAA47CFF27C8962FB35EEA9C3E14F450392F (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral03D5C271551A28BF44745629A92B7E0E74585419);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:16>
+		il2cpp_codegen_initobj((&V_0), sizeof(Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA));
+		Cinfo_set_id_m84D2153E2A1BDECFE6493B5E5FA8776F7913DB70_inline((&V_0), _stringLiteral03D5C271551A28BF44745629A92B7E0E74585419, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D_0_0_0_var) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_1;
+		L_1 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_0, NULL);
+		Cinfo_set_providerType_mEFBA8B8060FF6D27D59585F09D0F26A1C5F69AF9_inline((&V_0), L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_2 = { reinterpret_cast<intptr_t> (BasicAdaptivePerformanceSubsystem_t4A078575FEAD3F7D4530468B087BB18C9A468664_0_0_0_var) };
+		Type_t* L_3;
+		L_3 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_2, NULL);
+		Cinfo_set_subsystemTypeOverride_m79DBC8798C850ADD6DC96CF64DE6509356C1217A_inline((&V_0), L_3, NULL);
+		Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA L_4 = V_0;
+		AdaptivePerformanceSubsystemDescriptor_t626A06E24BC33D89FEFD1A8D66983890D153EF16* L_5;
+		L_5 = AdaptivePerformanceSubsystemDescriptor_RegisterDescriptor_m4827B36442D4E792CB9192D5B4DA0E3734872773(L_4, NULL);
+		return L_5;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66824
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasicAdaptivePerformanceSubsystem__ctor_m6CCFACE0BB429A3F7F8E245823BC8A6DCDF4F3B1 (BasicAdaptivePerformanceSubsystem_t4A078575FEAD3F7D4530468B087BB18C9A468664* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		AdaptivePerformanceSubsystem__ctor_m345DCFBE5D449D24BBFBBDFD1373DE112BA0E71B((AdaptivePerformanceSubsystem_tBE818A622D29C1A560C740447BA4F0D7343B5214*)__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 66825
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasicProvider__ctor_m92EBBC24528BC731BF620E71A2EF0C203CFBC1BC (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:35>
+		APProvider__ctor_m6513EC5733422321D9673F0876F098510A6A9FBD((APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B*)__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:37>
+		NullCheck((APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B*)__this);
+		VirtualActionInvoker1< int32_t >::Invoke(7, (APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B*)__this, 0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:38>
+		PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* L_0 = (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D*)(&__this->___m_UpdatedPerfRecord);
+		PerformanceDataRecord_set_PerformanceLevelControlAvailable_m2CC4B0A75E3AFD5BC120AF54616CD414711D6C43_inline(L_0, (bool)0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:39>
+		PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* L_1 = (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D*)(&__this->___m_UpdatedPerfRecord);
+		PerformanceDataRecord_set_CpuPerformanceBoost_m3E92E90A8057FC58D14F8C3F5DC3145D1FB22B00_inline(L_1, (bool)0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:40>
+		PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* L_2 = (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D*)(&__this->___m_UpdatedPerfRecord);
+		PerformanceDataRecord_set_GpuPerformanceBoost_mD2BF46BD6AC8C2AADAB68CF2BD18C40B0C4178F4_inline(L_2, (bool)0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:41>
+		PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* L_3 = (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D*)(&__this->___m_UpdatedPerfRecord);
+		PerformanceDataRecord_set_TemperatureLevel_m555EBE87D974B33FEF190D7C2840D0EB74F3F73D_inline(L_3, (-1.0f), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:42>
+		PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* L_4 = (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D*)(&__this->___m_UpdatedPerfRecord);
+		PerformanceDataRecord_set_TemperatureTrend_m73694AFE0CEA81D0DC5111AE58EA8987618A6A80_inline(L_4, (-1.0f), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:43>
+		return;
+	}
+}
+// Method Definition Index: 66826
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BasicProvider_get_ApplicationLifecycle_mE2013AC2784874270C1F648BDC32604DEE26A9BA (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:48>
+		return (RuntimeObject*)__this;
+	}
+}
+// Method Definition Index: 66827
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BasicProvider_get_PerformanceLevelControl_m3F1B5717BCE7C3F7F647F910C5A892BA997E22F3 (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:53>
+		return (RuntimeObject*)__this;
+	}
+}
+// Method Definition Index: 66828
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BasicProvider_get_Stats_mE949607012A6AD68092B8D992C05A3EB1523335B (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral711CD86ED4432DF0220A669CFAC925F9949D5C48);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:58>
+		return _stringLiteral711CD86ED4432DF0220A669CFAC925F9949D5C48;
+	}
+}
+// Method Definition Index: 66829
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BasicProvider_get_Initialized_m4F58D2623E1722B1E260CA94499EB4FB0E196424 (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:63>
+		bool L_0 = __this->___U3CInitializedU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66830
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasicProvider_set_Initialized_m6B6B478FE00E1406D95B9C84A9DD803C123FCA09 (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:63>
+		bool L_0 = ___0_value;
+		__this->___U3CInitializedU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66831
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BasicProvider_get_Capabilities_m6AFEB11024337A50D9C760AFBCF0F23D0802C05E (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:65>
+		int32_t L_0 = __this->___U3CCapabilitiesU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66832
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasicProvider_set_Capabilities_mFB410C93F3D7D36190C9C73ADCDAB3B17EA4C6B3 (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:65>
+		int32_t L_0 = ___0_value;
+		__this->___U3CCapabilitiesU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66833
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasicProvider_Stop_mC159368BF90A1429B3A5F572BED12067EDCD34A6 (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:86>
+		((APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B*)__this)->___m_Running = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:87>
+		return;
+	}
+}
+// Method Definition Index: 66834
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasicProvider_Destroy_m786F60AB10C91D25890276E4C394FB2A3D017501 (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:94>
+		NullCheck((APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B*)__this);
+		VirtualActionInvoker1< bool >::Invoke(14, (APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B*)__this, (bool)0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:95>
+		return;
+	}
+}
+// Method Definition Index: 66835
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D BasicProvider_Update_m7E217C3CCD4B25E68620479946BED085AA8895B5 (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:103>
+		PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* L_0 = (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D*)(&__this->___m_UpdatedPerfRecord);
+		PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* L_1 = L_0;
+		int32_t L_2;
+		L_2 = PerformanceDataRecord_get_ChangeFlags_m16CFF24389B0D33368CDE68198379619E0EEFBCA_inline(L_1, NULL);
+		NullCheck((APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B*)__this);
+		int32_t L_3;
+		L_3 = VirtualFuncInvoker0< int32_t >::Invoke(6, (APProvider_t68A181100C0A38B4BB91BEF637FCDDCC9BF59D6B*)__this);
+		PerformanceDataRecord_set_ChangeFlags_mF8B8F3339A8BE3D98ADC7A99EC7D19D2F404939B_inline(L_1, ((int32_t)((int32_t)L_2&(int32_t)L_3)), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:104>
+		PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D L_4 = __this->___m_UpdatedPerfRecord;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:105>
+		PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* L_5 = (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D*)(&__this->___m_UpdatedPerfRecord);
+		PerformanceDataRecord_set_ChangeFlags_mF8B8F3339A8BE3D98ADC7A99EC7D19D2F404939B_inline(L_5, 0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:106>
+		return L_4;
+	}
+}
+// Method Definition Index: 66836
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasicProvider_ApplicationPause_m26D99596CDD103D5A3994D0EED5F6CF3324AECC3 (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:114>
+		return;
+	}
+}
+// Method Definition Index: 66837
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasicProvider_ApplicationResume_mCDCEB3C994BD579314DE72FA74C540BA29FEB551 (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:121>
+		return;
+	}
+}
+// Method Definition Index: 66838
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BasicProvider_SetPerformanceLevel_m956C55DAAE85D0DB0C0A607A1562FF874D2883FD (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, int32_t* ___0_cpuLevel, int32_t* ___1_gpuLevel, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:131>
+		PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* L_0 = (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D*)(&__this->___m_UpdatedPerfRecord);
+		bool L_1;
+		L_1 = PerformanceDataRecord_get_PerformanceLevelControlAvailable_m3AA579DD438FCA8CD6B6CFE65D769F6CBCDB1A25_inline(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_004e;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:133>
+		PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* L_2 = (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D*)(&__this->___m_UpdatedPerfRecord);
+		PerformanceDataRecord_set_CpuPerformanceLevel_mA326744A851E95BA8E849DAD1E37578AAFD99435_inline(L_2, (-1), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:134>
+		PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* L_3 = (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D*)(&__this->___m_UpdatedPerfRecord);
+		PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* L_4 = L_3;
+		int32_t L_5;
+		L_5 = PerformanceDataRecord_get_ChangeFlags_m16CFF24389B0D33368CDE68198379619E0EEFBCA_inline(L_4, NULL);
+		PerformanceDataRecord_set_ChangeFlags_mF8B8F3339A8BE3D98ADC7A99EC7D19D2F404939B_inline(L_4, ((int32_t)((int32_t)L_5|8)), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:135>
+		PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* L_6 = (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D*)(&__this->___m_UpdatedPerfRecord);
+		PerformanceDataRecord_set_GpuPerformanceLevel_m231FA3B8CA050FDB3762ECC3338570CB511E989B_inline(L_6, (-1), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:136>
+		PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* L_7 = (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D*)(&__this->___m_UpdatedPerfRecord);
+		PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* L_8 = L_7;
+		int32_t L_9;
+		L_9 = PerformanceDataRecord_get_ChangeFlags_m16CFF24389B0D33368CDE68198379619E0EEFBCA_inline(L_8, NULL);
+		PerformanceDataRecord_set_ChangeFlags_mF8B8F3339A8BE3D98ADC7A99EC7D19D2F404939B_inline(L_8, ((int32_t)((int32_t)L_9|((int32_t)16))), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:137>
+		return (bool)0;
+	}
+
+IL_004e:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:140>
+		int32_t* L_10 = ___0_cpuLevel;
+		int32_t L_11 = *(L_10);
+		if ((((int32_t)L_11) < ((int32_t)0)))
+		{
+			goto IL_0070;
+		}
+	}
+	{
+		int32_t* L_12 = ___1_gpuLevel;
+		int32_t L_13 = *(L_12);
+		if ((((int32_t)L_13) < ((int32_t)0)))
+		{
+			goto IL_0070;
+		}
+	}
+	{
+		int32_t* L_14 = ___0_cpuLevel;
+		int32_t L_15 = *(L_14);
+		int32_t L_16;
+		L_16 = BasicProvider_get_MaxCpuPerformanceLevel_m84992F94F4D29ED088A9758ED6032E308037AD10(__this, NULL);
+		if ((((int32_t)L_15) > ((int32_t)L_16)))
+		{
+			goto IL_0070;
+		}
+	}
+	{
+		int32_t* L_17 = ___1_gpuLevel;
+		int32_t L_18 = *(L_17);
+		int32_t L_19;
+		L_19 = BasicProvider_get_MaxGpuPerformanceLevel_m379755AD000DA60FAC2BE9797FDE10630CE190AE(__this, NULL);
+		return (bool)((((int32_t)((((int32_t)L_18) > ((int32_t)L_19))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+
+IL_0070:
+	{
+		return (bool)0;
+	}
+}
+// Method Definition Index: 66839
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BasicProvider_EnableCpuBoost_mC5C2D4A9CC709481799E61A4BFBF5D31E12F5D22 (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:149>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 66840
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BasicProvider_EnableGpuBoost_m733459F101BD311D92C446AD044BA2F4351DDF65 (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:159>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 66841
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* BasicProvider_get_Version_m66ADE22347A16C3646B6278CD3A9EA9E020957DE (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:165>
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_0 = (Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7*)il2cpp_codegen_object_new(Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7_il2cpp_TypeInfo_var);
+		Version__ctor_m7D8EE608025AE8D7AD8867718BC0AC96A2CFC1F5(L_0, 6, 0, 0, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 66842
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BasicProvider_get_MaxCpuPerformanceLevel_m84992F94F4D29ED088A9758ED6032E308037AD10 (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:170>
+		return (-1);
+	}
+}
+// Method Definition Index: 66843
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BasicProvider_get_MaxGpuPerformanceLevel_m379755AD000DA60FAC2BE9797FDE10630CE190AE (BasicProvider_tDF77359CE2123F60C810DDA5ACBDA479BBEB012D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Provider/BasicProvider/BasicProvider.cs:175>
+		return (-1);
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 66497
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AdaptivePerformanceScalerSettings_get_OperationMode_mE1470EFC3C532E861F90585DE651707939943A13_inline (AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:224>
+		int32_t L_0 = __this->___m_OperationMode;
+		return L_0;
+	}
+}
+// Method Definition Index: 66625
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* IAdaptivePerformanceSettings_get_ScalerProfiles_mA65CC841C6917423736E33CDACC08B2B7C02C6B5_inline (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1446>
+		AdaptivePerformanceScalerProfileU5BU5D_tE214BED34478BB94542111B4BDEB2E29F74F3B94* L_0 = __this->___m_scalerProfileList;
+		return L_0;
+	}
+}
+// Method Definition Index: 66626
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* IAdaptivePerformanceSettings_get_ActiveScalerProfile_m39E3173B3E19F790D9602A1A342D07C3BD7B94A1_inline (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1462>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_0 = __this->___m_ActiveScalerProfile;
+		return L_0;
+	}
+}
+// Method Definition Index: 66627
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void IAdaptivePerformanceSettings_set_ActiveScalerProfile_mA22C2EDBEEC6E50BFD5F0F3C328586F7A25FF658_inline (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1463>
+		AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* L_0 = ___0_value;
+		__this->___m_ActiveScalerProfile = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ActiveScalerProfile), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 66498
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerSettings_set_OperationMode_m13ED24F3F33E73268A526362A39FFE23F6CFF481_inline (AdaptivePerformanceScalerSettings_tED1FAD241952E2720016B1CB3E6EF6D349AC0D12* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:225>
+		int32_t L_0 = ___0_value;
+		__this->___m_OperationMode = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:225>
+		return;
+	}
+}
+// Method Definition Index: 66472
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AdaptivePerformanceScalerProfile_get_Name_mDB80B3B19A1509D3E4F7E933B882979D61175452_inline (AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:79>
+		String_t* L_0 = __this->___m_Name;
+		return L_0;
+	}
+}
+// Method Definition Index: 66473
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceScalerProfile_set_Name_m97EA6B652686180A380BCA9D9F2678DD25A5668F_inline (AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* __this, String_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:80>
+		String_t* L_0 = ___0_value;
+		__this->___m_Name = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Name), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:80>
+		return;
+	}
+}
+// Method Definition Index: 13288
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->____stringLength;
+		return L_0;
+	}
+}
+// Method Definition Index: 66474
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* AdaptivePerformanceScalerProfile_get_AddedScalers_m7441D95203EB78348781DCDB4D0831F1F32F8227_inline (AdaptivePerformanceScalerProfile_tD5D79409B317357249AF7D1BC73AF9B6D1A35EF6* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:88>
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_0 = __this->___m_AddedScalers;
+		return L_0;
+	}
+}
+// Method Definition Index: 66630
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* IAdaptivePerformanceSettings_get_AddedScalerViaScan_m1F958CB89985BC484A09533ED8F4BB19B8A8CE58_inline (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1487>
+		List_1_t9CF11C0F0C77AC58815C53AF46FAF86866F58AEC* L_0 = __this->___m_AddedScalerViaScan;
+		return L_0;
+	}
+}
+// Method Definition Index: 66634
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t IAdaptivePerformanceSettings_get_IndexerOperationMode_mB1ACA5B743CA85214FCBA3F9FE3CCC8882861A97_inline (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1529>
+		int32_t L_0 = __this->___m_IndexerOperationMode;
+		return L_0;
+	}
+}
+// Method Definition Index: 66632
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801* IAdaptivePerformanceSettings_get_BatteryModeProvider_mDDDB4F2B3BAC1C25A3DE5EA6CCF87F03765ACA41_inline (IAdaptivePerformanceSettings_t0A8295D403A9EF13F7E338656D53C7F289DDEA7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Management/IAdaptivePerformanceSettings.cs:1511>
+		AdaptivePerformanceBatteryModeProvider_tC47983533591FD253BE21E51E37E1CB30FA17801* L_0 = __this->___m_BatteryModeProvider;
+		return L_0;
+	}
+}
+// Method Definition Index: 66177
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Holder_get_Instance_m1E365C536DFB873655EE11CE03D9E8376F88AB43_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/IAdaptivePerformance.cs:221>
+		CHECKED_LOCAL_INIT(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticInit,(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		RuntimeObject* L_0 = ((Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_StaticFields*)il2cpp_codegen_static_fields_for(Holder_tA389E286CF1E6C6C5AA4B77B29058BD6D209A754_il2cpp_TypeInfo_var))->___m_Instance;
+		return L_0;
+	}
+}
+// Method Definition Index: 66399
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceScaler_ApplyDefaultSetting_m204740C16BE5461D293C9DA0E61881A481CD93D6_inline (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* __this, AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___0_defaultSetting, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceScaler.cs:420>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = ___0_defaultSetting;
+		__this->___m_defaultSetting = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_defaultSetting), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceScaler.cs:421>
+		return;
+	}
+}
+// Method Definition Index: 66400
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceScaler_ApplyBatteryModeSetting_m9CFD473597C4654941DE842A3D51879391712BC0_inline (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* __this, AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* ___0_batteryModeSetting, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceScaler.cs:430>
+		AdaptivePerformanceScalerSettingsBase_t1054C814EE75464822811BC3BEA30BCB53D3345C* L_0 = ___0_batteryModeSetting;
+		__this->___m_batteryModeSetting = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_batteryModeSetting), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceScaler.cs:431>
+		return;
+	}
+}
+// Method Definition Index: 66336
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceRenderSettings_set_DecalsDrawDistance_m57C8E91830C372C53D23C53B4CAF6B0E6DB04DAD_inline (float ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceRenderSettings.cs:38>
+		float L_0 = ___0_value;
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		((AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var))->___s_DecalsMaxDistance = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceRenderSettings.cs:38>
+		return;
+	}
+}
+// Method Definition Index: 66335
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AdaptivePerformanceRenderSettings_get_DecalsDrawDistance_m8AF659B95A9FE171DEB3E3E78D8D9E9E998979F0_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceRenderSettings.cs:37>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float L_0 = ((AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var))->___s_DecalsMaxDistance;
+		return L_0;
+	}
+}
+// Method Definition Index: 66342
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceRenderSettings_set_LutBias_mD3A16CA083C9AF38DEA523BE00E2F26C624EA0B7_inline (float ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceRenderSettings.cs:67>
+		float L_0 = ___0_value;
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		((AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var))->___U3CLutBiasU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66341
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AdaptivePerformanceRenderSettings_get_LutBias_mA1A9D48AD9489390B87E4584569CDE3B68B2FEE1_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceRenderSettings.cs:66>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float L_0 = ((AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var))->___U3CLutBiasU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66348
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceRenderSettings_set_AntiAliasingQualityBias_mC38843192FE28E73C0E5383EDD2A78A65FFF510A_inline (int32_t ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceRenderSettings.cs:92>
+		int32_t L_0 = ___0_value;
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		((AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var))->___U3CAntiAliasingQualityBiasU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66347
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AdaptivePerformanceRenderSettings_get_AntiAliasingQualityBias_mEBB5ED9C94908FFBF82393A9C82028602D29B9C3_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceRenderSettings.cs:91>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_0 = ((AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var))->___U3CAntiAliasingQualityBiasU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66300
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AdaptivePerformanceIndexer_get_IdleScale_mF6AD91F7FF6421BF7BA09C5F9253527033291485_inline (AdaptivePerformanceIndexer_tF8D6C88BBDEE7B297D172EBF03768133AF3F9B5D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceIndexer.cs:288>
+		int32_t L_0 = __this->___m_IdleScale;
+		return L_0;
+	}
+}
+// Method Definition Index: 41713
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Min_m888083F74FF5655778F0403BB5E9608BEFDEA8CB_inline (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:132>
+		int32_t L_0 = ___0_a;
+		int32_t L_1 = ___1_b;
+		if ((((int32_t)L_0) < ((int32_t)L_1)))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		int32_t L_2 = ___1_b;
+		return L_2;
+	}
+
+IL_0006:
+	{
+		int32_t L_3 = ___0_a;
+		return L_3;
+	}
+}
+// Method Definition Index: 43886
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t OnDemandRendering_get_renderFrameInterval_mC9E8FC6225DCCB074FD3D7BD128734DA321A2CCD_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/OnDemandRendering.bindings.cs:25>
+		CHECKED_LOCAL_INIT(OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_StaticInit,(OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_0 = ((OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_StaticFields*)il2cpp_codegen_static_fields_for(OnDemandRendering_t3ED2CE20D351518F912948DF1D2D03079F5CE34E_il2cpp_TypeInfo_var))->___m_RenderFrameInterval;
+		return L_0;
+	}
+}
+// Method Definition Index: 66371
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AdaptivePerformanceScaler_get_CurrentLevel_m85B3844B68CC8F4073075D39C956CD544A4521F2_inline (AdaptivePerformanceScaler_tB7B787DA5F42A5AE64E0E225ABA4C2F31F63BCAA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceScaler.cs:187>
+		int32_t L_0 = __this->___U3CCurrentLevelU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 41715
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:178>
+		int32_t L_0 = ___0_a;
+		int32_t L_1 = ___1_b;
+		if ((((int32_t)L_0) > ((int32_t)L_1)))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		int32_t L_2 = ___1_b;
+		return L_2;
+	}
+
+IL_0006:
+	{
+		int32_t L_3 = ___0_a;
+		return L_3;
+	}
+}
+// Method Definition Index: 41711
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:109>
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		if ((((float)L_0) < ((float)L_1)))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		float L_2 = ___1_b;
+		return L_2;
+	}
+
+IL_0006:
+	{
+		float L_3 = ___0_a;
+		return L_3;
+	}
+}
+// Method Definition Index: 41728
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:294>
+		float L_0 = ___0_value;
+		float L_1 = ___1_min;
+		if ((((float)L_0) < ((float)L_1)))
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		float L_2 = ___0_value;
+		float L_3 = ___2_max;
+		if ((((float)L_2) > ((float)L_3)))
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		float L_4 = ___0_value;
+		return L_4;
+	}
+
+IL_000a:
+	{
+		float L_5 = ___2_max;
+		return L_5;
+	}
+
+IL_000c:
+	{
+		float L_6 = ___1_min;
+		return L_6;
+	}
+}
+// Method Definition Index: 40327
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Resolution_get_width_mC55423852D453EEC0B66E692AA3E7F5DE772FB24_inline (Resolution_tDF215F567EEFFD07B9A8FB7CEACC08EA6B8B9525* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/Graphics.cs:22>
+		int32_t L_0 = __this->___m_Width;
+		return L_0;
+	}
+}
+// Method Definition Index: 40328
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Resolution_get_height_mD46754FA3634CA816BE91D1610D1FEBDECCEBE5B_inline (Resolution_tDF215F567EEFFD07B9A8FB7CEACC08EA6B8B9525* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/Graphics.cs:23>
+		int32_t L_0 = __this->___m_Height;
+		return L_0;
+	}
+}
+// Method Definition Index: 66338
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceRenderSettings_set_MainLightShadowCascadesCountBias_mACC6785D5482F1D76BA0EEC603A2CFA4C1F52839_inline (int32_t ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceRenderSettings.cs:48>
+		int32_t L_0 = ___0_value;
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		((AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var))->___U3CMainLightShadowCascadesCountBiasU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66337
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AdaptivePerformanceRenderSettings_get_MainLightShadowCascadesCountBias_m3947CFDDEBDAEB4946390D6B4974FE71EE198FE7_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceRenderSettings.cs:47>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_0 = ((AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var))->___U3CMainLightShadowCascadesCountBiasU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66343
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AdaptivePerformanceRenderSettings_get_MaxShadowDistanceMultiplier_mEE56BC01EF9E54E376E829FDA3AD3847C3CF097B_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceRenderSettings.cs:74>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float L_0 = ((AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var))->___s_MaxShadowDistanceMultiplier;
+		return L_0;
+	}
+}
+// Method Definition Index: 66340
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceRenderSettings_set_ShadowQualityBias_m3E614A29D222410A3245DDC805C52C6593CA4E74_inline (int32_t ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceRenderSettings.cs:58>
+		int32_t L_0 = ___0_value;
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		((AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var))->___U3CShadowQualityBiasU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66339
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AdaptivePerformanceRenderSettings_get_ShadowQualityBias_m8BBA723E51D4603E8F2FBA544145F96075EF0C29_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceRenderSettings.cs:57>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_0 = ((AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var))->___U3CShadowQualityBiasU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66333
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AdaptivePerformanceRenderSettings_get_MainLightShadowmapResolutionMultiplier_m1C321FC5CE335F500CC453F77D2C5D65AC09FE04_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceRenderSettings.cs:28>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float L_0 = ((AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var))->___s_ShadowResolutionMultiplier;
+		return L_0;
+	}
+}
+// Method Definition Index: 66350
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceRenderSettings_set_SkipFrontToBackSorting_m37BE2B5695FCE439B89E4ED93DD766B5940892CB_inline (bool ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceRenderSettings.cs:114>
+		bool L_0 = ___0_value;
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		((AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var))->___U3CSkipFrontToBackSortingU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66349
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AdaptivePerformanceRenderSettings_get_SkipFrontToBackSorting_m4E9D5CD20F1869E93DB9FFAD874B607668732D25_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceRenderSettings.cs:113>
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_0 = ((AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var))->___U3CSkipFrontToBackSortingU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66352
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AdaptivePerformanceRenderSettings_set_SkipTransparentObjects_m3CA3F342845A9D3C790D08E4EB24F0D9FA22DDAB_inline (bool ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Indexer/AdaptivePerformanceRenderSettings.cs:125>
+		bool L_0 = ___0_value;
+		CHECKED_LOCAL_INIT(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticInit,(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		((AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_StaticFields*)il2cpp_codegen_static_fields_for(AdaptivePerformanceRenderSettings_t1EB38FE58A63F3BF824FDC01286F3583A3939448_il2cpp_TypeInfo_var))->___U3CSkipTransparentObjectsU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66817
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Cinfo_get_id_m65946F15BF304FEAAD403ED3EDC213CD9369554B_inline (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:47>
+		String_t* L_0 = __this->___U3CidU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 77450
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SubsystemDescriptorWithProvider_set_id_m4E93140B46C960FFB4723062C55D05D7B551A57B_inline (SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5* __this, String_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Subsystems/SubsystemDescriptorWithProvider.cs:9>
+		String_t* L_0 = ___0_value;
+		__this->___U3CidU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CidU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 66819
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Type_t* Cinfo_get_providerType_mCADBAB20C4FA5BE5D0578C0DCF82512690A9312F_inline (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:55>
+		Type_t* L_0 = __this->___U3CproviderTypeU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 77452
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SubsystemDescriptorWithProvider_set_providerType_m27A630CAFBA225796667E17DE114673056339EA4_inline (SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5* __this, Type_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Subsystems/SubsystemDescriptorWithProvider.cs:11>
+		Type_t* L_0 = ___0_value;
+		__this->___U3CproviderTypeU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CproviderTypeU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 66821
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Type_t* Cinfo_get_subsystemTypeOverride_m46B1FA46EF70E4BBCFA83B3EBB6A39F5FA852AF9_inline (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:63>
+		Type_t* L_0 = __this->___U3CsubsystemTypeOverrideU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 77454
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SubsystemDescriptorWithProvider_set_subsystemTypeOverride_m34C15BBBE4EB41226EF1C0A0C8BB73A0955E0F3E_inline (SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5* __this, Type_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Subsystems/SubsystemDescriptorWithProvider.cs:12>
+		Type_t* L_0 = ___0_value;
+		__this->___U3CsubsystemTypeOverrideU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CsubsystemTypeOverrideU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 77449
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* SubsystemDescriptorWithProvider_get_id_m9E92FDF45FE9BFB0B28C2AE3EFE475998D01BBC7_inline (SubsystemDescriptorWithProvider_t2A61A2C951A4A179E898CF207726BF6B5AF474D5* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Subsystems/SubsystemDescriptorWithProvider.cs:9>
+		String_t* L_0 = __this->___U3CidU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66818
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_id_m84D2153E2A1BDECFE6493B5E5FA8776F7913DB70_inline (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA* __this, String_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:47>
+		String_t* L_0 = ___0_value;
+		__this->___U3CidU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CidU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 66820
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_providerType_mEFBA8B8060FF6D27D59585F09D0F26A1C5F69AF9_inline (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA* __this, Type_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:55>
+		Type_t* L_0 = ___0_value;
+		__this->___U3CproviderTypeU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CproviderTypeU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 66822
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverride_m79DBC8798C850ADD6DC96CF64DE6509356C1217A_inline (Cinfo_t4533336D3DE54B9AFC00E345EFF135D0E4C6CFEA* __this, Type_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystemDescriptor.cs:63>
+		Type_t* L_0 = ___0_value;
+		__this->___U3CsubsystemTypeOverrideU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CsubsystemTypeOverrideU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 66762
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_PerformanceLevelControlAvailable_m2CC4B0A75E3AFD5BC120AF54616CD414711D6C43_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:150>
+		bool L_0 = ___0_value;
+		__this->___U3CPerformanceLevelControlAvailableU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66767
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_CpuPerformanceBoost_m3E92E90A8057FC58D14F8C3F5DC3145D1FB22B00_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:176>
+		bool L_0 = ___0_value;
+		__this->___U3CCpuPerformanceBoostU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66769
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_GpuPerformanceBoost_mD2BF46BD6AC8C2AADAB68CF2BD18C40B0C4178F4_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:184>
+		bool L_0 = ___0_value;
+		__this->___U3CGpuPerformanceBoostU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66753
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_TemperatureLevel_m555EBE87D974B33FEF190D7C2840D0EB74F3F73D_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:110>
+		float L_0 = ___0_value;
+		__this->___U3CTemperatureLevelU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66755
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_TemperatureTrend_m73694AFE0CEA81D0DC5111AE58EA8987618A6A80_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:118>
+		float L_0 = ___0_value;
+		__this->___U3CTemperatureTrendU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66750
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PerformanceDataRecord_get_ChangeFlags_m16CFF24389B0D33368CDE68198379619E0EEFBCA_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:102>
+		int32_t L_0 = __this->___U3CChangeFlagsU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66751
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_ChangeFlags_mF8B8F3339A8BE3D98ADC7A99EC7D19D2F404939B_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:102>
+		int32_t L_0 = ___0_value;
+		__this->___U3CChangeFlagsU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66761
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool PerformanceDataRecord_get_PerformanceLevelControlAvailable_m3AA579DD438FCA8CD6B6CFE65D769F6CBCDB1A25_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:150>
+		bool L_0 = __this->___U3CPerformanceLevelControlAvailableU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 66758
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_CpuPerformanceLevel_mA326744A851E95BA8E849DAD1E37578AAFD99435_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:135>
+		int32_t L_0 = ___0_value;
+		__this->___U3CCpuPerformanceLevelU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 66760
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PerformanceDataRecord_set_GpuPerformanceLevel_m231FA3B8CA050FDB3762ECC3338570CB511E989B_inline (PerformanceDataRecord_t837B5F2229CCB31F9C8E14024EE735AB127E189D* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AdaptivePerformance/Subsystem/AdaptivePerformanceSubsystem.cs:144>
+		int32_t L_0 = ___0_value;
+		__this->___U3CGpuPerformanceLevelU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 15564
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* Array_Empty_TisIl2CppSharedGenericObject_m688909407CF299AE69145CC33ACB1E90C775C653_gshared_inline (const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(EmptyArray_1_t6C301AAECD8237FCD6328D15A5BC0071D53D11A1_StaticInit);
+	//<source_info:<no-source>:1>
+	{
+		CHECKED_LOCAL_INIT(EmptyArray_1_t6C301AAECD8237FCD6328D15A5BC0071D53D11A1_StaticInit,(il2cpp_rgctx_data(method->rgctx_data, 0)),il2cpp_codegen_runtime_class_init_inline);
+		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_0 = ((EmptyArray_1_tF2F83411E5DC963DBFFD1F75B10B58A1ED224DD5_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(method->rgctx_data, 0)))->___Value;
+		return L_0;
+	}
+}
+// Method Definition Index: 22221
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->____size;
+		return L_0;
+	}
+}
+// Method Definition Index: 14854
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Span_1_get_Length_m4CED98A19744D579382FDCEDEF16DBC11586BE1C_fshared_inline (Span_1_tDEB40BEFA77B5E4BB49B058CD3050EEA4DD36C54* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->____length;
+		return L_0;
+	}
+}
+// Method Definition Index: 22232
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mA842674624E531600D0F997B6CD23D4B2BAE8C37_inline (List_1_tFC143CEA53ABC1E436F309FBF62771492F0698AD* __this, ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A ___0_item, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	ScalerInfoU5BU5D_tC62907338606ECF986A95B2B855E9CE4DA80A6D0* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		ScalerInfoU5BU5D_tC62907338606ECF986A95B2B855E9CE4DA80A6D0* L_1 = __this->____items;
+		V_0 = L_1;
+		int32_t L_2 = __this->____size;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		ScalerInfoU5BU5D_tC62907338606ECF986A95B2B855E9CE4DA80A6D0* L_4 = V_0;
+		NullCheck(L_4);
+		int32_t L_5 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_4)->max_length),NULL));
+		if ((!(((uint32_t)L_3) < ((uint32_t)L_5))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_6 = V_1;
+		__this->____size = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		ScalerInfoU5BU5D_tC62907338606ECF986A95B2B855E9CE4DA80A6D0* L_7 = V_0;
+		int32_t L_8 = V_1;
+		ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A L_9 = ___0_item;
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A)L_9);
+		return;
+	}
+
+IL_0034:
+	{
+		ScalerInfo_tCDB4548B8C1ABDB390E4CC9BB0E418767636E52A L_10 = ___0_item;
+		List_1_AddWithResize_mD75C5E39F124B6F6FB70462FEAA1C26E6D600B70(__this, L_10, il2cpp_rgctx_method(il2cpp_codegen_method_rgctx(method), 11));
+		return;
+	}
+}
+// Method Definition Index: 77472
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* SubsystemWithProvider_3_get_provider_mF41F7632D6BEB0A719F560AB367845F2FEA66B84_gshared_inline (SubsystemWithProvider_3_tDDCFC3734A3F5FC59E253F00C18C173C1B147158* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Subsystems/SubsystemWithProvider.cs:94>
+		Il2CppSharedGenericObject* L_0 = __this->___U3CproviderU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 22281
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Enumerator_get_Current_mA50CED82C4671CC4E1D82333FAC2587F700565D0_gshared_inline (Enumerator_tC367FBE981D257FF6A6357382526F6EC9FF3B2F9* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Il2CppSharedGenericObject* L_0 = __this->____current;
+		return L_0;
+	}
+}

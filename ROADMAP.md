@@ -57,10 +57,10 @@ Checked by simulating the drawing and fill rules outside Unity:
 *Goal: comfortable to play with a finger.*
 
 - [ ] **Test on a real device early (S).** Only Mac build support is installed; add Android and/or iOS in Unity Hub.
-- [ ] **Responsive layout (M).** The UI now scales with screen height and stays aligned with the grid, but in portrait the sides of the grid are cut off. Fit the camera to the screen width and respect safe areas.
-- [ ] **Touch drawing (M).** Show the outline before the finger lifts, mark the starting corner clearly, and explain why a line is not allowed. Choose between tapping corners and dragging.
-- [ ] **Show the target picture (S).** Colored borders are hard to read as an image, so add a small preview.
-- [ ] **Color-blind support (M).** Symbols or patterns as an alternative to color alone.
+- [x] **Responsive layout (M).** Everything fits inside the safe area on phones and tablets, upright and rotated. On wide screens the preview and numbers are next to the grid instead of above it.
+- [x] **Touch drawing (M).** The outline is shown before the finger lifts, the starting corner has its own marker, and a message explains why a line is not allowed. Both tapping corners and dragging lines work.
+- [x] **Show the target picture (S).** A small preview of the finished picture.
+- [x] **Color-blind support (M).** The Symbols button shows a symbol per color, on the paint buttons and on every cell that is not correct yet.
 
 **Done when** the 10 levels are playable on a small and a large phone.
 
@@ -91,7 +91,7 @@ Daily puzzle, player-made levels and sharing, hints based on recorded solutions,
 | --- | --- | --- |
 | Is undo free? | Phase 1 | **Decided:** yes, but only for the last stroke. That fixes a slip without replacing planning. |
 | What happens when moves run out? | Phase 1 | **Decided:** a panel with "undo" and "restart". |
-| Tap corners or drag? | Phase 4 | Keep tapping, and try dragging with testers. |
+| Tap corners or drag? | Phase 4 | **Decided:** both work. Watch which one testers use. |
 | Android, iOS or both first? | Phase 4 | The phone you own; testing is easiest there. |
 | What are stars used for? | After stars work | Open. Only collect and show them at first. |
 | Free, paid or ads? | Phase 6 | Decide after the fun check. Ads add privacy and consent work. |

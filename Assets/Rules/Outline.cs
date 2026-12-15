@@ -3,6 +3,15 @@ using System.Collections.Generic;
 
 using UnityEngine;
 
+public enum LineProblem
+{
+	None,
+	OutsideGrid,
+	WrongAngle,
+	Crossing,
+	TooFewCorners
+}
+
 // The shape the player is drawing: a list of corners, connected by lines that
 // are horizontal, vertical or at 45 degrees, and that do not cross each other.
 public class Outline
@@ -24,12 +33,33 @@ public class Outline
 	// if a line to it would close the outline.
 	public bool CanAdd(Vector2Int cell)
 	{
+		return GetProblem(cell) == LineProblem.None;
+	}
+
+	// Why the cell can not be the next corner.
+	public LineProblem GetProblem(Vector2Int cell)
+	{
 		if (!bounds.Contains(cell))
 		{
-			return false;
+			return LineProblem.OutsideGrid;
 		}
 
-		return IsEmpty || (IsValidLine(Last, cell) && !CrossesOtherLines(Last, cell));
+		if (IsEmpty)
+		{
+			return LineProblem.None;
+		}
+
+		if (corners.Count == 2 && cell == First)
+		{
+			return LineProblem.TooFewCorners;
+		}
+
+		if (!IsValidLine(Last, cell))
+		{
+			return LineProblem.WrongAngle;
+		}
+
+		return CrossesOtherLines(Last, cell) ? LineProblem.Crossing : LineProblem.None;
 	}
 
 	public bool IsClosedBy(Vector2Int cell)
