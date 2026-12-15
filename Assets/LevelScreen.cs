@@ -49,13 +49,30 @@ public class LevelScreen : MonoBehaviour
 	void Update()
 	{
 		undoButton.interactable = grid.CanUndo;
-		messageLabel.text = GetMessage(grid.Problem);
+		ShowTutorial();
 
 		// The back button on Android.
 		if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
 		{
 			LevelManager.Instance.showLevels();
 		}
+	}
+
+	// A blocked line is explained instead of the tutorial, as that is more urgent.
+	private void ShowTutorial()
+	{
+		LevelManager manager = LevelManager.Instance;
+		TutorialHint hint = manager.game.State == LevelState.Playing
+			? Tutorial.GetHint(manager.data, manager.strokes, grid.Corners)
+			: null;
+
+		string problem = GetMessage(grid.Problem);
+		messageLabel.text = problem != "" ? problem : hint?.Text ?? "";
+		grid.ShowHint(hint?.Cell);
+
+		// Only point at the color if it is not selected already.
+		Color? color = hint?.Color is int index ? manager.getPaintColors()[index] : null;
+		manager.hintColor = color != manager.currentColor ? color : null;
 	}
 
 	private static string GetMessage(LineProblem problem)

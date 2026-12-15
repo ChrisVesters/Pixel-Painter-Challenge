@@ -42,6 +42,7 @@ Rendering uses the Universal Render Pipeline with the 2D renderer, configured by
 - **`LevelLayout`** (on the Canvas) places the grid and all UI whenever the screen size or safe area changes, using the areas calculated by `ScreenLayout` (rules). Positions set in the scene are therefore overwritten: change the layout in `ScreenLayout`. It also sets the canvas scale and camera size such that one canvas unit equals one world unit, so do not add a `CanvasScaler`, and keep the camera and the grid outside the Canvas object, where they would be scaled as well.
 - **`CanvasSetup`** instantiates one `Paint` prefab button per level color; **`ColorPicker`** on that prefab sets `LevelManager.currentColor` from the button's image color.
 - **`Symbols`** maps each color to a tile in `Assets/Resources/Symbols/`, by its position in the palette. There must be at least `LevelImporter.MAX_COLORS` of them.
+- **`Tutorial`** (rules) picks the hint for the current progress from the level's tutorial steps and, for guided steps, the next corner and color of the recorded solution. `LevelScreen` shows the text in the message row (a blocked line takes priority), and the hint through `RenderGrid.ShowHint` and `LevelManager.hintColor`, which makes `ColorPicker` pulse.
 - **`StrokeTrack`** (above the grid) shows the strokes left as a bar that starts full at the 1-star limit and shrinks per stroke, with a star at each star limit. It builds its parts in code, since their number depends on the level.
 - **`StarRow`** colors a row of star images; it is used in the end panel and on the level buttons.
 - **`LevelSelect`** (on the Canvas of `LevelSelect.unity`) lists every level with a `LevelButton` from `Assets/Prefabs/`, and places them like `LevelLayout` does, using `LevelSelectLayout` (rules) with the same pixels per unit as the level screen.
@@ -53,7 +54,7 @@ Tiles and the `Paint` prefab are loaded by name with `Resources.Load`, so renami
 ### Grid and tilemap conventions
 
 - Cell (0, 0) is the bottom left, and `LevelGame.Bounds` is the size of the level. `RenderGrid.Place` scales and centers the grid, so that every level fits in the same square.
-- One Tilemap holds five layers separated by tile Z: 0 = painted fill, 1 = in-progress highlight, 2 = border, tinted with the cell's target color, 3 = symbol of the target color (if turned on and the cell is not correct yet), 4 = markers of the outline in progress.
+- One Tilemap holds six layers separated by tile Z: 0 = painted fill, 1 = in-progress highlight, 2 = border, tinted with the cell's target color, 3 = symbol of the target color (if turned on and the cell is not correct yet), 4 = markers of the outline in progress, 5 = the pulsing cell the tutorial points at.
 - `SetColor` only takes effect after `SetTileFlags(pos, TileFlags.None)`, and flags must be cleared again whenever a tile is set.
 
 ### Drawing and filling
@@ -72,6 +73,7 @@ Every file in `Assets/Resources/Levels/` is a level, played in the order of the 
 - `stars`: the most strokes for 3, 2 and 1 stars, never decreasing. The first saved solution sets them to its length, +1 and +3; `LevelData.FixStars` keeps them valid when edited in the Levels window.
 - `colors`: the palette, also used for the paint buttons.
 - `grid`: a flat row-major array of palette indices. The first row in the file is the **bottom** row on screen.
+- `tutorial` (optional): steps, each with a `text` of at most `Tutorial.MAX_TEXT_LENGTH` characters, shown until the player has painted `strokes` strokes and then added `corners` corners. With `guide` the next corner and color of the solution are shown, and straying from it shows a hint to undo. Edited by hand; the Levels window keeps it.
 - `solution`: strokes that win the level with 3 stars, each with a palette index and its corners.
 
 The smallest stroke is a triangle of 3 cells, so thinner details are only possible by painting around them, and some images have no solution at all.

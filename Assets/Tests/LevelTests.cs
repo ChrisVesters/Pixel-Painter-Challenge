@@ -43,6 +43,17 @@ public class LevelTests
 	}
 
 	[TestCaseSource(nameof(Levels))]
+	public void TutorialFitsTheLevel(string level)
+	{
+		LevelData data = Load(level);
+		foreach (TutorialStep step in data.tutorial)
+		{
+			Assert.LessOrEqual(step.text.Length, Tutorial.MAX_TEXT_LENGTH, $"Too long to fit: {step.text}");
+			Assert.LessOrEqual(step.strokes, data.solution.Length, $"The solution does not get to: {step.text}");
+		}
+	}
+
+	[TestCaseSource(nameof(Levels))]
 	public void SavingKeepsTheContents(string level)
 	{
 		LevelData data = Load(level);

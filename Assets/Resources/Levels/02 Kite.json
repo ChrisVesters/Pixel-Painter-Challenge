@@ -15,6 +15,11 @@
 		1, 1, 0, 0, 0, 1, 1,
 		1, 1, 1, 0, 1, 1, 1
 	],
+	"tutorial": [
+		{"text":"Lines can also be diagonal","strokes":0,"corners":2,"guide":true},
+		{"text":"You can also drag to draw a line","strokes":0,"corners":4,"guide":true},
+		{"text":"Close the shape on its first corner","strokes":1,"corners":0,"guide":true}
+	],
 	"solution": [
 		{"color":0,"corners":[{"x":3,"y":0},{"x":6,"y":3},{"x":3,"y":6},{"x":0,"y":3}]}
 	]

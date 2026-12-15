@@ -27,7 +27,11 @@ public class LevelManager : MonoBehaviour
 	private LevelData levelData;
 
 	public LevelGame game { get; private set; }
+	public LevelData data => levelData;
 	public Color currentColor { get; set; }
+
+	// The paint color that the tutorial points at, if any.
+	public Color? hintColor { get; set; }
 
 	public string levelName => levels[levelIndex].name;
 	public bool hasNext => levelIndex < levels.Length - 1;

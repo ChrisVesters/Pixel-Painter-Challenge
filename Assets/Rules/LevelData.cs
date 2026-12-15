@@ -23,6 +23,9 @@ public class LevelData
 	// the rows from bottom to top.
 	public int[] grid;
 
+	// Hints that teach the game, in the first levels.
+	public TutorialStep[] tutorial = new TutorialStep[0];
+
 	// A way to win the level, with 3 stars.
 	public Stroke[] solution = new Stroke[0];
 
@@ -70,6 +73,7 @@ public class LevelData
 			+ $"\t\"stars\": [{string.Join(", ", stars)}],\n"
 			+ $"\t\"colors\": {ToJsonList(colors.Select(color => JsonUtility.ToJson(color)).ToArray())},\n"
 			+ $"\t\"grid\": {ToJsonList(rows)},\n"
+			+ (tutorial.Length == 0 ? "" : $"\t\"tutorial\": {ToJsonList(tutorial.Select(step => JsonUtility.ToJson(step)).ToArray())},\n")
 			+ $"\t\"solution\": {ToJsonList(solution.Select(stroke => JsonUtility.ToJson(stroke)).ToArray())}\n"
 			+ "}\n";
 	}

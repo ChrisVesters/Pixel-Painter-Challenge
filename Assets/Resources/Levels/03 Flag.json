@@ -15,6 +15,10 @@
 		0, 0, 0, 2, 2, 2, 1, 1, 1,
 		0, 0, 0, 2, 2, 2, 1, 1, 1
 	],
+	"tutorial": [
+		{"text":"White cells are already done","strokes":1,"corners":0,"guide":true},
+		{"text":"Pick red, then paint the last stripe","strokes":2,"corners":0,"guide":true}
+	],
 	"solution": [
 		{"color":0,"corners":[{"x":0,"y":0},{"x":2,"y":0},{"x":2,"y":5},{"x":0,"y":5}]},
 		{"color":1,"corners":[{"x":6,"y":0},{"x":8,"y":0},{"x":8,"y":5},{"x":6,"y":5}]}

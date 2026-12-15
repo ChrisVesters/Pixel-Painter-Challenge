@@ -17,6 +17,12 @@ public class RenderGrid : MonoBehaviour
 	private const int Z_LAYER_BORDER = 2;
 	private const int Z_LAYER_SYMBOL = 3;
 	private const int Z_LAYER_MARKER = 4;
+	private const int Z_LAYER_HINT = 5;
+
+	public static readonly Color HINT_COLOR = new(1f, 0.78f, 0.2f, 1f);
+
+	// How often the hint pulses per second.
+	public const float HINT_PULSE_SPEED = 1.5f;
 
 	// How far outside the grid still counts as the nearest cell, in cells.
 	private const float EDGE_TOLERANCE = 0.5f;
@@ -44,6 +50,12 @@ public class RenderGrid : MonoBehaviour
 	private readonly List<Vector2Int> drawnCells = new();
 
 	public bool CanUndo => !outline.IsEmpty || game.CanUndo;
+
+	// The corners of the outline in progress.
+	public IReadOnlyList<Vector2Int> Corners => outline.Corners;
+
+	// The cell that the tutorial points at.
+	private Vector2Int? hintCell = null;
 
 	// Why the line that was last drawn is not allowed.
 	public LineProblem Problem { get; private set; } = LineProblem.None;
@@ -95,6 +107,24 @@ public class RenderGrid : MonoBehaviour
 		}
 	}
 
+	// Points at a cell, or at nothing.
+	public void ShowHint(Vector2Int? cell)
+	{
+		if (cell == hintCell)
+		{
+			return;
+		}
+		if (hintCell.HasValue)
+		{
+			tilemap.SetTile(new Vector3Int(hintCell.Value.x, hintCell.Value.y, Z_LAYER_HINT), null);
+		}
+		hintCell = cell;
+		if (cell.HasValue)
+		{
+			SetTile(cell.Value, Z_LAYER_HINT, fill, HINT_COLOR);
+		}
+	}
+
 	// Discards the outline in progress, or undoes the last stroke if there is none.
 	public void Undo()
 	{
@@ -111,6 +141,14 @@ public class RenderGrid : MonoBehaviour
 
 	void Update()
 	{
+		if (hintCell.HasValue)
+		{
+			float pulse = (Mathf.Sin(Time.time * HINT_PULSE_SPEED * 2 * Mathf.PI) + 1) / 2;
+			Color color = HINT_COLOR;
+			color.a = Mathf.Lerp(0.2f, 0.7f, pulse);
+			tilemap.SetColor(new Vector3Int(hintCell.Value.x, hintCell.Value.y, Z_LAYER_HINT), color);
+		}
+
 		// The mouse, pen or touchscreen that was used last.
 		Pointer pointer = Pointer.current;
 		if (game.State != LevelState.Playing || pointer == null)

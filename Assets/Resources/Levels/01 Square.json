@@ -14,6 +14,12 @@
 		1, 0, 0, 0, 0, 1,
 		1, 1, 1, 1, 1, 1
 	],
+	"tutorial": [
+		{"text":"Tap the glowing cell to start","strokes":0,"corners":1,"guide":true},
+		{"text":"Tap the next corner to draw a line","strokes":0,"corners":2,"guide":true},
+		{"text":"Keep tapping corners","strokes":0,"corners":4,"guide":true},
+		{"text":"Tap the first corner to close it","strokes":1,"corners":0,"guide":true}
+	],
 	"solution": [
 		{"color":0,"corners":[{"x":1,"y":1},{"x":4,"y":1},{"x":4,"y":4},{"x":1,"y":4}]}
 	]

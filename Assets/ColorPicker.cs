@@ -20,7 +20,14 @@ public class ColorPicker : MonoBehaviour
     void Update()
     {
         bool selected = LevelManager.Instance.currentColor == button.image.color;
-        transform.localScale = Vector3.one * (selected ? SELECTED_SCALE : 1f);
+        float scale = selected ? SELECTED_SCALE : 1f;
+
+        // Pulses when the tutorial points at it.
+        if (LevelManager.Instance.hintColor == button.image.color)
+        {
+            scale *= 1 + 0.15f * (Mathf.Sin(Time.time * RenderGrid.HINT_PULSE_SPEED * 2 * Mathf.PI) + 1) / 2;
+        }
+        transform.localScale = Vector3.one * scale;
     }
 
     void HandleClick()

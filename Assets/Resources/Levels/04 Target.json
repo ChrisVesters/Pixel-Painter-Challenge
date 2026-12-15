@@ -17,6 +17,11 @@
 		0, 1, 1, 1, 1, 1, 1, 1, 0,
 		0, 0, 0, 0, 0, 0, 0, 0, 0
 	],
+	"tutorial": [
+		{"text":"Strokes paint over everything below","strokes":1,"corners":0,"guide":false},
+		{"text":"So start big, then paint on top","strokes":2,"corners":0,"guide":false},
+		{"text":"Keep the bar above a star to earn it","strokes":3,"corners":0,"guide":false}
+	],
 	"solution": [
 		{"color":0,"corners":[{"x":0,"y":0},{"x":8,"y":0},{"x":8,"y":8},{"x":0,"y":8}]},
 		{"color":1,"corners":[{"x":1,"y":1},{"x":7,"y":1},{"x":7,"y":7},{"x":1,"y":7}]},
