@@ -24,6 +24,7 @@ public class LevelManager : MonoBehaviour
 	public TextMeshProUGUI movesLabel;
 
 	private TextAsset[] levels;
+	private LevelList levelList;
 	private LevelData levelData;
 
 	public LevelGame game { get; private set; }
@@ -34,7 +35,24 @@ public class LevelManager : MonoBehaviour
 	public Color? hintColor { get; set; }
 
 	public string levelName => levels[levelIndex].name;
-	public bool hasNext => levelIndex < levels.Length - 1;
+	// Whether the level after this one can be played, which can change by winning.
+	public bool hasNext => levelIndex < levels.Length - 1 && levelList.IsUnlocked(SavedProgress.Load(), levelIndex + 1);
+
+	// The stars still needed to open the pack of the next level, or 0 if it is
+	// open or there is no next level.
+	public int starsForNextPack
+	{
+		get
+		{
+			if (levelIndex >= levels.Length - 1)
+			{
+				return 0;
+			}
+			Progress progress = SavedProgress.Load();
+			int pack = levelList.GetPack(levelIndex + 1);
+			return levelList.IsPackOpen(progress, pack) ? 0 : levelList.Packs[pack].stars - levelList.GetTotalStars(progress);
+		}
+	}
 
 	// The strokes that were used so far.
 	public List<Stroke> strokes { get; } = new();
@@ -52,6 +70,7 @@ public class LevelManager : MonoBehaviour
 		Instance = this;
 
 		levels = LoadLevels();
+		levelList = LoadLevelList(levels);
 #if UNITY_EDITOR
 		string editorLevel = UnityEditor.SessionState.GetString(EDITOR_LEVEL_KEY, "");
 		UnityEditor.SessionState.EraseString(EDITOR_LEVEL_KEY);
@@ -69,12 +88,21 @@ public class LevelManager : MonoBehaviour
 		updateLabels();
 	}
 
-	// The levels are played in the order of their names.
+	// The levels in the order they are played, see LevelList.Sort.
 	public static TextAsset[] LoadLevels()
 	{
-		return Resources.LoadAll<TextAsset>("Levels")
-			.OrderBy(level => level.name, StringComparer.Ordinal)
-			.ToArray();
+		Dictionary<string, TextAsset> levels = Resources.LoadAll<TextAsset>("Levels").ToDictionary(level => level.name);
+		return LevelList.Sort(levels.Keys).Select(name => levels[name]).ToArray();
+	}
+
+	// Every level in its pack, from the files in Resources.
+	public static LevelList LoadLevelList(TextAsset[] levels)
+	{
+		TextAsset packs = Resources.Load<TextAsset>("Packs");
+		return new LevelList(
+			levels.Select(level => level.name).ToArray(),
+			levels.Select(level => LevelData.FromJson(level.text).stars).ToArray(),
+			packs != null ? PackFile.FromJson(packs.text).packs : new LevelPack[0]);
 	}
 
 	public Color[] getPaintColors() {

@@ -1,0 +1,14 @@
+{
+	"packs": [
+		{"name": "First Strokes", "levels": 10, "stars": 0},
+		{"name": "Warming Up", "levels": 10, "stars": 20},
+		{"name": "Getting Sharper", "levels": 10, "stars": 40},
+		{"name": "Layer by Layer", "levels": 10, "stars": 60},
+		{"name": "Cut and Cover", "levels": 10, "stars": 80},
+		{"name": "Fine Lines", "levels": 10, "stars": 100},
+		{"name": "Sharp Eye", "levels": 10, "stars": 120},
+		{"name": "Steady Hand", "levels": 10, "stars": 140},
+		{"name": "Expert", "levels": 10, "stars": 160},
+		{"name": "Masterpieces", "levels": 10, "stars": 180}
+	]
+}

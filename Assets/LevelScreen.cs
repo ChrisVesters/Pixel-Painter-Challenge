@@ -110,7 +110,9 @@ public class LevelScreen : MonoBehaviour
 		LevelGame game = LevelManager.Instance.game;
 		endStars.gameObject.SetActive(won);
 		endStars.Show(game.Stars);
+		int starsNeeded = won ? LevelManager.Instance.starsForNextPack : 0;
 		endLabel.text = !won ? "Out of strokes"
+			: starsNeeded > 0 ? $"Next pack: {starsNeeded} more {(starsNeeded == 1 ? "star" : "stars")}"
 			: game.Stars == LevelData.MAX_STARS ? "Perfect!"
 			: $"3 stars takes {game.StarLimits[0]} strokes";
 		endNextButton.gameObject.SetActive(won && LevelManager.Instance.hasNext);

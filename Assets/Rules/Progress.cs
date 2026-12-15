@@ -5,6 +5,7 @@ using UnityEngine;
 
 // Which levels the player has completed, and in how few strokes. Levels are
 // known by their name, such that adding or reordering levels keeps the progress.
+// LevelList decides from this which levels can be played.
 [Serializable]
 public class Progress
 {
@@ -58,29 +59,6 @@ public class Progress
 		{
 			result.strokes = Math.Min(result.strokes, strokes);
 		}
-	}
-
-	// Levels are unlocked in order: the first one, and every level after a
-	// completed one. A completed level stays unlocked, even if one before it
-	// was added later.
-	public bool IsUnlocked(IReadOnlyList<string> levels, int index)
-	{
-		return index == 0 || IsCompleted(levels[index]) || IsCompleted(levels[index - 1]);
-	}
-
-	// The first level that can be played but is not completed yet, or the last
-	// level if all of them are.
-	public int GetNextLevel(IReadOnlyList<string> levels)
-	{
-		for (int index = 0; index < levels.Count; ++index)
-		{
-			if (IsUnlocked(levels, index) && !IsCompleted(levels[index]))
-			{
-				return index;
-			}
-		}
-
-		return Math.Max(0, levels.Count - 1);
 	}
 
 	private LevelResult Find(string level)

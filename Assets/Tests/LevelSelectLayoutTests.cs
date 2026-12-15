@@ -1,8 +1,12 @@
+using System.Linq;
+
 using NUnit.Framework;
 using UnityEngine;
 
 public class LevelSelectLayoutTests
 {
+	// Packs of different sizes, such that some end in the middle of a row.
+	private static readonly int[] PACKS = { 10, 7, 8 };
 	private const int LEVELS = 25;
 
 	// Width and height, the unsafe area at the left, right, bottom and top, and
@@ -31,18 +35,22 @@ public class LevelSelectLayoutTests
 		}
 		Assert.LessOrEqual(layout.List.yMax, layout.TopBar.yMin);
 
-		float contentHeight = layout.GetContentHeight(LEVELS);
-		for (int index = 0; index < LEVELS; ++index)
+		LevelListPlaces places = layout.PlaceLevels(PACKS);
+		Assert.AreEqual(LEVELS, places.Buttons.Count);
+		Assert.AreEqual(PACKS.Length, places.Headers.Count);
+
+		Rect[] all = places.Headers.Concat(places.Buttons).ToArray();
+		for (int index = 0; index < all.Length; ++index)
 		{
-			Rect button = layout.GetButton(index);
+			Rect button = all[index];
 			Assert.GreaterOrEqual(button.xMin, -0.1f, $"Button {index}");
 			Assert.LessOrEqual(button.xMax, layout.List.width + 0.1f, $"Button {index}");
 			Assert.GreaterOrEqual(button.yMin, 0, $"Button {index}");
-			Assert.LessOrEqual(button.yMax, contentHeight, $"Button {index}");
+			Assert.LessOrEqual(button.yMax, places.Height, $"Button {index}");
 
 			for (int other = 0; other < index; ++other)
 			{
-				Assert.IsFalse(button.Overlaps(layout.GetButton(other)), $"Buttons {other} and {index} overlap");
+				Assert.IsFalse(button.Overlaps(all[other]), $"Parts {other} and {index} overlap");
 			}
 		}
 	}
@@ -51,10 +59,22 @@ public class LevelSelectLayoutTests
 	public void ButtonsAreInOrderFromTheTopLeft()
 	{
 		LevelSelectLayout layout = new(new Vector2(1179, 2556), Rect.MinMaxRect(0, 102, 1179, 2379));
+		LevelListPlaces places = layout.PlaceLevels(new[] { 10 });
 
-		Assert.Less(layout.GetButton(0).x, layout.GetButton(1).x);
-		Assert.AreEqual(layout.GetButton(0).y, layout.GetButton(1).y);
-		Assert.Greater(layout.GetButton(layout.Columns).y, layout.GetButton(0).y);
+		Assert.Less(places.Buttons[0].x, places.Buttons[1].x);
+		Assert.AreEqual(places.Buttons[0].y, places.Buttons[1].y);
+		Assert.Greater(places.Buttons[layout.Columns].y, places.Buttons[0].y);
+	}
+
+	[Test]
+	public void EachPackStartsOnANewRowBelowItsHeader()
+	{
+		LevelSelectLayout layout = new(new Vector2(1179, 2556), Rect.MinMaxRect(0, 102, 1179, 2379));
+		LevelListPlaces places = layout.PlaceLevels(new[] { 4, 4 });
+
+		Assert.AreEqual(places.Buttons[0].x, places.Buttons[4].x);
+		Assert.Greater(places.Headers[1].y, places.Buttons[3].yMax);
+		Assert.Greater(places.Buttons[4].y, places.Headers[1].yMax);
 	}
 
 	[Test]
@@ -62,6 +82,6 @@ public class LevelSelectLayoutTests
 	{
 		LevelSelectLayout layout = new(new Vector2(1179, 2556), Rect.MinMaxRect(0, 0, 1179, 2556));
 
-		Assert.AreEqual(0, layout.GetContentHeight(0));
+		Assert.AreEqual(0, layout.PlaceLevels(new int[0]).Height);
 	}
 }

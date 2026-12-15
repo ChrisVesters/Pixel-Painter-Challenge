@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+
 using UnityEngine;
 
 // Where everything goes on the level select screen. Like in ScreenLayout, sizes
@@ -9,8 +11,13 @@ public class LevelSelectLayout
 	public const float BUTTON_WIDTH = 96;
 	public const float BUTTON_HEIGHT = 128;
 
+	public const float HEADER_HEIGHT = 32;
+
 	private const float MARGIN = 8;
 	private const float SPACING = 10;
+
+	// Extra space above the header of a pack, to separate it from the pack before.
+	private const float PACK_SPACING = 16;
 
 	public float PixelsPerUnit { get; }
 
@@ -33,21 +40,45 @@ public class LevelSelectLayout
 		Columns = Mathf.Max(1, Mathf.FloorToInt((List.width + SPACING) / (BUTTON_WIDTH + SPACING) + 0.001f));
 	}
 
-	// The height of everything in the list, with some space below the last row.
-	public float GetContentHeight(int count)
+	// Where the header of each pack and the button of each level go in the
+	// list, for packs with these numbers of levels. Each pack starts on a new row
+	// below its header. Unlike the other positions, these are relative to the top
+	// left of the list's content, and y goes down.
+	public LevelListPlaces PlaceLevels(IReadOnlyList<int> packSizes)
 	{
-		int rows = (count + Columns - 1) / Columns;
-		return rows == 0 ? 0 : rows * (BUTTON_HEIGHT + SPACING) - SPACING + MARGIN;
-	}
-
-	// The place of a button in the list. Unlike the other positions, this is
-	// relative to the top left of the list's content, and y goes down.
-	public Rect GetButton(int index)
-	{
-		int row = index / Columns;
-		int column = index % Columns;
+		LevelListPlaces places = new();
 		float rowWidth = Columns * (BUTTON_WIDTH + SPACING) - SPACING;
-		float x = (List.width - rowWidth) / 2 + column * (BUTTON_WIDTH + SPACING);
-		return new Rect(x, row * (BUTTON_HEIGHT + SPACING), BUTTON_WIDTH, BUTTON_HEIGHT);
+		float left = (List.width - rowWidth) / 2;
+
+		float y = 0;
+		foreach (int size in packSizes)
+		{
+			places.Headers.Add(new Rect(left, y, rowWidth, HEADER_HEIGHT));
+			y += HEADER_HEIGHT + SPACING;
+
+			for (int index = 0; index < size; ++index)
+			{
+				int row = index / Columns;
+				int column = index % Columns;
+				places.Buttons.Add(new Rect(left + column * (BUTTON_WIDTH + SPACING), y + row * (BUTTON_HEIGHT + SPACING),
+					BUTTON_WIDTH, BUTTON_HEIGHT));
+			}
+
+			int rows = (size + Columns - 1) / Columns;
+			y += rows * (BUTTON_HEIGHT + SPACING) + PACK_SPACING;
+		}
+
+		// Some space below the last row.
+		places.Height = packSizes.Count == 0 ? 0 : y - PACK_SPACING - SPACING + MARGIN;
+		return places;
 	}
+}
+
+public class LevelListPlaces
+{
+	public List<Rect> Headers { get; } = new();
+	public List<Rect> Buttons { get; } = new();
+
+	// The height of everything in the list.
+	public float Height { get; set; }
 }
