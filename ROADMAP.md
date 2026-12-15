@@ -70,7 +70,7 @@ Checked by simulating the drawing and fill rules outside Unity:
 - [x] **Stars (M).** During play a bar above the grid shows the strokes left, with a star at each limit. Replace the single move limit with three per level. Winning within the tightest limit earns 3 stars, the middle one 2, and the loosest 1; going past the loosest loses, as now. Show during play which stars are still within reach, show the stars earned on the end screen, and save the best result per level. The replay test checks that the recorded solution earns 3 stars. Do this before making more levels, since every level needs the three limits.
 - [x] **Interactive tutorial (M).** Built into the first levels. Short hints above the grid in levels 1 to 4; in the first three, the next corner of the solution glows and the paint button to use pulses.
 - [x] **Look, sound and feedback (L).** Fill animation, completed picture reveal, sound effects, vibration, and settings to turn them off. The sounds are generated tones for now; real sound files can replace them in `Feedback`. The settings are only on the level select screen.
-- [ ] **More levels (L).** Aim for 40 to 60, grouped into themed packs with rising difficulty.
+- [ ] **More levels (L).** Aim for 40 to 60, grouped into themed packs with rising difficulty. There are 31 so far, ordered by the number of strokes; packs are not built yet.
 
 **Done when** testers finish the first pack and choose to start the next.
 
