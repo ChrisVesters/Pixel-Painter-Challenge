@@ -82,10 +82,9 @@ Testers find the game too easy. Mostly because any outline can be painted in one
 
 - [x] **No undo (S).** A painted stroke is final; only restarting goes back. Corners of the outline in progress can still be removed by tapping the last one. The undo buttons are gone from the top bar and the end panel, and the tutorial says to tap the last corner or to restart.
 - [x] **Restrict the shapes (M).** Strokes must be convex. `Outline` refuses an inward corner while drawing and says why, like a blocked line, and `Tools/levels/outline.py` follows it. The 12 levels with concave solutions got new ones, with the same pictures and 1 to 5 strokes more; Heart and Fish are now designed in `Tools/levels` too. Tulip (7 strokes) is now out of order by difficulty.
-- [x] **Tighter star limits (S).** 1 star at the solution +2 instead of +3, for all 100 levels and as the default for new ones, so a level is lost after two strokes too many. Still to do after testing: when testers beat a 3-star limit, lower it to their result, as the limits come from recorded solutions that are not proven to be the shortest.
+- [x] **Tighter star limits (S).** 1 star at the solution +2 instead of +3, for all 100 levels and as the default for new ones, so a level is lost after two strokes too many. `solve.py` already lowered 16 of them. Still to do after testing: when testers beat a 3-star limit, lower it to their result.
 - [x] **Stars unlock packs (S).** Each pack of 10 opens at a total number of stars: 2 per level before it on average (0, 20, 40 … 180), set per pack in `Packs.json`. In an open pack the levels unlock in order. The level select screen shows each pack with its stars, or the stars still needed; the end panel says how many more stars the next pack needs instead of showing Next. Tune the numbers after testing.
-- [ ] **Levels built around the order (M).** Instead of "background first, details on top", design pictures where the obvious order costs strokes: the same color at several depths (A, then B, then A again, as in chain links or a weave), details thinner than a stroke that only appear by painting around them, and white cells that are cheaper to leave than to paint back. In `Tools/levels`, check that the obvious approach needs more strokes than the intended one.
-- [ ] **Rules per level (M).** Optional settings in the level file, so a pack can introduce one: at most N corners per stroke, no diagonal lines, locked cells that can not be painted over once correct, or a number of strokes per color.
+- [x] **Levels built around the order (M).** Levels 32 to 100 were designed with the order as the puzzle: details cut out of bigger shapes, one-cell lines left over from larger strokes, things behind and in front of each other. `Tools/levels/solve.py` searches backwards from the picture for shorter solutions than the recorded one. It found them for 16 levels (1 or 2 strokes shorter), which now use them, so their 3-star limits are lower. It can miss solutions: for 12 levels it does not even find the recorded one, so testers can still beat a limit.
 
 **Done when** testers need more than one try for most 3-star results after the first pack, without getting stuck.
 
@@ -98,7 +97,7 @@ Testers find the game too easy. Mostly because any outline can be painted in one
 
 ## Later, if the game proves itself
 
-Daily puzzle, player-made levels and sharing, hints based on recorded solutions, symmetry as a mechanic, tablet and web versions.
+Daily puzzle, player-made levels and sharing, hints based on recorded solutions, symmetry as a mechanic, tablet and web versions. Rules per level: optional settings in the level file, so a pack can introduce one: at most N corners per stroke, no diagonal lines, locked cells that can not be painted over once correct, or a number of strokes per color.
 
 ## Decisions
 

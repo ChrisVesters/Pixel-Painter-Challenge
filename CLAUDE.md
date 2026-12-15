@@ -34,9 +34,10 @@ New levels can also be designed in code with the Python scripts in `Tools/levels
 python3 Tools/levels/designs.py preview "26 Rainbow"   # print pictures as letters
 python3 Tools/levels/designs.py write                  # save new designs as level files
 python3 Tools/levels/check_port.py                     # check outline.py against every level file
+python3 Tools/levels/solve.py ["41 Chain"]             # look for solutions shorter than the recorded ones
 ```
 
-`outline.py` is a port of `Outline`'s line and fill rules; if those change in C#, change it too and run `check_port.py`. `write` skips existing files unless given `--force`, which would undo edits made in the Levels window.
+`outline.py` is a port of `Outline`'s line and fill rules; if those change in C#, change it too and run `check_port.py`. `write` skips existing files unless given `--force`, which would undo edits made in the Levels window. `solve.py` searches backwards from the picture for shorter solutions (several minutes for all levels); it can miss one, so finding none proves nothing. A shorter solution means the 3-star limit is too loose: make it the level's solution.
 
 ## Architecture
 
