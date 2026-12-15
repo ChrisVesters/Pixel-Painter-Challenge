@@ -7,8 +7,6 @@ using TMPro;
 // The buttons and messages around the grid, and the panel that is shown when the level is over.
 public class LevelScreen : MonoBehaviour
 {
-	private const string SYMBOLS_KEY = "ShowSymbols";
-
 	public RenderGrid grid;
 	public CanvasSetup paintButtons;
 
@@ -88,14 +86,13 @@ public class LevelScreen : MonoBehaviour
 
 	private void ToggleSymbols()
 	{
-		PlayerPrefs.SetInt(SYMBOLS_KEY, PlayerPrefs.GetInt(SYMBOLS_KEY) == 0 ? 1 : 0);
-		PlayerPrefs.Save();
+		GameSettings.Symbols = !GameSettings.Symbols;
 		ShowSymbols();
 	}
 
 	private void ShowSymbols()
 	{
-		bool show = PlayerPrefs.GetInt(SYMBOLS_KEY) != 0;
+		bool show = GameSettings.Symbols;
 		symbolsLabel.text = show ? "Symbols: on" : "Symbols: off";
 		grid.ShowSymbols(show);
 		paintButtons.ShowSymbols(show);

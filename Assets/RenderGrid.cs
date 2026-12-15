@@ -57,6 +57,25 @@ public class RenderGrid : MonoBehaviour
 	// The cell that the tutorial points at.
 	private Vector2Int? hintCell = null;
 
+	// Until when the fill and reveal animations run.
+	private float busyUntil;
+
+	// A cell of the last stroke that still has to pop in.
+	private class CellAnimation
+	{
+		public Vector2Int Cell;
+		public float Start;
+		public bool Started;
+	}
+
+	private readonly List<CellAnimation> cellAnimations = new();
+
+	// The cells of the stroke that is being painted, to animate them.
+	private HashSet<Vector2Int> paintedShape = null;
+
+	// When the borders started to fade, once the picture is complete.
+	private float? revealStart = null;
+
 	// Why the line that was last drawn is not allowed.
 	public LineProblem Problem { get; private set; } = LineProblem.None;
 
@@ -141,6 +160,9 @@ public class RenderGrid : MonoBehaviour
 
 	void Update()
 	{
+		AnimateCells();
+		AnimateReveal();
+
 		if (hintCell.HasValue)
 		{
 			float pulse = (Mathf.Sin(Time.time * HINT_PULSE_SPEED * 2 * Mathf.PI) + 1) / 2;
@@ -193,6 +215,7 @@ public class RenderGrid : MonoBehaviour
 		{
 			outline.Add(cell);
 			outlineChanged = true;
+			Feedback.Play(FeedbackEvent.Corner);
 		}
 	}
 
@@ -218,16 +241,23 @@ public class RenderGrid : MonoBehaviour
 			if (isTap && !startedOutline)
 			{
 				outline.RemoveLast();
+				Feedback.Play(FeedbackEvent.Corner);
 			}
 		}
 		else if (outline.IsClosedBy(cell))
 		{
+			paintedShape = outline.GetShape();
 			LevelManager.Instance.paint(outline);
 			CancelOutline();
 		}
 		else if (outline.CanAdd(cell))
 		{
 			outline.Add(cell);
+			Feedback.Play(FeedbackEvent.Corner);
+		}
+		else if (Problem != LineProblem.None)
+		{
+			Feedback.Play(FeedbackEvent.Blocked);
 		}
 	}
 
@@ -344,13 +374,124 @@ public class RenderGrid : MonoBehaviour
 		tilemap.SetTile(new Vector3Int(cell.x, cell.y, Z_LAYER_SYMBOL), null);
 	}
 
+	// After a stroke the cells pop in, spreading from the middle of the shape.
+	// After an undo they change at once.
 	private void DrawColors()
 	{
+		FinishCellAnimations();
+		busyUntil = Time.time;
+
+		if (paintedShape != null && GameSettings.Animations)
+		{
+			Dictionary<Vector2Int, float> delays = AnimationTiming.GetFillDelays(paintedShape);
+			foreach (KeyValuePair<Vector2Int, float> delay in delays)
+			{
+				cellAnimations.Add(new CellAnimation { Cell = delay.Key, Start = Time.time + delay.Value });
+			}
+			busyUntil += AnimationTiming.GetFillDuration(delays);
+		}
+		paintedShape = null;
+
+		HashSet<Vector2Int> animated = new();
+		foreach (CellAnimation animation in cellAnimations)
+		{
+			animated.Add(animation.Cell);
+		}
 		foreach (Vector2Int cell in game.Bounds.allPositionsWithin)
 		{
-			tilemap.SetColor(new Vector3Int(cell.x, cell.y, Z_LAYER_FILL), game.GetColor(cell));
+			if (!animated.Contains(cell))
+			{
+				tilemap.SetColor(new Vector3Int(cell.x, cell.y, Z_LAYER_FILL), game.GetColor(cell));
+				DrawSymbol(cell);
+			}
 		}
-		DrawSymbols();
+		// Hides the symbols below the outline again.
+		outlineChanged = true;
+
+		if (game.State == LevelState.Won)
+		{
+			StartReveal();
+		}
+	}
+
+	private void AnimateCells()
+	{
+		for (int index = cellAnimations.Count - 1; index >= 0; --index)
+		{
+			CellAnimation animation = cellAnimations[index];
+			float progress = (Time.time - animation.Start) / AnimationTiming.CELL_DURATION;
+			if (progress < 0)
+			{
+				continue;
+			}
+
+			Vector3Int position = new(animation.Cell.x, animation.Cell.y, Z_LAYER_FILL);
+			if (!animation.Started)
+			{
+				animation.Started = true;
+				tilemap.SetColor(position, game.GetColor(animation.Cell));
+				DrawSymbol(animation.Cell);
+			}
+
+			if (progress >= 1)
+			{
+				tilemap.SetTransformMatrix(position, Matrix4x4.identity);
+				cellAnimations.RemoveAt(index);
+			}
+			else
+			{
+				tilemap.SetTransformMatrix(position, Matrix4x4.Scale(Vector3.one * AnimationTiming.GetPopScale(progress)));
+			}
+		}
+	}
+
+	private void FinishCellAnimations()
+	{
+		foreach (CellAnimation animation in cellAnimations)
+		{
+			Vector3Int position = new(animation.Cell.x, animation.Cell.y, Z_LAYER_FILL);
+			tilemap.SetTransformMatrix(position, Matrix4x4.identity);
+			tilemap.SetColor(position, game.GetColor(animation.Cell));
+		}
+		cellAnimations.Clear();
+	}
+
+	// Once the picture is complete, the borders fade away to show it, in a
+	// sweep that starts when the last stroke has filled.
+	private void StartReveal()
+	{
+		revealStart = busyUntil;
+		if (GameSettings.Animations)
+		{
+			busyUntil += AnimationTiming.RevealDuration;
+		}
+		else
+		{
+			revealStart -= AnimationTiming.RevealDuration;
+		}
+		AnimateReveal();
+	}
+
+	private void AnimateReveal()
+	{
+		if (!revealStart.HasValue)
+		{
+			return;
+		}
+
+		float elapsed = Time.time - revealStart.Value;
+		foreach (Vector2Int cell in game.Bounds.allPositionsWithin)
+		{
+			float progress = (elapsed - AnimationTiming.GetRevealDelay(cell, game.Bounds)) / AnimationTiming.FADE_DURATION;
+			Color color = game.GetTargetColor(cell);
+			color.a = 1 - Mathf.Clamp01(progress);
+			tilemap.SetColor(new Vector3Int(cell.x, cell.y, Z_LAYER_BORDER), color);
+		}
+
+		if (elapsed >= AnimationTiming.RevealDuration)
+		{
+			revealStart = null;
+		}
 	}
 
 	private void DrawSymbols()

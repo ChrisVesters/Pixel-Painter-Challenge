@@ -89,6 +89,12 @@ public class LevelManager : MonoBehaviour
 			color = Array.IndexOf(levelData.colors, currentColor),
 			corners = outline.Corners.ToArray()
 		});
+		Feedback.Play(game.State switch
+		{
+			LevelState.Won => FeedbackEvent.Win,
+			LevelState.Lost => FeedbackEvent.Lose,
+			_ => FeedbackEvent.Paint
+		});
 		handleChange();
 	}
 
@@ -96,6 +102,7 @@ public class LevelManager : MonoBehaviour
 	{
 		game.Undo();
 		strokes.RemoveAt(strokes.Count - 1);
+		Feedback.Play(FeedbackEvent.Undo);
 		handleChange();
 	}
 

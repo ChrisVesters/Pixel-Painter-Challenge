@@ -12,6 +12,8 @@ public class LevelSelect : MonoBehaviour
 	public RectTransform title;
 	public ScrollRect list;
 	public LevelButton buttonPrefab;
+	public SettingsPanel settings;
+	public RectTransform settingsButton;
 
 	private readonly List<LevelButton> buttons = new();
 
@@ -43,10 +45,17 @@ public class LevelSelect : MonoBehaviour
 
 	void Update()
 	{
-		// The back button on Android.
+		// The back button on Android closes the settings, or else the game.
 		if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
 		{
-			Application.Quit();
+			if (settings.IsOpen)
+			{
+				settings.Close();
+			}
+			else
+			{
+				Application.Quit();
+			}
 		}
 	}
 
@@ -68,6 +77,7 @@ public class LevelSelect : MonoBehaviour
 
 		title.anchoredPosition = layout.TopBar.center;
 		title.sizeDelta = layout.TopBar.size;
+		settingsButton.anchoredPosition = new Vector2(layout.TopBar.xMax - settingsButton.rect.width / 2, layout.TopBar.center.y);
 
 		RectTransform listTransform = (RectTransform)list.transform;
 		listTransform.anchoredPosition = layout.List.center;
