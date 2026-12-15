@@ -13,6 +13,7 @@ public class LevelButton : MonoBehaviour
 	public RawImage picture;
 	public TextMeshProUGUI nameLabel;
 	public TextMeshProUGUI statusLabel;
+	public StarRow stars;
 
 	private Texture2D texture;
 
@@ -22,18 +23,20 @@ public class LevelButton : MonoBehaviour
 		button.interactable = unlocked;
 		picture.gameObject.SetActive(unlocked);
 
-		if (!unlocked)
+		// The stars of the best result, which follow the limits of the level
+		// if those change. Otherwise whether the level can be played.
+		stars.gameObject.SetActive(bestStrokes.HasValue);
+		statusLabel.gameObject.SetActive(!bestStrokes.HasValue);
+		statusLabel.text = unlocked ? "New" : "Locked";
+		if (bestStrokes.HasValue)
 		{
-			statusLabel.text = "Locked";
-			return;
+			stars.Show(data.GetStars(bestStrokes.Value));
 		}
 
-		statusLabel.text = bestStrokes switch
+		if (!unlocked)
 		{
-			null => "New",
-			1 => "Best: 1 stroke",
-			_ => $"Best: {bestStrokes} strokes"
-		};
+			return;
+		}
 
 		texture = TargetPreview.CreateTexture(new LevelGame(data));
 		picture.texture = texture;

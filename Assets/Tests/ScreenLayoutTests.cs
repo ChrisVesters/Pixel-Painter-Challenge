@@ -23,7 +23,7 @@ public class ScreenLayoutTests
 			Assert.AreEqual(isWide.Value, layout.IsWide);
 		}
 
-		Rect[] areas = { layout.TopBar, layout.Preview, layout.Left, layout.Right, layout.Message, layout.Grid, layout.Bottom };
+		Rect[] areas = { layout.TopBar, layout.Preview, layout.Left, layout.Right, layout.Track, layout.Message, layout.Grid, layout.Bottom };
 		for (int index = 0; index < areas.Length; ++index)
 		{
 			Rect area = areas[index];

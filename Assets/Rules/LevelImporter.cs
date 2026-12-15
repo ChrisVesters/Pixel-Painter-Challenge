@@ -10,7 +10,7 @@ public static class LevelImporter
 	public const int MAX_SIZE = 32;
 	public const int MAX_COLORS = 8;
 
-	// Plenty, until there is a solution to base the real number on.
+	// Plenty, until there is a solution to base the star limits on.
 	public const int DEFAULT_MOVES = 50;
 
 	// The pixels are from left to right and bottom to top, like in a texture.
@@ -46,7 +46,7 @@ public static class LevelImporter
 		{
 			width = width,
 			height = height,
-			moves = DEFAULT_MOVES,
+			stars = new[] { DEFAULT_MOVES, DEFAULT_MOVES, DEFAULT_MOVES },
 			colors = colors.ToArray(),
 			grid = grid
 		};

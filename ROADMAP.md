@@ -67,7 +67,7 @@ Checked by simulating the drawing and fill rules outside Unity:
 ## Phase 5: A game to come back to
 
 - [x] **Level select and saved progress (M).** The game starts on a level select screen. Levels unlock in order, show their picture once unlocked and the fewest strokes once completed. Progress is saved per level name, so adding levels keeps it. The Levels window can reset it.
-- [ ] **Stars (M).** Replace the single move limit with three per level. Winning within the tightest limit earns 3 stars, the middle one 2, and the loosest 1; going past the loosest loses, as now. Show during play which stars are still within reach, show the stars earned on the end screen, and save the best result per level. The replay test checks that the recorded solution earns 3 stars. Do this before making more levels, since every level needs the three limits.
+- [x] **Stars (M).** During play a bar above the grid shows the strokes left, with a star at each limit. Replace the single move limit with three per level. Winning within the tightest limit earns 3 stars, the middle one 2, and the loosest 1; going past the loosest loses, as now. Show during play which stars are still within reach, show the stars earned on the end screen, and save the best result per level. The replay test checks that the recorded solution earns 3 stars. Do this before making more levels, since every level needs the three limits.
 - [ ] **Interactive tutorial (M).** Built into the first levels.
 - [ ] **Look, sound and feedback (L).** Fill animation, completed picture reveal, sound effects, vibration, and settings to turn them off.
 - [ ] **More levels (L).** Aim for 40 to 60, grouped into themed packs with rising difficulty.
@@ -93,6 +93,6 @@ Daily puzzle, player-made levels and sharing, hints based on recorded solutions,
 | What happens when moves run out? | Phase 1 | **Decided:** a panel with "undo" and "restart". |
 | Tap corners or drag? | Phase 4 | **Decided:** both work. Watch which one testers use. |
 | Android, iOS or both first? | Phase 4 | The phone you own; testing is easiest there. |
-| Star limits for the first levels? | Stars | **Decided:** 3 stars at the recorded solution, 2 with one stroke more, 1 with three more. |
+| Star limits for the first levels? | Stars | **Decided:** 3 stars at the recorded solution, 2 with one stroke more, 1 with three more. This is also the default for new levels. |
 | What are stars used for? | After stars work | Open. Only collect and show them at first. |
 | Free, paid or ads? | Phase 6 | Decide after the fun check. Ads add privacy and consent work. |

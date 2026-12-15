@@ -10,7 +10,11 @@ public class LevelData
 	public int width;
 	public int height;
 
-	public int moves;
+	public const int MAX_STARS = 3;
+
+	// The most strokes to win the level with 3, 2 and 1 stars. Using up the
+	// last limit without completing the picture loses.
+	public int[] stars = new int[0];
 
 	// The colors the player can use.
 	public Color[] colors;
@@ -19,8 +23,33 @@ public class LevelData
 	// the rows from bottom to top.
 	public int[] grid;
 
-	// A way to win the level within the number of moves.
+	// A way to win the level, with 3 stars.
 	public Stroke[] solution = new Stroke[0];
+
+	// The stars for winning with this many strokes.
+	public int GetStars(int strokes)
+	{
+		return stars.Count(limit => strokes <= limit);
+	}
+
+	// The limits for a solution of the given length: the solution itself for 3
+	// stars, one stroke more for 2 and three more for 1.
+	public static int[] GetDefaultStars(int solutionLength)
+	{
+		return new[] { solutionLength, solutionLength + 1, solutionLength + 3 };
+	}
+
+	// Makes the limits valid: at least the length of the solution for 3 stars,
+	// and never fewer strokes for fewer stars.
+	public void FixStars()
+	{
+		int minimum = Math.Max(1, solution.Length);
+		for (int index = 0; index < stars.Length; ++index)
+		{
+			stars[index] = Math.Max(stars[index], minimum);
+			minimum = stars[index];
+		}
+	}
 
 	public static LevelData FromJson(string json)
 	{
@@ -38,7 +67,7 @@ public class LevelData
 		return "{\n"
 			+ $"\t\"width\": {width},\n"
 			+ $"\t\"height\": {height},\n"
-			+ $"\t\"moves\": {moves},\n"
+			+ $"\t\"stars\": [{string.Join(", ", stars)}],\n"
 			+ $"\t\"colors\": {ToJsonList(colors.Select(color => JsonUtility.ToJson(color)).ToArray())},\n"
 			+ $"\t\"grid\": {ToJsonList(rows)},\n"
 			+ $"\t\"solution\": {ToJsonList(solution.Select(stroke => JsonUtility.ToJson(stroke)).ToArray())}\n"

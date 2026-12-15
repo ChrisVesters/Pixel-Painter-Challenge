@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Unity **6000.7.0f1** 2D puzzle game (created from the mobile 2D template). The player has to paint a grid so that it matches a pixel art image, using a limited number of strokes. A stroke is one closed shape: the player outlines it on the grid, and every cell on or inside the outline is painted with the currently selected color, including cells that were already correct. The puzzle is therefore finding shapes, and an order to overpaint them in, that reproduce the image within the stroke limit.
 
-Strokes are called "moves" in the code and level file. The target image is shown as the colored border of each cell. Planned work and open design decisions are in `ROADMAP.md`.
+Strokes are often called "moves" in the code. Each level has three stroke limits: winning within the first earns 3 stars, within the second 2 and within the third 1; using up the third without completing the picture loses. The target image is shown as the colored border of each cell. Planned work and open design decisions are in `ROADMAP.md`.
 
 ## Commands
 
@@ -35,13 +35,15 @@ UNITY=/Applications/Unity/Hub/Editor/6000.7.0f1/Unity.app/Contents/MacOS/Unity
 Rendering uses the Universal Render Pipeline with the 2D renderer, configured by `Assets/Settings/URP.asset` and `Renderer2D.asset`. Custom shaders and materials must be URP-compatible.
 
 - **`Outline`** (rules) is the shape being drawn: which corners are allowed (and otherwise why not, as a `LineProblem`), and which cells the closed shape covers.
-- **`LevelGame`** (rules) is the state of a level: target and current colors, correct cells, moves left, undo and won/lost.
+- **`LevelGame`** (rules) is the state of a level: target and current colors, correct cells, strokes used, the stars still in reach or earned, undo and won/lost.
 - **`LevelManager`** is the singleton that loads the current level in `Awake` and owns the `LevelGame`, the selected color and the strokes used so far. The current level is a static index, because restarting and going to the next level reload the scene; `LevelManager.Play` sets it and loads the scene. Winning saves the result through `SavedProgress`. Everything else reads `LevelManager.Instance` from `Start` or later, so keep that ordering. Change the game through its `paint` and `undo`, not directly on `LevelGame`, so that the labels update and the `changed` event fires.
 - **`RenderGrid`** (on the Tilemap) draws the grid and turns taps and drags into an `Outline`. It uses the Input System's `Pointer.current`, which covers mouse, pen and touch; the old `Input` class is disabled.
 - **`LevelScreen`** (on the Canvas) handles the undo, restart, symbols and levels buttons, the Android back button, the message about blocked lines and the end panel.
 - **`LevelLayout`** (on the Canvas) places the grid and all UI whenever the screen size or safe area changes, using the areas calculated by `ScreenLayout` (rules). Positions set in the scene are therefore overwritten: change the layout in `ScreenLayout`. It also sets the canvas scale and camera size such that one canvas unit equals one world unit, so do not add a `CanvasScaler`, and keep the camera and the grid outside the Canvas object, where they would be scaled as well.
 - **`CanvasSetup`** instantiates one `Paint` prefab button per level color; **`ColorPicker`** on that prefab sets `LevelManager.currentColor` from the button's image color.
 - **`Symbols`** maps each color to a tile in `Assets/Resources/Symbols/`, by its position in the palette. There must be at least `LevelImporter.MAX_COLORS` of them.
+- **`StrokeTrack`** (above the grid) shows the strokes left as a bar that starts full at the 1-star limit and shrinks per stroke, with a star at each star limit. It builds its parts in code, since their number depends on the level.
+- **`StarRow`** colors a row of star images; it is used in the end panel and on the level buttons.
 - **`LevelSelect`** (on the Canvas of `LevelSelect.unity`) lists every level with a `LevelButton` from `Assets/Prefabs/`, and places them like `LevelLayout` does, using `LevelSelectLayout` (rules) with the same pixels per unit as the level screen.
 - **`Progress`** (rules) is which levels were completed and in how few strokes, keyed by level name, and which levels are unlocked: the first, and every one after a completed level. **`SavedProgress`** stores it as JSON in `PlayerPrefs`.
 - **`LevelsWindow`** (editor only, menu **Pixel Painter > Levels**) plays a chosen level, imports a PNG, saves the strokes of a won level as its solution and resets the saved progress. Playing from it skips the lock.
@@ -66,9 +68,10 @@ Lines must be horizontal, vertical or exactly 45° and may not cross earlier one
 
 Every file in `Assets/Resources/Levels/` is a level, played in the order of the file names, which are also shown to the player. They are deserialized into `LevelData` with `JsonUtility`, and written by `LevelData.ToJson` to keep them readable:
 
-- `width`, `height` and `moves`.
+- `width` and `height`.
+- `stars`: the most strokes for 3, 2 and 1 stars, never decreasing. The first saved solution sets them to its length, +1 and +3; `LevelData.FixStars` keeps them valid when edited in the Levels window.
 - `colors`: the palette, also used for the paint buttons.
 - `grid`: a flat row-major array of palette indices. The first row in the file is the **bottom** row on screen.
-- `solution`: strokes that win the level, each with a palette index and its corners.
+- `solution`: strokes that win the level with 3 stars, each with a palette index and its corners.
 
 The smallest stroke is a triangle of 3 cells, so thinner details are only possible by painting around them, and some images have no solution at all.

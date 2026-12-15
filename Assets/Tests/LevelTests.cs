@@ -31,6 +31,7 @@ public class LevelTests
 		}
 
 		Assert.AreEqual(LevelState.Won, game.State);
+		Assert.AreEqual(LevelData.MAX_STARS, game.Stars, "The solution must earn 3 stars");
 	}
 
 	[TestCaseSource(nameof(Levels))]

@@ -1,5 +1,6 @@
 using System;
 using System.IO;
+using System.Linq;
 
 using UnityEditor;
 using UnityEditor.SceneManagement;
@@ -77,11 +78,13 @@ public class LevelsWindow : EditorWindow
 		EditorGUILayout.LabelField($"{data.width} x {data.height}", GUILayout.Width(60));
 		EditorGUILayout.LabelField(data.solution.Length == 0 ? "No solution" : $"Solved in {data.solution.Length}", GUILayout.Width(80));
 
-		EditorGUILayout.LabelField("Moves", GUILayout.Width(42));
-		int moves = EditorGUILayout.DelayedIntField(data.moves, GUILayout.Width(36));
-		if (moves != data.moves)
+		// The most strokes for 3, 2 and 1 stars.
+		EditorGUILayout.LabelField(new GUIContent("Stars", "The most strokes for 3, 2 and 1 stars"), GUILayout.Width(36));
+		int[] stars = data.stars.Select(limit => EditorGUILayout.DelayedIntField(limit, GUILayout.Width(28))).ToArray();
+		if (!stars.SequenceEqual(data.stars))
 		{
-			data.moves = Math.Max(moves, Math.Max(1, data.solution.Length));
+			data.stars = stars;
+			data.FixStars();
 			Save(level.name, data);
 		}
 
@@ -118,7 +121,7 @@ public class LevelsWindow : EditorWindow
 		try
 		{
 			string levelName = Import(path);
-			EditorUtility.DisplayDialog("Level imported", $"Created {levelName}. Play it and save your solution to set the number of moves.", "OK");
+			EditorUtility.DisplayDialog("Level imported", $"Created {levelName}. Play it and save your solution to set the star limits.", "OK");
 		}
 		catch (Exception exception) when (exception is ArgumentException || exception is IOException)
 		{
@@ -158,12 +161,14 @@ public class LevelsWindow : EditorWindow
 	{
 		LevelData data = LevelData.FromJson(File.ReadAllText(GetPath(levelName)));
 
-		// The first solution replaces the default number of moves, with one to spare.
+		// The first solution replaces the default limits. Later ones keep them,
+		// but a longer solution must still earn 3 stars.
 		if (data.solution.Length == 0)
 		{
-			data.moves = solution.Length + 1;
+			data.stars = LevelData.GetDefaultStars(solution.Length);
 		}
 		data.solution = solution;
+		data.FixStars();
 		Save(levelName, data);
 	}
 

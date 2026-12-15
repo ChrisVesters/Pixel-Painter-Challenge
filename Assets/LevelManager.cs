@@ -132,6 +132,8 @@ public class LevelManager : MonoBehaviour
 	private void updateLabels()
 	{
 		cellsLabel.text = game.CorrectCells + "/" + game.TotalCells;
-		movesLabel.text = game.MovesLeft.ToString();
+		// How many strokes are left before a star is lost. StrokeTrack shows the rest.
+		int movesLeft = game.MovesLeftForStars;
+		movesLabel.text = movesLeft == 1 ? "1 stroke left" : $"{movesLeft} strokes left";
 	}
 }

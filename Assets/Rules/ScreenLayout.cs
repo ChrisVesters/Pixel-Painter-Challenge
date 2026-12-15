@@ -10,6 +10,7 @@ public class ScreenLayout
 
 	private const float MARGIN = 8;
 	private const float MESSAGE_HEIGHT = 24;
+	private const float TRACK_HEIGHT = 34;
 
 	// Has space for the paint buttons, or for the panel at the end of the level.
 	private const float BOTTOM_HEIGHT = 108;
@@ -20,7 +21,7 @@ public class ScreenLayout
 	// The minimum width next to the preview, or next to the grid on a wide screen.
 	private const float SIDE_WIDTH = 106;
 
-	private const float FIXED_HEIGHT = TOP_BAR_HEIGHT + MESSAGE_HEIGHT + GRID_SIZE + BOTTOM_HEIGHT + 2 * MARGIN;
+	private const float FIXED_HEIGHT = TOP_BAR_HEIGHT + TRACK_HEIGHT + MESSAGE_HEIGHT + GRID_SIZE + BOTTOM_HEIGHT + 2 * MARGIN;
 	private static readonly Vector2 TALL_SIZE = new(GRID_SIZE + 2 * MARGIN, FIXED_HEIGHT + MIN_PREVIEW_SIZE + MARGIN);
 	private static readonly Vector2 WIDE_SIZE = new(GRID_SIZE + 2 * (SIDE_WIDTH + 2 * MARGIN), FIXED_HEIGHT);
 
@@ -35,6 +36,9 @@ public class ScreenLayout
 	// For the numbers and the symbols button.
 	public Rect Left { get; }
 	public Rect Right { get; }
+
+	// The strokes that are left, and the star limits.
+	public Rect Track { get; }
 
 	public Rect Message { get; }
 	public Rect Grid { get; }
@@ -74,6 +78,7 @@ public class ScreenLayout
 		}
 		top -= gap;
 
+		Track = FromTop(centerX, ref top, GRID_SIZE, TRACK_HEIGHT);
 		Message = FromTop(centerX, ref top, GRID_SIZE, MESSAGE_HEIGHT);
 		Grid = FromTop(centerX, ref top, GRID_SIZE, GRID_SIZE);
 		Bottom = new Rect(centerX - GRID_SIZE / 2, top - BOTTOM_HEIGHT, GRID_SIZE, BOTTOM_HEIGHT);

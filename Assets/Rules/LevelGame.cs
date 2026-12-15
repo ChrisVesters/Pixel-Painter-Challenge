@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 
 using UnityEngine;
 
@@ -19,7 +20,26 @@ public class LevelGame
 
 	public RectInt Bounds { get; }
 	public LevelState State { get; private set; } = LevelState.Playing;
-	public int MovesLeft { get; private set; }
+	public int MovesUsed { get; private set; }
+
+	// The most strokes for 3, 2 and 1 stars.
+	public IReadOnlyList<int> StarLimits { get; }
+
+	// Strokes left before the level is lost.
+	public int MovesLeft => StarLimits[StarLimits.Count - 1] - MovesUsed;
+
+	// The stars that were earned, or while playing the stars that can still be
+	// earned, which needs at least one more stroke.
+	public int Stars => State switch
+	{
+		LevelState.Won => StarLimits.Count(limit => MovesUsed <= limit),
+		LevelState.Lost => 0,
+		_ => StarLimits.Count(limit => MovesUsed < limit)
+	};
+
+	// Strokes left before a star is lost, or before the level is lost if only
+	// one star is left.
+	public int MovesLeftForStars => Stars == 0 ? 0 : StarLimits[StarLimits.Count - Stars] - MovesUsed;
 	public int CorrectCells { get; private set; }
 	public int TotalCells => Bounds.width * Bounds.height;
 	public bool CanUndo => lastStroke != null && State != LevelState.Won;
@@ -34,7 +54,13 @@ public class LevelGame
 	public LevelGame(LevelData data)
 	{
 		Bounds = new RectInt(0, 0, data.width, data.height);
-		MovesLeft = data.moves;
+
+		if (data.stars == null || data.stars.Length != LevelData.MAX_STARS || data.stars[0] < 1
+			|| data.stars.Zip(data.stars.Skip(1), (fewer, more) => fewer > more).Any(wrong => wrong))
+		{
+			throw new ArgumentException($"Level needs {LevelData.MAX_STARS} star limits of at least 1, from most to fewest stars");
+		}
+		StarLimits = data.stars.ToArray();
 
 		if (data.grid.Length != TotalCells)
 		{
@@ -77,7 +103,7 @@ public class LevelGame
 			lastStroke.TryAdd(cell, colors[cell]);
 			SetColor(cell, color);
 		}
-		--MovesLeft;
+		++MovesUsed;
 
 		// Check for a win first: the last move can still complete the picture.
 		if (CorrectCells == TotalCells)
@@ -104,7 +130,7 @@ public class LevelGame
 		}
 
 		lastStroke = null;
-		++MovesLeft;
+		--MovesUsed;
 		State = LevelState.Playing;
 	}
 

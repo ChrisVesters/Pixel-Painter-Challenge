@@ -133,8 +133,79 @@ public class LevelGameTests
 		Assert.AreEqual(LevelState.Won, game.State);
 	}
 
-	// Creates a level of 2 by 2 cells, from left to right and bottom to top.
+	[Test]
+	public void StarsAreLostWhenTheirLimitCanNoLongerBeMet()
+	{
+		LevelGame game = Create(new[] { 1, 2, 4 }, Color.red, Color.red, Color.red, Color.red);
+		Assert.AreEqual(3, game.Stars);
+		Assert.AreEqual(1, game.MovesLeftForStars);
+
+		game.Paint(ALL, Color.blue);
+		Assert.AreEqual(2, game.Stars);
+		Assert.AreEqual(1, game.MovesLeftForStars);
+
+		game.Paint(ALL, Color.blue);
+		Assert.AreEqual(1, game.Stars);
+		Assert.AreEqual(2, game.MovesLeftForStars);
+		Assert.AreEqual(2, game.MovesLeft);
+	}
+
+	[TestCase(1, 3)]
+	[TestCase(2, 2)]
+	[TestCase(3, 1)]
+	[TestCase(4, 1)]
+	public void WinningEarnsTheStarsWithinTheirLimit(int strokes, int stars)
+	{
+		LevelGame game = Create(new[] { 1, 2, 4 }, Color.red, Color.red, Color.red, Color.red);
+		for (int stroke = 1; stroke < strokes; ++stroke)
+		{
+			game.Paint(ALL, Color.blue);
+		}
+		game.Paint(ALL, Color.red);
+
+		Assert.AreEqual(LevelState.Won, game.State);
+		Assert.AreEqual(strokes, game.MovesUsed);
+		Assert.AreEqual(stars, game.Stars);
+	}
+
+	[Test]
+	public void LosingEarnsNoStars()
+	{
+		LevelGame game = Create(new[] { 1, 1, 2 }, Color.red, Color.red, Color.red, Color.red);
+		game.Paint(ALL, Color.blue);
+		game.Paint(ALL, Color.blue);
+
+		Assert.AreEqual(LevelState.Lost, game.State);
+		Assert.AreEqual(0, game.Stars);
+	}
+
+	[Test]
+	public void UndoGivesTheStarBack()
+	{
+		LevelGame game = Create(new[] { 1, 2, 4 }, Color.red, Color.red, Color.red, Color.red);
+		game.Paint(ALL, Color.blue);
+		game.Undo();
+
+		Assert.AreEqual(3, game.Stars);
+		Assert.AreEqual(0, game.MovesUsed);
+	}
+
+	[TestCase(new[] { 1, 2 }, TestName = "Too few limits")]
+	[TestCase(new[] { 0, 1, 2 }, TestName = "Limit of 0")]
+	[TestCase(new[] { 2, 1, 3 }, TestName = "Fewer strokes for fewer stars")]
+	public void StarLimitsMustBeValid(int[] stars)
+	{
+		Assert.Throws<ArgumentException>(() => Create(stars, Color.red, Color.red, Color.red, Color.red));
+	}
+
+	// Creates a level of 2 by 2 cells, from left to right and bottom to top,
+	// where the whole move limit is needed for 1 star.
 	private static LevelGame Create(int moves, params Color[] cells)
+	{
+		return Create(new[] { 1, 1, moves }, cells);
+	}
+
+	private static LevelGame Create(int[] stars, params Color[] cells)
 	{
 		int[] grid = new int[cells.Length];
 		for (int index = 0; index < grid.Length; ++index)
@@ -142,6 +213,6 @@ public class LevelGameTests
 			grid[index] = index;
 		}
 
-		return new LevelGame(new LevelData { width = 2, height = 2, moves = moves, colors = cells, grid = grid });
+		return new LevelGame(new LevelData { width = 2, height = 2, stars = stars, colors = cells, grid = grid });
 	}
 }

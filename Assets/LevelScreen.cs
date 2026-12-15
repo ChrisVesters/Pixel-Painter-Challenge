@@ -23,6 +23,7 @@ public class LevelScreen : MonoBehaviour
 	// Covers the whole screen, so that nothing behind it can be pressed.
 	public GameObject endPanel;
 	public TextMeshProUGUI endLabel;
+	public StarRow endStars;
 	public Button endUndoButton;
 	public Button endRestartButton;
 	public Button endNextButton;
@@ -97,7 +98,12 @@ public class LevelScreen : MonoBehaviour
 		}
 
 		bool won = state == LevelState.Won;
-		endLabel.text = won ? "Picture complete!" : "Out of moves";
+		LevelGame game = LevelManager.Instance.game;
+		endStars.gameObject.SetActive(won);
+		endStars.Show(game.Stars);
+		endLabel.text = !won ? "Out of strokes"
+			: game.Stars == LevelData.MAX_STARS ? "Perfect!"
+			: $"3 stars takes {game.StarLimits[0]} strokes";
 		endUndoButton.gameObject.SetActive(!won);
 		endNextButton.gameObject.SetActive(won && LevelManager.Instance.hasNext);
 
