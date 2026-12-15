@@ -37,6 +37,20 @@ def crosses(corners, start, end):
         if o4 == 0 and on_segment(ls, le, end): return True
     return False
 
+def is_convex(points):
+    """Every corner on the same side of every line, or on it (see Outline.IsConvex)."""
+    side = 0
+    for i in range(len(points)):
+        start, end = points[i], points[(i + 1) % len(points)]
+        for point in points:
+            point_side = sign((end[0] - start[0]) * (point[1] - start[1]) - (end[1] - start[1]) * (point[0] - start[0]))
+            if point_side == 0:
+                continue
+            if side != 0 and point_side != side:
+                return False
+            side = point_side
+    return True
+
 def problem(corners, cell, w, h):
     if not (0 <= cell[0] < w and 0 <= cell[1] < h):
         return "outside"
@@ -46,7 +60,10 @@ def problem(corners, cell, w, h):
         return "too few"
     if not valid_line(corners[-1], cell):
         return "angle"
-    return "crossing" if crosses(corners, corners[-1], cell) else None
+    if crosses(corners, corners[-1], cell):
+        return "crossing"
+    closes = len(corners) > 2 and cell == corners[0]
+    return None if is_convex(corners if closes else corners + [cell]) else "concave"
 
 def line(a, b):
     dx, dy = b[0] - a[0], b[1] - a[1]

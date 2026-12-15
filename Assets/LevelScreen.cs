@@ -14,7 +14,6 @@ public class LevelScreen : MonoBehaviour
 	public Button symbolsButton;
 	public TextMeshProUGUI symbolsLabel;
 
-	public Button undoButton;
 	public Button restartButton;
 	public Button levelsButton;
 
@@ -22,16 +21,13 @@ public class LevelScreen : MonoBehaviour
 	public GameObject endPanel;
 	public TextMeshProUGUI endLabel;
 	public StarRow endStars;
-	public Button endUndoButton;
 	public Button endRestartButton;
 	public Button endNextButton;
 	public Button endLevelsButton;
 
 	void Start()
 	{
-		undoButton.onClick.AddListener(grid.Undo);
 		restartButton.onClick.AddListener(LevelManager.Instance.restart);
-		endUndoButton.onClick.AddListener(grid.Undo);
 		endRestartButton.onClick.AddListener(LevelManager.Instance.restart);
 		endNextButton.onClick.AddListener(LevelManager.Instance.next);
 		levelsButton.onClick.AddListener(LevelManager.Instance.showLevels);
@@ -46,7 +42,6 @@ public class LevelScreen : MonoBehaviour
 
 	void Update()
 	{
-		undoButton.interactable = grid.CanUndo;
 		ShowTutorial();
 
 		// The back button on Android.
@@ -80,6 +75,7 @@ public class LevelScreen : MonoBehaviour
 			LineProblem.WrongAngle => "Only straight lines and exact diagonals",
 			LineProblem.Crossing => "Lines can't cross or touch each other",
 			LineProblem.TooFewCorners => "A shape needs at least 3 corners",
+			LineProblem.Concave => "Shapes can't have inward corners",
 			_ => ""
 		};
 	}
@@ -102,7 +98,6 @@ public class LevelScreen : MonoBehaviour
 	{
 		LevelState state = LevelManager.Instance.game.State;
 		bool playing = state == LevelState.Playing;
-		undoButton.gameObject.SetActive(playing);
 		restartButton.gameObject.SetActive(playing);
 		endPanel.SetActive(!playing);
 
@@ -118,7 +113,6 @@ public class LevelScreen : MonoBehaviour
 		endLabel.text = !won ? "Out of strokes"
 			: game.Stars == LevelData.MAX_STARS ? "Perfect!"
 			: $"3 stars takes {game.StarLimits[0]} strokes";
-		endUndoButton.gameObject.SetActive(!won);
 		endNextButton.gameObject.SetActive(won && LevelManager.Instance.hasNext);
 
 		// The paint buttons are created later, so they would be drawn on top.

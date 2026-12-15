@@ -69,7 +69,6 @@ public class LevelGameTests
 
 		Assert.AreEqual(LevelState.Won, game.State);
 		Assert.AreEqual(1, game.MovesLeft);
-		Assert.IsFalse(game.CanUndo);
 	}
 
 	[Test]
@@ -89,48 +88,6 @@ public class LevelGameTests
 
 		Assert.AreEqual(LevelState.Lost, game.State);
 		Assert.Throws<InvalidOperationException>(() => game.Paint(ALL, Color.red));
-	}
-
-	[Test]
-	public void UndoRestoresTheLastStroke()
-	{
-		LevelGame game = Create(3, Color.red, Color.red, Color.blue, Color.blue);
-		game.Paint(new[] { BOTTOM_LEFT, BOTTOM_RIGHT }, Color.red);
-		game.Paint(ALL, Color.green);
-		game.Undo();
-
-		Assert.AreEqual(Color.red, game.GetColor(BOTTOM_LEFT));
-		Assert.AreEqual(Color.white, game.GetColor(TOP_LEFT));
-		Assert.AreEqual(2, game.CorrectCells);
-		Assert.AreEqual(2, game.MovesLeft);
-	}
-
-	[Test]
-	public void OnlyTheLastStrokeCanBeUndone()
-	{
-		LevelGame game = Create(5, Color.red, Color.red, Color.red, Color.red);
-		Assert.IsFalse(game.CanUndo);
-
-		game.Paint(ALL, Color.blue);
-		game.Paint(ALL, Color.green);
-		game.Undo();
-		Assert.IsFalse(game.CanUndo);
-		Assert.Throws<InvalidOperationException>(() => game.Undo());
-
-		game.Paint(ALL, Color.green);
-		Assert.IsTrue(game.CanUndo);
-	}
-
-	[Test]
-	public void UndoAfterLosingContinuesTheLevel()
-	{
-		LevelGame game = Create(1, Color.red, Color.red, Color.red, Color.red);
-		game.Paint(ALL, Color.blue);
-		game.Undo();
-		Assert.AreEqual(LevelState.Playing, game.State);
-
-		game.Paint(ALL, Color.red);
-		Assert.AreEqual(LevelState.Won, game.State);
 	}
 
 	[Test]
@@ -177,17 +134,6 @@ public class LevelGameTests
 
 		Assert.AreEqual(LevelState.Lost, game.State);
 		Assert.AreEqual(0, game.Stars);
-	}
-
-	[Test]
-	public void UndoGivesTheStarBack()
-	{
-		LevelGame game = Create(new[] { 1, 2, 4 }, Color.red, Color.red, Color.red, Color.red);
-		game.Paint(ALL, Color.blue);
-		game.Undo();
-
-		Assert.AreEqual(3, game.Stars);
-		Assert.AreEqual(0, game.MovesUsed);
 	}
 
 	[TestCase(new[] { 1, 2 }, TestName = "Too few limits")]

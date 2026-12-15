@@ -9,19 +9,25 @@ public enum LineProblem
 	OutsideGrid,
 	WrongAngle,
 	Crossing,
-	TooFewCorners
+	TooFewCorners,
+	Concave
 }
 
 // The shape the player is drawing: a list of corners, connected by lines that
 // are horizontal, vertical or at 45 degrees, and that do not cross each other.
+// The shape must be convex: it can not have corners that point inwards, so an
+// L, a staircase or a plus takes several strokes.
 public class Outline
 {
 	private readonly RectInt bounds;
+	private readonly bool convexOnly;
 	private readonly List<Vector2Int> corners = new();
 
-	public Outline(RectInt bounds)
+	// Shapes that are not convex are only allowed to test the fill.
+	public Outline(RectInt bounds, bool convexOnly = true)
 	{
 		this.bounds = bounds;
+		this.convexOnly = convexOnly;
 	}
 
 	public IReadOnlyList<Vector2Int> Corners => corners;
@@ -59,7 +65,43 @@ public class Outline
 			return LineProblem.WrongAngle;
 		}
 
-		return CrossesOtherLines(Last, cell) ? LineProblem.Crossing : LineProblem.None;
+		if (CrossesOtherLines(Last, cell))
+		{
+			return LineProblem.Crossing;
+		}
+
+		bool closes = corners.Count > 2 && cell == First;
+		return convexOnly && !IsConvex(closes ? corners : new List<Vector2Int>(corners) { cell })
+			? LineProblem.Concave
+			: LineProblem.None;
+	}
+
+	// Whether the corners, closed by a line from the last to the first, make a
+	// convex shape: then every corner is on the same side of every line, or on
+	// it. Every part of a convex shape, closed in the same way, is convex too, so
+	// this also works while the outline is being drawn.
+	private static bool IsConvex(List<Vector2Int> points)
+	{
+		int side = 0;
+		for (int index = 0; index < points.Count; ++index)
+		{
+			Vector2Int start = points[index];
+			Vector2Int end = points[(index + 1) % points.Count];
+			foreach (Vector2Int point in points)
+			{
+				int pointSide = Math.Sign((end.x - start.x) * (point.y - start.y) - (end.y - start.y) * (point.x - start.x));
+				if (pointSide == 0)
+				{
+					continue;
+				}
+				if (side != 0 && pointSide != side)
+				{
+					return false;
+				}
+				side = pointSide;
+			}
+		}
+		return true;
 	}
 
 	public bool IsClosedBy(Vector2Int cell)

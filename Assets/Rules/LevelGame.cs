@@ -12,6 +12,7 @@ public enum LevelState
 }
 
 // The state of a level that is being played, and the rules to change it.
+// A stroke can not be undone: only restarting the level goes back.
 public class LevelGame
 {
 	// The color of cells that have not been painted yet. Cells that should have
@@ -42,14 +43,9 @@ public class LevelGame
 	public int MovesLeftForStars => Stars == 0 ? 0 : StarLimits[StarLimits.Count - Stars] - MovesUsed;
 	public int CorrectCells { get; private set; }
 	public int TotalCells => Bounds.width * Bounds.height;
-	public bool CanUndo => lastStroke != null && State != LevelState.Won;
 
 	private readonly Dictionary<Vector2Int, Color> targetColors = new();
 	private readonly Dictionary<Vector2Int, Color> colors = new();
-
-	// The cells in the last stroke, with the color they had before.
-	// Null if there is nothing to undo: only the last stroke can be undone.
-	private Dictionary<Vector2Int, Color> lastStroke = null;
 
 	public LevelGame(LevelData data)
 	{
@@ -97,10 +93,8 @@ public class LevelGame
 			throw new InvalidOperationException("The level is over");
 		}
 
-		lastStroke = new Dictionary<Vector2Int, Color>();
 		foreach (Vector2Int cell in cells)
 		{
-			lastStroke.TryAdd(cell, colors[cell]);
 			SetColor(cell, color);
 		}
 		++MovesUsed;
@@ -114,24 +108,6 @@ public class LevelGame
 		{
 			State = LevelState.Lost;
 		}
-	}
-
-	// Undoing is free: the move is given back.
-	public void Undo()
-	{
-		if (!CanUndo)
-		{
-			throw new InvalidOperationException("There is nothing to undo");
-		}
-
-		foreach (KeyValuePair<Vector2Int, Color> cell in lastStroke)
-		{
-			SetColor(cell.Key, cell.Value);
-		}
-
-		lastStroke = null;
-		--MovesUsed;
-		State = LevelState.Playing;
 	}
 
 	// Keeps the number of correct cells up to date.

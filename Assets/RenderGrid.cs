@@ -49,8 +49,6 @@ public class RenderGrid : MonoBehaviour
 	private bool outlineChanged = false;
 	private readonly List<Vector2Int> drawnCells = new();
 
-	public bool CanUndo => !outline.IsEmpty || game.CanUndo;
-
 	// The corners of the outline in progress.
 	public IReadOnlyList<Vector2Int> Corners => outline.Corners;
 
@@ -141,20 +139,6 @@ public class RenderGrid : MonoBehaviour
 		if (cell.HasValue)
 		{
 			SetTile(cell.Value, Z_LAYER_HINT, fill, HINT_COLOR);
-		}
-	}
-
-	// Discards the outline in progress, or undoes the last stroke if there is none.
-	public void Undo()
-	{
-		Problem = LineProblem.None;
-		if (!outline.IsEmpty)
-		{
-			CancelOutline();
-		}
-		else if (game.CanUndo)
-		{
-			LevelManager.Instance.undo();
 		}
 	}
 
@@ -375,7 +359,7 @@ public class RenderGrid : MonoBehaviour
 	}
 
 	// After a stroke the cells pop in, spreading from the middle of the shape.
-	// After an undo they change at once.
+	// Otherwise, as when the level starts, they change at once.
 	private void DrawColors()
 	{
 		FinishCellAnimations();

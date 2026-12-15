@@ -7,7 +7,6 @@ public class LevelLayout : MonoBehaviour
 	public RenderGrid grid;
 	public CanvasSetup paintButtons;
 
-	public RectTransform undoButton;
 	public RectTransform levelLabel;
 	public RectTransform restartButton;
 	public RectTransform preview;
@@ -45,7 +44,6 @@ public class LevelLayout : MonoBehaviour
 		paintButtons.Place(layout.Bottom);
 
 		Rect bar = layout.TopBar;
-		Place(undoButton, new Vector2(bar.xMin + undoButton.rect.width / 2, bar.center.y));
 		Place(levelLabel, bar.center);
 		Place(restartButton, new Vector2(bar.xMax - restartButton.rect.width / 2, bar.center.y));
 

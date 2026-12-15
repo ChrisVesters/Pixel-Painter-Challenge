@@ -7,7 +7,6 @@ public enum FeedbackEvent
 	Corner,
 	Blocked,
 	Paint,
-	Undo,
 	Win,
 	Lose
 }
@@ -42,7 +41,6 @@ public static class Feedback
 			FeedbackEvent.Corner => 8,
 			FeedbackEvent.Blocked => 40,
 			FeedbackEvent.Paint => 20,
-			FeedbackEvent.Undo => 12,
 			FeedbackEvent.Win => 60,
 			FeedbackEvent.Lose => 80,
 			_ => 0
@@ -57,7 +55,6 @@ public static class Feedback
 			FeedbackEvent.Corner => SoundSynth.Play(0.2f, Note(15, 0.05f)),
 			FeedbackEvent.Blocked => SoundSynth.Play(0.3f, Note(-14, 0.08f), Note(-16, 0.12f)),
 			FeedbackEvent.Paint => SoundSynth.Play(0.3f, Note(3, 0.06f), Note(10, 0.14f)),
-			FeedbackEvent.Undo => SoundSynth.Play(0.25f, Note(10, 0.06f), Note(3, 0.12f)),
 			FeedbackEvent.Win => SoundSynth.Play(0.35f, Note(3, 0.1f), Note(7, 0.1f), Note(10, 0.1f), Note(15, 0.45f)),
 			FeedbackEvent.Lose => SoundSynth.Play(0.3f, Note(-2, 0.15f), Note(-5, 0.15f), Note(-9, 0.4f)),
 			_ => new float[1]

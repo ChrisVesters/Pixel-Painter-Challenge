@@ -11,7 +11,7 @@ public class OutlineTests
 	[Test]
 	public void FirstCornerCanBeAnywhereInBounds()
 	{
-		Outline outline = new(BOUNDS);
+		Outline outline = new(BOUNDS, convexOnly: false);
 
 		Assert.IsTrue(outline.CanAdd(new(-6, -6)));
 		Assert.IsTrue(outline.CanAdd(new(5, 5)));
@@ -131,7 +131,35 @@ public class OutlineTests
 	}
 
 	[Test]
-	public void ShapeCanBeConcave()
+	public void ConvexShapesAreAllowed()
+	{
+		Outline outline = CreateConvex((-1, -3), (1, -3), (3, -1), (3, 1), (1, 3), (-1, 3), (-3, 1), (-3, -1));
+
+		Assert.IsTrue(outline.IsClosedBy(new(-1, -3)), "octagon");
+		Assert.IsTrue(CreateConvex((0, 0), (2, 0), (4, 0), (4, 2)).CanAdd(new(0, 2)), "corner on a straight line");
+	}
+
+	[Test]
+	public void InwardCornersAreRefused()
+	{
+		// An L: after going up, turning left again points inwards.
+		Outline outline = CreateConvex((0, 0), (4, 0), (4, 2), (2, 2));
+
+		Assert.AreEqual(LineProblem.Concave, outline.GetProblem(new(2, 4)));
+		Assert.AreEqual(LineProblem.None, outline.GetProblem(new(0, 2)));
+	}
+
+	[Test]
+	public void ShapesCanNotSpiralInwards()
+	{
+		// Every corner turns left, but the last one would be inside the shape.
+		Outline outline = CreateConvex((0, 0), (4, 0), (4, 4), (0, 4), (0, 1));
+
+		Assert.AreEqual(LineProblem.Concave, outline.GetProblem(new(3, 1)));
+	}
+
+	[Test]
+	public void ShapeCanBeConcaveIfAllowed()
 	{
 		AssertShape(Create((0, 0), (4, 0), (4, 3), (3, 3), (3, 1), (1, 1), (1, 3), (0, 3)),
 			"##.##",
@@ -172,9 +200,20 @@ public class OutlineTests
 		}
 	}
 
+	// Most tests are about the other rules, and the fill works for any shape.
 	private static Outline Create(params (int x, int y)[] corners)
 	{
-		Outline outline = new(BOUNDS);
+		return Create(false, corners);
+	}
+
+	private static Outline CreateConvex(params (int x, int y)[] corners)
+	{
+		return Create(true, corners);
+	}
+
+	private static Outline Create(bool convexOnly, (int x, int y)[] corners)
+	{
+		Outline outline = new(BOUNDS, convexOnly);
 		foreach ((int x, int y) in corners)
 		{
 			outline.Add(new(x, y));
@@ -184,7 +223,7 @@ public class OutlineTests
 
 	private static Outline CreateRandom(System.Random random, int size)
 	{
-		Outline outline = new(BOUNDS);
+		Outline outline = new(BOUNDS, convexOnly: false);
 		while (outline.Corners.Count < size)
 		{
 			List<Vector2Int> options = new();

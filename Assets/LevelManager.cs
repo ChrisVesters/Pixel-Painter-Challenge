@@ -36,10 +36,10 @@ public class LevelManager : MonoBehaviour
 	public string levelName => levels[levelIndex].name;
 	public bool hasNext => levelIndex < levels.Length - 1;
 
-	// The strokes that were used so far, without the ones that were undone.
+	// The strokes that were used so far.
 	public List<Stroke> strokes { get; } = new();
 
-	// Called after every stroke and undo.
+	// Called after every stroke.
 	public event Action changed;
 
 	private void Awake()
@@ -98,14 +98,6 @@ public class LevelManager : MonoBehaviour
 		handleChange();
 	}
 
-	public void undo()
-	{
-		game.Undo();
-		strokes.RemoveAt(strokes.Count - 1);
-		Feedback.Play(FeedbackEvent.Undo);
-		handleChange();
-	}
-
 	public static void Play(int index)
 	{
 		levelIndex = index;
@@ -130,7 +122,7 @@ public class LevelManager : MonoBehaviour
 
 	private void handleChange()
 	{
-		// A won level can not be undone, so this happens once.
+		// A won level is over, so this happens once.
 		if (game.State == LevelState.Won)
 		{
 			SavedProgress.CompleteLevel(levelName, strokes.Count);

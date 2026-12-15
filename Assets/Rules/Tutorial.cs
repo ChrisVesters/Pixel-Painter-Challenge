@@ -4,13 +4,15 @@ using System.Linq;
 using UnityEngine;
 
 // The hints of the first levels. Which step is shown follows from how far the
-// player is, so undoing shows earlier steps again.
+// player is, so removing corners shows earlier steps again.
 public static class Tutorial
 {
 	// More does not fit on one line above the grid.
 	public const int MAX_TEXT_LENGTH = 36;
 
-	public const string OFF_TRACK_TEXT = "Not quite. Undo or restart to retry";
+	// Strokes can not be undone, but corners of the outline in progress can.
+	public const string WRONG_CORNER_TEXT = "Not quite. Tap the last corner again";
+	public const string WRONG_STROKE_TEXT = "Not quite. Restart to try again";
 
 	// The hint for a player who has painted these strokes, and has these corners
 	// in the outline in progress. Null when there is nothing to show.
@@ -27,9 +29,13 @@ public static class Tutorial
 			return new TutorialHint { Text = step.text };
 		}
 
-		if (!IsOnTrack(data.solution, strokes, corners))
+		if (!StrokesAreOnTrack(data.solution, strokes))
 		{
-			return new TutorialHint { Text = OFF_TRACK_TEXT };
+			return new TutorialHint { Text = WRONG_STROKE_TEXT };
+		}
+		if (!CornersAreOnTrack(data.solution[strokes.Count].corners, corners))
+		{
+			return new TutorialHint { Text = WRONG_CORNER_TEXT };
 		}
 
 		// The next corner of the solution, or its first corner to close it.
@@ -49,8 +55,8 @@ public static class Tutorial
 		return strokes > step.strokes || (strokes == step.strokes && corners >= step.corners);
 	}
 
-	// Whether everything so far follows the solution.
-	private static bool IsOnTrack(Stroke[] solution, IReadOnlyList<Stroke> strokes, IReadOnlyList<Vector2Int> corners)
+	// Whether the strokes so far follow the solution.
+	private static bool StrokesAreOnTrack(Stroke[] solution, IReadOnlyList<Stroke> strokes)
 	{
 		if (strokes.Count >= solution.Length)
 		{
@@ -64,8 +70,12 @@ public static class Tutorial
 				return false;
 			}
 		}
+		return true;
+	}
 
-		Vector2Int[] next = solution[strokes.Count].corners;
+	// Whether the outline in progress follows the next stroke of the solution.
+	private static bool CornersAreOnTrack(Vector2Int[] next, IReadOnlyList<Vector2Int> corners)
+	{
 		return corners.Count <= next.Length && corners.SequenceEqual(next.Take(corners.Count));
 	}
 }

@@ -54,7 +54,7 @@ public class TutorialTests
 		LevelData data = Create(true);
 		TutorialHint hint = Tutorial.GetHint(data, new List<Stroke>(), new[] { SQUARE[0], SQUARE[3] });
 
-		Assert.AreEqual(Tutorial.OFF_TRACK_TEXT, hint.Text);
+		Assert.AreEqual(Tutorial.WRONG_CORNER_TEXT, hint.Text);
 		Assert.IsNull(hint.Cell);
 	}
 
@@ -65,7 +65,7 @@ public class TutorialTests
 		Stroke wrongColor = new() { color = 1, corners = SQUARE };
 		TutorialHint hint = Tutorial.GetHint(data, new[] { wrongColor }, new Vector2Int[0]);
 
-		Assert.AreEqual(Tutorial.OFF_TRACK_TEXT, hint.Text);
+		Assert.AreEqual(Tutorial.WRONG_STROKE_TEXT, hint.Text);
 	}
 
 	[Test]
