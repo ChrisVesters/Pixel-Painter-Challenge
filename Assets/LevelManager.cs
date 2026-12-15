@@ -13,6 +13,7 @@ public class LevelManager : MonoBehaviour
 
 	public const string LEVEL_SCENE = "Level";
 	public const string LEVEL_SELECT_SCENE = "LevelSelect";
+	public const string MAIN_MENU_SCENE = "MainMenu";
 
 	public static LevelManager Instance { get; private set; }
 

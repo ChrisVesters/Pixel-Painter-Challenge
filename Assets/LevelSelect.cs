@@ -3,6 +3,7 @@ using System.Linq;
 
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 using TMPro;
@@ -16,8 +17,7 @@ public class LevelSelect : MonoBehaviour
 	public RectTransform title;
 	public ScrollRect list;
 	public LevelButton buttonPrefab;
-	public SettingsPanel settings;
-	public RectTransform settingsButton;
+	public Button menuButton;
 
 	private const float HEADER_FONT_SIZE = 18;
 
@@ -34,6 +34,8 @@ public class LevelSelect : MonoBehaviour
 
 	void Start()
 	{
+		menuButton.onClick.AddListener(ShowMenu);
+
 		TextAsset[] files = LevelManager.LoadLevels();
 		levels = LevelManager.LoadLevelList(files);
 		Progress progress = SavedProgress.Load();
@@ -58,6 +60,11 @@ public class LevelSelect : MonoBehaviour
 			button.button.onClick.AddListener(() => LevelManager.Play(levelIndex));
 			buttons.Add(button);
 		}
+	}
+
+	private static void ShowMenu()
+	{
+		SceneManager.LoadScene(LevelManager.MAIN_MENU_SCENE);
 	}
 
 	private static string GetStarsNeeded(int stars)
@@ -88,17 +95,10 @@ public class LevelSelect : MonoBehaviour
 
 	void Update()
 	{
-		// The back button on Android closes the settings, or else the game.
+		// The back button on Android goes back to the main menu.
 		if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
 		{
-			if (settings.IsOpen)
-			{
-				settings.Close();
-			}
-			else
-			{
-				Application.Quit();
-			}
+			ShowMenu();
 		}
 	}
 
@@ -120,7 +120,8 @@ public class LevelSelect : MonoBehaviour
 
 		title.anchoredPosition = layout.TopBar.center;
 		title.sizeDelta = layout.TopBar.size;
-		settingsButton.anchoredPosition = new Vector2(layout.TopBar.xMax - settingsButton.rect.width / 2, layout.TopBar.center.y);
+		RectTransform menu = (RectTransform)menuButton.transform;
+		menu.anchoredPosition = new Vector2(layout.TopBar.xMin + menu.rect.width / 2, layout.TopBar.center.y);
 
 		RectTransform listTransform = (RectTransform)list.transform;
 		listTransform.anchoredPosition = layout.List.center;

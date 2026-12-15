@@ -69,7 +69,7 @@ Checked by simulating the drawing and fill rules outside Unity:
 - [x] **Level select and saved progress (M).** The game starts on a level select screen. Levels unlock in order, show their picture once unlocked and the fewest strokes once completed. Progress is saved per level name, so adding levels keeps it. The Levels window can reset it.
 - [x] **Stars (M).** During play a bar above the grid shows the strokes left, with a star at each limit. Replace the single move limit with three per level. Winning within the tightest limit earns 3 stars, the middle one 2, and the loosest 1; going past the loosest loses, as now. Show during play which stars are still within reach, show the stars earned on the end screen, and save the best result per level. The replay test checks that the recorded solution earns 3 stars. Do this before making more levels, since every level needs the three limits.
 - [x] **Interactive tutorial (M).** Built into the first levels. Short hints above the grid in levels 1 to 4; in the first three, the next corner of the solution glows and the paint button to use pulses.
-- [x] **Look, sound and feedback (L).** Fill animation, completed picture reveal, sound effects, vibration, and settings to turn them off. The sounds are generated tones for now; real sound files can replace them in `Feedback`. The settings are only on the level select screen.
+- [x] **Look, sound and feedback (L).** Fill animation, completed picture reveal, sound effects, vibration, and settings to turn them off. The sounds are generated tones for now; real sound files can replace them in `Feedback`. The settings are only on the main menu.
 - [x] **More levels (L).** 100 levels in 10 packs of 10, in `Assets/Resources/Packs.json`. Levels 06, 08, 09 and 11 to 100 are designed in `Tools/levels/designs.py`. Levels 32 to 100 were made for convex strokes and no undo, with the order as the puzzle: shapes cut out of bigger ones, one-cell lines left over from larger strokes, things passing behind and in front of each other. 44 to 100 are ordered by the number of strokes (4 to 10), with the themes mixed, so the packs are not themed; the 3-star limits are the designs' stroke counts and not proven to be the fewest.
 
 **Done when** testers finish the first pack and choose to start the next.
@@ -90,9 +90,16 @@ Testers find the game too easy. Mostly because any outline can be painted in one
 
 ## Phase 7: Release
 
+- [x] **Main menu (S).** The first screen: the title in paint colors, a painting that fills in pictures of unlocked levels in a sweep (not stroke by stroke, which would show the solutions), the stars earned, and Play (or Continue), Levels and Settings. The settings moved here from the level select screen, which has a Menu button instead.
 - [ ] **App identity (S).** Name, icon, splash screen, and an application ID to replace the `com.DefaultCompany...` template value. The ID cannot change after publishing.
 - [ ] **Clean up (S).** Remove unused template packages and the leftover `Assets/Main.unity` if it is not needed.
-- [ ] **Store preparation (M).** Developer accounts, signing, screenshots, description, privacy policy, age rating.
+- [ ] **Monetization (L).** Free with ads, and a one-time purchase to remove them. Not started:
+  - [ ] **When ads show.** Only between levels, when leaving a won or lost level; never in the first pack; at most one per few finished levels and some minutes apart; never after the purchase. Keep the rule in `Assets/Rules/` so it can be tested.
+  - [ ] **Ad network.** Choose one (Unity LevelPlay or Google AdMob), create the account and ad units, add its package, and keep it behind an interface so the Editor can use a stand-in.
+  - [ ] **Consent.** Ask for consent to personalized ads before loading any (GDPR, through the network's consent tool such as Google UMP), with a way to change it in the settings.
+  - [ ] **Purchase.** Add Unity IAP, set up a `remove_ads` product in Google Play (and App Store), and add Remove ads and Restore purchases to the settings.
+  - [ ] **Check the balance.** Watch whether testers find the ads too often, and tune when they show.
+- [ ] **Store preparation (M).** Developer accounts, signing, screenshots, description, privacy policy (covering the ad network and its tracking), age rating, and the data safety form, which ads affect.
 - [ ] **Beta, then launch (M).** TestFlight and/or Google Play testing. Fix crashes and levels where people get stuck.
 
 ## Later, if the game proves itself
@@ -110,4 +117,4 @@ Daily puzzle, player-made levels and sharing, hints based on recorded solutions,
 | Star limits for the first levels? | Stars | **Decided:** 3 stars at the recorded solution, 2 with one stroke more, 1 with three more. This is also the default for new levels. **Changed in phase 6:** 1 star with two more. |
 | What are stars used for? | Phase 6 | **Decided:** unlocking packs of 10 levels, so that the stars are worth earning. |
 | Which shapes can a stroke have? | Phase 6 | **Decided:** convex only, to try out. Options were **convex only:** rectangles, triangles, diamonds and octagons still work, but no L, staircase or plus, so overlapping shapes need an order; drawing stays as it is. **A fixed set** (rectangle, triangle, diamond) is the strictest, and could be drawn by dragging instead of tapping corners, but changes the input. **At most N corners** is easy to explain, but a 4-corner shape can still be concave. A corner limit can still come as a rule per level. |
-| Free, paid or ads? | Phase 7 | Decide after the fun check. Ads add privacy and consent work. |
+| Free, paid or ads? | Phase 7 | **Decided:** free with ads between levels, and a one-time purchase to remove them. Ads add privacy and consent work. |

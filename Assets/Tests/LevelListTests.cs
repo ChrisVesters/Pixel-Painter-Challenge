@@ -147,4 +147,26 @@ public class LevelListTests
 
 		CollectionAssert.AreEqual(new[] { "9 Pine", "10 Boat", "11 Tulip", "100 Crab", "Extra" }, sorted);
 	}
+
+	[Test]
+	public void ShowcaseIsTheFirstPackAtTheStart()
+	{
+		LevelList levels = CreateTwoPacks();
+
+		CollectionAssert.AreEqual(new[] { 0, 1 }, levels.GetShowcaseLevels(new Progress()));
+	}
+
+	[Test]
+	public void ShowcaseIsTheUnlockedLevelsOnceThereAreEnough()
+	{
+		string[] names = Enumerable.Range(1, 8).Select(number => $"{number} L").ToArray();
+		LevelList levels = new(names, names.Select(_ => LIMITS).ToArray(), new LevelPack[0]);
+		Progress progress = new();
+		for (int level = 0; level < 5; ++level)
+		{
+			progress.Complete(names[level], 2);
+		}
+
+		CollectionAssert.AreEqual(new[] { 0, 1, 2, 3, 4, 5 }, levels.GetShowcaseLevels(progress));
+	}
 }

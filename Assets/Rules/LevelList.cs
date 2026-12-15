@@ -35,6 +35,8 @@ public class PackFile
 // stays unlocked, even if the packs change.
 public class LevelList
 {
+	public const int MIN_SHOWCASE_LEVELS = 5;
+
 	public int Count => names.Count;
 	public IReadOnlyList<LevelPack> Packs => packs;
 
@@ -148,6 +150,15 @@ public class LevelList
 		int pack = GetPack(level);
 		return IsPackOpen(progress, pack)
 			&& (level == GetFirstLevel(pack) || progress.IsCompleted(names[level - 1]));
+	}
+
+	// The levels whose pictures the main menu paints: the unlocked ones, or
+	// the first pack while fewer than a few are unlocked, so that there is some
+	// variety without showing pictures of later packs.
+	public List<int> GetShowcaseLevels(Progress progress)
+	{
+		List<int> unlocked = Enumerable.Range(0, Count).Where(level => IsUnlocked(progress, level)).ToList();
+		return unlocked.Count >= MIN_SHOWCASE_LEVELS ? unlocked : Enumerable.Range(0, GetLevelCount(0)).ToList();
 	}
 
 	// The first level that can be played but is not completed yet, or the last
