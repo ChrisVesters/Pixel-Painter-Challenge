@@ -93,18 +93,67 @@ Testers find the game too easy. Mostly because any outline can be painted in one
 - [x] **Main menu (S).** The first screen: the title in paint colors, a painting that fills in pictures of unlocked levels in a sweep (not stroke by stroke, which would show the solutions), the stars earned, and Play (or Continue), Levels and Settings. The settings moved here from the level select screen, which has a Menu button instead.
 - [ ] **App identity (S).** Name, icon, splash screen, and an application ID to replace the `com.DefaultCompany...` template value. The ID cannot change after publishing.
 - [ ] **Clean up (S).** Remove unused template packages and the leftover `Assets/Main.unity` if it is not needed.
-- [ ] **Monetization (L).** Free with ads, and a one-time purchase to remove them. Not started:
-  - [ ] **When ads show.** Only between levels, when leaving a won or lost level; never in the first pack; at most one per few finished levels and some minutes apart; never after the purchase. Keep the rule in `Assets/Rules/` so it can be tested.
+- [ ] **Monetization (L).** Free with ads. Not started:
+  - [ ] **When ads show.** Not before or after every level: one ad every 5 level starts, shown before the level opens. Restarting counts as starting a level, so 5 tries of the same level also show one. Never in the first pack. Keep the rule and the count in `Assets/Rules/` so it can be tested, and save the count so that closing the game does not reset it.
+  - [ ] **Rewarded ads (M, optional).** Ads the player chooses to watch for something useful, such as a hint that shows the next stroke of the recorded solution. A reward must not help to earn stars, or the stars that open packs can be bought with ads; for example, a level won with a hint gives at most 1 star.
   - [ ] **Ad network.** Choose one (Unity LevelPlay or Google AdMob), create the account and ad units, add its package, and keep it behind an interface so the Editor can use a stand-in.
   - [ ] **Consent.** Ask for consent to personalized ads before loading any (GDPR, through the network's consent tool such as Google UMP), with a way to change it in the settings.
-  - [ ] **Purchase.** Add Unity IAP, set up a `remove_ads` product in Google Play (and App Store), and add Remove ads and Restore purchases to the settings.
   - [ ] **Check the balance.** Watch whether testers find the ads too often, and tune when they show.
 - [ ] **Store preparation (M).** Developer accounts, signing, screenshots, description, privacy policy (covering the ad network and its tracking), age rating, and the data safety form, which ads affect.
 - [ ] **Beta, then launch (M).** TestFlight and/or Google Play testing. Fix crashes and levels where people get stuck.
 
+## Puzzle types to explore
+
+*Goal: new packs that each add one mechanism, so the game keeps changing after the first 100 levels.*
+
+Each is an optional setting in the level file, off by default, so existing levels keep working. A pack introduces one with a tutorial step, and later packs can combine them. Anything that changes what a stroke may do or paint also has to go into `Tools/levels/outline.py` and `solve.py`, and the replay test has to know about it. Not started; order and sizes are a first guess.
+
+The items are grouped by what they change.
+
+### Strokes
+
+- [ ] **Straight lines only (S).** No diagonal lines: `Outline` refuses them with a new `LineProblem`, like a crossing line. Since strokes are already convex, every stroke becomes a rectangle, so triangles can no longer cut corners and pictures with diagonals need staircases built from overlapping rectangles.
+- [ ] **At most N corners per stroke (S).** `Outline` refuses a corner beyond the limit, with its own `LineProblem`. With 3 only triangles are left, with 4 also rectangles and diamonds, so octagons and other large shapes have to be built from several strokes. Easy to explain, and it combines well with straight lines only.
+- [ ] **Mirrored strokes (M).** Each stroke is also painted mirrored across an axis shown on the grid (vertical, horizontal or diagonal). The puzzle is finding shapes that work on both sides, or that overlap their own mirror image. A stroke whose mirror leaves the grid is clipped. It was "symmetry as a mechanic" under "Later".
+- [ ] **Stroke size limits (S).** A stroke covers at most N cells, or at least N. A maximum stops one huge background stroke; a minimum stops small strokes that fix single cells. The size is shown while drawing, and a shape that breaks the limit is refused on closing.
+- [ ] **Touching strokes (S).** Every stroke must overlap or touch the previous one, which forces a path through the picture and makes the order matter even more. The first stroke is free.
+- [ ] **Stamps (L).** The level gives a fixed set of shapes, possibly to be used in a set order, and the player only chooses where each goes and in which color. This is a different input (dragging a shape into place, perhaps rotating it), so it suits a pack of its own. *To decide:* whether stamps can be rotated, and whether every stamp has to be used.
+
+### Colors and paint
+
+- [ ] **Limited paint per color (M).** Each color has an amount of paint, shown on its paint button, and every cell a stroke covers uses one unit, including cells that were already correct. This pushes towards small, precise strokes, against the stroke limit that pushes towards large ones. *To decide:* whether paint replaces the stroke limit or comes on top of it, and whether running out of a color that is still needed loses at once.
+- [ ] **Mixing paint (L).** Instead of every color being ready, the palette holds a few base colors, and the target colors have to be mixed. Two variants: *on the palette*, where the player combines base colors into a new paint button before using it (perhaps costing a stroke or some paint), or *on the grid*, where painting over a cell blends the new color with the old one, so the overlaps and their order make the colors. The second changes the puzzle the most, but `LevelGame`, the solver and the level design tools all have to model it. Either way, mixing needs a small fixed table that players can learn (red and yellow make orange, yellow and blue make green, red and blue make purple), not continuous color blending. *To decide:* which variant, and how the mixing table is shown to the player.
+- [ ] **Fixed color order (S).** The brush moves through the colors in a set order, for example red, then blue, then yellow, then red again. The player chooses the shapes but not the colors. The paint buttons show the order and the next color instead of being selectable.
+- [ ] **No color twice in a row (S).** A lighter version of the fixed order, and easy to explain: the button of the color just used is disabled for one stroke.
+
+### Cells and the canvas
+
+- [ ] **Blocked cells (M).** Cells that no stroke may cover, on or inside the outline. The shape is refused while drawing as soon as it would contain one, as far as that can be known before it closes, and otherwise on closing. They are shown as a distinct tile (a new layer) and count as correct, so they work like holes in the picture: shapes have to fit around them, which allows thin details that a stroke could not paint on its own.
+- [ ] **Locked cells (S).** A cell can not be painted over once it is correct; a stroke that covers it leaves it as it is. This takes away the penalty for overpainting, so it suits easier packs or levels with a tight paint limit.
+- [ ] **Fragile cells (S).** Cells that can be painted only once, in any color. Painting one the wrong color means restarting, so they decide which stroke has to come first.
+- [ ] **Pre-painted canvas (S).** The level starts from a picture instead of white, often the previous level's picture, and has to be turned into a new one: day into night, a tree through the seasons, a house being built. The level file gets a start grid next to the target grid. Cheap to build, and it gives packs a story.
+- [ ] **Masking tape (L).** A tool that covers cells, uses a stroke, and protects them from the strokes after it until it is removed (all at once, at no cost, or when the level ends). Real painters work like this, and it lets the order of strokes leave concave shapes and holes that a convex stroke can not paint. *To decide:* whether tape has its own outline rules, and how removing it works.
+- [ ] **Paint only on white (S).** A stroke only colors cells that are still unpainted. The opposite of overpainting, so the order flips: details first, background last.
+
+### The grid
+
+- [ ] **Sections (M).** The grid is split into sections by walls (blocked cells, or lines between cells), and a stroke stays within one section. Either only the current section can be painted, and the next opens when it is complete, or all are open but each has its own stroke limit. *To decide:* which of the two, and whether the stars count per section or for the whole level.
+- [ ] **Large levels with a frame (L).** Pictures larger than the current 32 by 32 that the player zooms and pans, with pinch and two-finger drag, so that they do not conflict with drawing. Strokes can only be drawn inside a frame of limited size, for example the visible area at the closest zoom, which limits how large a single stroke can be. Needs changes to `RenderGrid.Place`, the layout, and a preview of the whole picture.
+- [ ] **Wrap-around grid (M).** A shape that goes over one edge continues on the opposite side. It suits patterns and tiles more than pictures, and needs a way to draw across the edge, such as showing a copy of the grid's edge on each side. The fill in `Outline` has to handle it too.
+
+### Tools
+
+- [ ] **Fill bucket (M).** Uses a stroke and fills a connected area of one color with the selected color. It rewards painting areas that can later be refilled in one go. *To decide:* whether areas connect through diagonal neighbors.
+
+### Ways to play
+
+- [ ] **Memory mode (M).** The target is shown for a few seconds and then hidden, apart from the preview, or it is revealed bit by bit as neighboring cells become correct.
+- [ ] **Exact count (S).** Win only with exactly N strokes, no more and no fewer. A finished picture before the last stroke is not a win yet, so the last strokes have to keep it correct.
+- [ ] **Paint challenge (M).** An extra goal next to the stars, such as "use at most 60 cells of paint", for players who already have 3 stars. Shown on the level select screen once completed, and saved in `Progress`.
+
 ## Later, if the game proves itself
 
-Daily puzzle, player-made levels and sharing, hints based on recorded solutions, symmetry as a mechanic, tablet and web versions. Rules per level: optional settings in the level file, so a pack can introduce one: at most N corners per stroke, no diagonal lines, locked cells that can not be painted over once correct, or a number of strokes per color.
+Daily puzzle, player-made levels and sharing, hints based on recorded solutions, tablet and web versions. New puzzle types are in the section above.
 
 ## Decisions
 
@@ -117,4 +166,5 @@ Daily puzzle, player-made levels and sharing, hints based on recorded solutions,
 | Star limits for the first levels? | Stars | **Decided:** 3 stars at the recorded solution, 2 with one stroke more, 1 with three more. This is also the default for new levels. **Changed in phase 6:** 1 star with two more. |
 | What are stars used for? | Phase 6 | **Decided:** unlocking packs of 10 levels, so that the stars are worth earning. |
 | Which shapes can a stroke have? | Phase 6 | **Decided:** convex only, to try out. Options were **convex only:** rectangles, triangles, diamonds and octagons still work, but no L, staircase or plus, so overlapping shapes need an order; drawing stays as it is. **A fixed set** (rectangle, triangle, diamond) is the strictest, and could be drawn by dragging instead of tapping corners, but changes the input. **At most N corners** is easy to explain, but a 4-corner shape can still be concave. A corner limit can still come as a rule per level. |
-| Free, paid or ads? | Phase 7 | **Decided:** free with ads between levels, and a one-time purchase to remove them. Ads add privacy and consent work. |
+| Free, paid or ads? | Phase 7 | **Decided:** free with ads between levels. Ads add privacy and consent work. A one-time purchase to remove them is left out for now. |
+| How often do ads show? | Monetization | **Decided:** one ad every 5 level starts, restarts included, not one per level. The alternative was **energy:** each level costs energy, which refills over time or by watching an ad. It earns more per player, but a puzzle game without undo is played by restarting, so energy would limit the core of the game, and players of puzzle games tend to dislike it. Rewarded ads for hints give a voluntary way to watch ads without it. |
