@@ -9,12 +9,11 @@ public class LevelLayout : MonoBehaviour
 
 	public RectTransform levelLabel;
 	public RectTransform restartButton;
+	public RectTransform quitButton;
 	public RectTransform preview;
 	public RectTransform cellsLabel;
-	public RectTransform movesLabel;
 	public StrokeTrack strokeTrack;
 	public RectTransform symbolsButton;
-	public RectTransform levelsButton;
 	public RectTransform messageLabel;
 	public RectTransform endBox;
 
@@ -45,6 +44,7 @@ public class LevelLayout : MonoBehaviour
 
 		Rect bar = layout.TopBar;
 		Place(levelLabel, bar.center);
+		Place(quitButton, new Vector2(bar.xMin + quitButton.rect.width / 2, bar.center.y));
 		Place(restartButton, new Vector2(bar.xMax - restartButton.rect.width / 2, bar.center.y));
 
 		Place(preview, layout.Preview.center);
@@ -53,8 +53,6 @@ public class LevelLayout : MonoBehaviour
 		Rect left = layout.Left;
 		Rect right = layout.Right;
 		Place(cellsLabel, new Vector2(left.center.x, left.yMax - cellsLabel.rect.height / 2));
-		Place(levelsButton, new Vector2(left.center.x, left.yMin + levelsButton.rect.height / 2));
-		Place(movesLabel, new Vector2(right.center.x, right.yMax - movesLabel.rect.height / 2));
 		strokeTrack.Place(layout.Track);
 		Place(symbolsButton, new Vector2(right.center.x, right.yMin + symbolsButton.rect.height / 2));
 

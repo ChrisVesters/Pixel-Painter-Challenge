@@ -22,7 +22,6 @@ public class LevelManager : MonoBehaviour
 
 	public TextMeshProUGUI levelLabel;
 	public TextMeshProUGUI cellsLabel;
-	public TextMeshProUGUI movesLabel;
 
 	private TextAsset[] levels;
 	private LevelList levelList;
@@ -143,6 +142,11 @@ public class LevelManager : MonoBehaviour
 		SceneManager.LoadScene(LEVEL_SELECT_SCENE);
 	}
 
+	public void quit()
+	{
+		SceneManager.LoadScene(MAIN_MENU_SCENE);
+	}
+
 	public void next()
 	{
 		++levelIndex;
@@ -164,8 +168,5 @@ public class LevelManager : MonoBehaviour
 	private void updateLabels()
 	{
 		cellsLabel.text = game.CorrectCells + "/" + game.TotalCells;
-		// How many strokes are left before a star is lost. StrokeTrack shows the rest.
-		int movesLeft = game.MovesLeftForStars;
-		movesLabel.text = movesLeft == 1 ? "1 stroke left" : $"{movesLeft} strokes left";
 	}
 }

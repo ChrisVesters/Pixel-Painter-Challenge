@@ -14,8 +14,9 @@ public class LevelScreen : MonoBehaviour
 	public Button symbolsButton;
 	public TextMeshProUGUI symbolsLabel;
 
+	// Next to each other in the top bar.
 	public Button restartButton;
-	public Button levelsButton;
+	public Button quitButton;
 
 	// Covers the whole screen, so that nothing behind it can be pressed.
 	public GameObject endPanel;
@@ -30,7 +31,7 @@ public class LevelScreen : MonoBehaviour
 		restartButton.onClick.AddListener(LevelManager.Instance.restart);
 		endRestartButton.onClick.AddListener(LevelManager.Instance.restart);
 		endNextButton.onClick.AddListener(LevelManager.Instance.next);
-		levelsButton.onClick.AddListener(LevelManager.Instance.showLevels);
+		quitButton.onClick.AddListener(LevelManager.Instance.quit);
 		endLevelsButton.onClick.AddListener(LevelManager.Instance.showLevels);
 
 		symbolsButton.onClick.AddListener(ToggleSymbols);
@@ -44,10 +45,10 @@ public class LevelScreen : MonoBehaviour
 	{
 		ShowTutorial();
 
-		// The back button on Android.
+		// The back button on Android does the same as Quit.
 		if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
 		{
-			LevelManager.Instance.showLevels();
+			LevelManager.Instance.quit();
 		}
 	}
 
