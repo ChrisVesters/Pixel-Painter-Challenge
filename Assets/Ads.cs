@@ -1,4 +1,6 @@
+using System;
 using GoogleMobileAds.Api;
+using GoogleMobileAds.Common;
 using GoogleMobileAds.Ump.Api;
 using UnityEngine;
 
@@ -35,9 +37,12 @@ public static class Ads
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
 	private static void Start()
 	{
-		MobileAds.RaiseAdEventsOnUnityMainThread = true;
+		// The SDKs call back on their own threads. The plugin's executor runs
+		// queued callbacks in its Update; MobileAds.Initialize would create it,
+		// but the consent callbacks come before that.
+		MobileAdsEventExecutor.Initialize();
 
-		ConsentInformation.Update(new ConsentRequestParameters(), error =>
+		ConsentInformation.Update(new ConsentRequestParameters(), error => OnMainThread(() =>
 		{
 			if (error != null)
 			{
@@ -45,18 +50,23 @@ public static class Ads
 				Initialize();
 				return;
 			}
-			ConsentForm.LoadAndShowConsentFormIfRequired(formError =>
+			ConsentForm.LoadAndShowConsentFormIfRequired(formError => OnMainThread(() =>
 			{
 				if (formError != null)
 				{
 					Debug.LogWarning($"Ads: consent form failed: {formError.Message}");
 				}
 				Initialize();
-			});
-		});
+			}));
+		}));
 
 		// Consent given in an earlier session counts at once.
 		Initialize();
+	}
+
+	private static void OnMainThread(Action action)
+	{
+		MobileAdsEventExecutor.ExecuteInUpdate(action);
 	}
 
 	// Starts the ad SDK, but only once ads may be requested.
@@ -67,7 +77,7 @@ public static class Ads
 			return;
 		}
 		initialized = true;
-		MobileAds.Initialize(_ => Load());
+		MobileAds.Initialize(_ => OnMainThread(Load));
 	}
 
 	private static void Load()
@@ -77,7 +87,7 @@ public static class Ads
 			return;
 		}
 		loading = true;
-		InterstitialAd.Load(INTERSTITIAL_ID, new AdRequest(), (ad, error) =>
+		InterstitialAd.Load(INTERSTITIAL_ID, new AdRequest(), (ad, error) => OnMainThread(() =>
 		{
 			loading = false;
 			if (error != null || ad == null)
@@ -87,9 +97,9 @@ public static class Ads
 			}
 			interstitial = ad;
 			// Load the next one as soon as this one is used up.
-			ad.OnAdFullScreenContentClosed += Discard;
-			ad.OnAdFullScreenContentFailed += _ => Discard();
-		});
+			ad.OnAdFullScreenContentClosed += () => OnMainThread(Discard);
+			ad.OnAdFullScreenContentFailed += _ => OnMainThread(Discard);
+		}));
 	}
 
 	private static void Discard()
@@ -122,14 +132,14 @@ public static class Ads
 	// Lets the player change their consent.
 	public static void ShowPrivacyOptions()
 	{
-		ConsentForm.ShowPrivacyOptionsForm(error =>
+		ConsentForm.ShowPrivacyOptionsForm(error => OnMainThread(() =>
 		{
 			if (error != null)
 			{
 				Debug.LogWarning($"Ads: privacy options failed: {error.Message}");
 			}
 			Initialize();
-		});
+		}));
 	}
 
 	public static void Reset()
