@@ -1,5 +1,0 @@
-/Users/cvesters/Projects/Pixel-Painter-Challenge/.utmp/RelWithDebInfo/166o1t5c/arm64-v8a/CMakeFiles/edit_cache.dir
-/Users/cvesters/Projects/Pixel-Painter-Challenge/.utmp/RelWithDebInfo/166o1t5c/arm64-v8a/CMakeFiles/rebuild_cache.dir
-/Users/cvesters/Projects/Pixel-Painter-Challenge/.utmp/RelWithDebInfo/166o1t5c/arm64-v8a/FramePacing/CMakeFiles/swappywrapper.dir
-/Users/cvesters/Projects/Pixel-Painter-Challenge/.utmp/RelWithDebInfo/166o1t5c/arm64-v8a/FramePacing/CMakeFiles/edit_cache.dir
-/Users/cvesters/Projects/Pixel-Painter-Challenge/.utmp/RelWithDebInfo/166o1t5c/arm64-v8a/FramePacing/CMakeFiles/rebuild_cache.dir
