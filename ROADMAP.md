@@ -92,6 +92,10 @@ Testers find the game too easy. Mostly because any outline can be painted in one
 
 - [x] **Main menu (S).** The first screen: the title in paint colors, a painting that fills in pictures of unlocked levels in a sweep (not stroke by stroke, which would show the solutions), the stars earned, and Play (or Continue), Levels and Settings. The settings moved here from the level select screen, which has a Menu button instead.
 - [ ] **App identity (S).** Name, icon, splash screen, and an application ID to replace the `com.DefaultCompany...` template value. The ID cannot change after publishing.
+  - [x] **Name.** Pixel Painter Challenge, in the store and under the icon (Android shortens it there). The main menu title shows it on two lines, like the splash screen.
+  - [x] **Icon.** A grid being painted in a diagonal sweep in the title colors, with the last cells still unpainted, drawn by `Tools/icon/make_icon.py`. On Android an adaptive icon, with the monochrome layer for themed icons.
+  - [x] **Splash screen.** The grid above the name in pixel letters, on the dark background, without the Unity logo.
+  - [x] **Application ID and company name.** `com.cvesters.pixelpainterchallenge` for every platform, and CVesters. The ID follows the reversed-domain convention without a domain behind it, which the stores allow; change it before the first upload if a domain comes along.
 - [ ] **Clean up (S).** Remove unused template packages and the leftover `Assets/Main.unity` if it is not needed.
 - [ ] **Monetization (L).** Free with ads. Not started:
   - [ ] **When ads show.** Not before or after every level: one ad every 5 level starts, shown before the level opens. Restarting counts as starting a level, so 5 tries of the same level also show one. Never in the first pack. Keep the rule and the count in `Assets/Rules/` so it can be tested, and save the count so that closing the game does not reset it.

@@ -39,6 +39,8 @@ python3 Tools/levels/solve.py ["41 Chain"]             # look for solutions shor
 
 `outline.py` is a port of `Outline`'s line and fill rules; if those change in C#, change it too and run `check_port.py`. `write` skips existing files unless given `--force`, which would undo edits made in the Levels window. `solve.py` searches backwards from the picture for shorter solutions (several minutes for all levels); it can miss one, so finding none proves nothing. A shorter solution means the 3-star limit is too loose: make it the level's solution.
 
+The app icon (with the Android adaptive layers) and the splash screen logo are drawn by `python3 Tools/icon/make_icon.py` into `Assets/Sprites/App/`, which the Player Settings use.
+
 ## Architecture
 
 `Assets/Rules/` contains the game rules and the screen layout calculation as plain C# classes in their own assembly, without scenes or `MonoBehaviour`s. The scripts directly in `Assets/` connect them to Unity. `Assets/TextMesh Pro/` is imported vendor content.

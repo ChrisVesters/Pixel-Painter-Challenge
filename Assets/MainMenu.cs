@@ -35,7 +35,7 @@ public class MainMenu : MonoBehaviour
 
 	void Start()
 	{
-		title.text = Colorize("Pixel Painter");
+		title.text = Colorize("Pixel Painter\nChallenge");
 
 		TextAsset[] files = LevelManager.LoadLevels();
 		LevelList levels = LevelManager.LoadLevelList(files);
@@ -106,8 +106,8 @@ public class MainMenu : MonoBehaviour
 	private static string Colorize(string text)
 	{
 		int index = 0;
-		return string.Concat(text.Select(letter => letter == ' '
-			? " "
+		return string.Concat(text.Select(letter => char.IsWhiteSpace(letter)
+			? letter.ToString()
 			: $"<color=#{ColorUtility.ToHtmlStringRGB(TITLE_COLORS[index++ % TITLE_COLORS.Length])}>{letter}</color>"));
 	}
 }

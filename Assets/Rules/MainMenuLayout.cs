@@ -6,7 +6,8 @@ using UnityEngine;
 // to the center of the screen, with the pixels per unit of the level screen.
 public class MainMenuLayout
 {
-	public const float TITLE_HEIGHT = 72;
+	// Two lines of the title, at font size 44 with the lines a bit closer.
+	public const float TITLE_HEIGHT = 96;
 	public const float STARS_HEIGHT = 32;
 	public const float BUTTON_WIDTH = 220;
 	public const float BUTTON_HEIGHT = 52;

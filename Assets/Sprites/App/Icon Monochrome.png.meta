@@ -1,0 +1,1069 @@
+fileFormatVersion: 2
+guid: 711e6c1ee4dd445e6b79e9fbbf78d70e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4207025601458634727
+    second: Icon Monochrome_0
+  - first:
+      213: 8310230289944652266
+    second: Icon Monochrome_1
+  - first:
+      213: -2930080871571505997
+    second: Icon Monochrome_2
+  - first:
+      213: -530143296544876448
+    second: Icon Monochrome_3
+  - first:
+      213: -7361275370373269075
+    second: Icon Monochrome_4
+  - first:
+      213: -8177665767423083890
+    second: Icon Monochrome_5
+  - first:
+      213: -352190648900905458
+    second: Icon Monochrome_6
+  - first:
+      213: -3016501395678630453
+    second: Icon Monochrome_7
+  - first:
+      213: 239027306768777045
+    second: Icon Monochrome_8
+  - first:
+      213: 772705721775544346
+    second: Icon Monochrome_9
+  - first:
+      213: -8687939763824699668
+    second: Icon Monochrome_10
+  - first:
+      213: -3667582729113632776
+    second: Icon Monochrome_11
+  - first:
+      213: -219518868148342009
+    second: Icon Monochrome_12
+  - first:
+      213: -3367434808295560731
+    second: Icon Monochrome_13
+  - first:
+      213: -7750912377109707233
+    second: Icon Monochrome_14
+  - first:
+      213: -1094800616802392405
+    second: Icon Monochrome_15
+  - first:
+      213: 7360452601445162816
+    second: Icon Monochrome_16
+  - first:
+      213: 2135502813005576077
+    second: Icon Monochrome_17
+  - first:
+      213: 7914229183461035825
+    second: Icon Monochrome_18
+  - first:
+      213: 1974738067547549132
+    second: Icon Monochrome_19
+  - first:
+      213: 2302223790992808824
+    second: Icon Monochrome_20
+  - first:
+      213: -39272390509334585
+    second: Icon Monochrome_21
+  - first:
+      213: 8459601058948252898
+    second: Icon Monochrome_22
+  - first:
+      213: 844793466985397148
+    second: Icon Monochrome_23
+  - first:
+      213: -5111609187035077930
+    second: Icon Monochrome_24
+  - first:
+      213: -6968810175396902195
+    second: Icon Monochrome_25
+  - first:
+      213: 6878574303273448940
+    second: Icon Monochrome_26
+  - first:
+      213: 6699031378965697837
+    second: Icon Monochrome_27
+  - first:
+      213: -5136307187305956721
+    second: Icon Monochrome_28
+  - first:
+      213: 3862635146146064600
+    second: Icon Monochrome_29
+  - first:
+      213: 5897818508127679199
+    second: Icon Monochrome_30
+  - first:
+      213: -1403208909316331392
+    second: Icon Monochrome_31
+  - first:
+      213: 2474892929771955140
+    second: Icon Monochrome_32
+  - first:
+      213: -2670045541690118856
+    second: Icon Monochrome_33
+  - first:
+      213: 6302850227349728727
+    second: Icon Monochrome_34
+  - first:
+      213: 6152829762109576719
+    second: Icon Monochrome_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Icon Monochrome_0
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 283
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef7ae7ae7b526a30800000000000000
+      internalID: 4207025601458634727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_1
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 283
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9a7d15b6ed35370800000000000000
+      internalID: 8310230289944652266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_2
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 283
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc30d6b8f24657d0800000000000000
+      internalID: -2930080871571505997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_3
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 283
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06853690b7d84a8f0800000000000000
+      internalID: -530143296544876448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_4
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 283
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9b1176d0f77d990800000000000000
+      internalID: -7361275370373269075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_5
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 283
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8affd8cf48138e80800000000000000
+      internalID: -8177665767423083890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_6
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 249
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e061c078874cc1bf0800000000000000
+      internalID: -352190648900905458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_7
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 216
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcdea1676fb3326d0800000000000000
+      internalID: -3016501395678630453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_8
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 249
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f329fa112315300800000000000000
+      internalID: 239027306768777045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_9
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 216
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18d75e82c339ba00800000000000000
+      internalID: 772705721775544346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_10
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 249
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6dc33c0dc3e6780800000000000000
+      internalID: -8687939763824699668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_11
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 216
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fff2d680f02a1dc0800000000000000
+      internalID: -3667582729113632776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_12
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 249
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703b582a0cc14fcf0800000000000000
+      internalID: -219518868148342009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_13
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 216
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9e14f12e77441d0800000000000000
+      internalID: -3367434808295560731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_14
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 249
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f168235524a3f6490800000000000000
+      internalID: -7750912377109707233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_15
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 216
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba66d97b3ac7ec0f0800000000000000
+      internalID: -1094800616802392405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_16
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 249
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f1d37c4a4952660800000000000000
+      internalID: 7360452601445162816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_17
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 216
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d877b0a7e74d2ad10800000000000000
+      internalID: 2135502813005576077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_18
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 183
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f893fc28df4dd60800000000000000
+      internalID: 7914229183461035825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_19
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 150
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdec905fcda76b10800000000000000
+      internalID: 1974738067547549132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_20
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 183
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b5497175423ff10800000000000000
+      internalID: 2302223790992808824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_21
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 150
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cfe53a08f9747ff0800000000000000
+      internalID: -39272390509334585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_22
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 183
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4012c975a866570800000000000000
+      internalID: 8459601058948252898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_23
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 150
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b3c3cae2f49bb00800000000000000
+      internalID: 844793466985397148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_24
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 183
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2a620e68aef09b0800000000000000
+      internalID: -5111609187035077930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_25
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 150
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca075c5110d94f90800000000000000
+      internalID: -6968810175396902195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_26
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 183
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce57eb372ea957f50800000000000000
+      internalID: 6878574303273448940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_27
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 150
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d251272db8db7fc50800000000000000
+      internalID: 6699031378965697837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_28
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 183
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ab75393db28b8b0800000000000000
+      internalID: -5136307187305956721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_29
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 150
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8a9f64336da9530800000000000000
+      internalID: 3862635146146064600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_30
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 117
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2bca66fa249d150800000000000000
+      internalID: 5897818508127679199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_31
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 117
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08869867eecc68ce0800000000000000
+      internalID: -1403208909316331392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_32
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 117
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3ee20d106985220800000000000000
+      internalID: 2474892929771955140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_33
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 117
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83de171f9b712fad0800000000000000
+      internalID: -2670045541690118856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_34
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 117
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ddaba943e8387750800000000000000
+      internalID: 6302850227349728727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon Monochrome_35
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 117
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f061efdc11e336550800000000000000
+      internalID: 6152829762109576719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Icon Monochrome_0: 4207025601458634727
+      Icon Monochrome_1: 8310230289944652266
+      Icon Monochrome_10: -8687939763824699668
+      Icon Monochrome_11: -3667582729113632776
+      Icon Monochrome_12: -219518868148342009
+      Icon Monochrome_13: -3367434808295560731
+      Icon Monochrome_14: -7750912377109707233
+      Icon Monochrome_15: -1094800616802392405
+      Icon Monochrome_16: 7360452601445162816
+      Icon Monochrome_17: 2135502813005576077
+      Icon Monochrome_18: 7914229183461035825
+      Icon Monochrome_19: 1974738067547549132
+      Icon Monochrome_2: -2930080871571505997
+      Icon Monochrome_20: 2302223790992808824
+      Icon Monochrome_21: -39272390509334585
+      Icon Monochrome_22: 8459601058948252898
+      Icon Monochrome_23: 844793466985397148
+      Icon Monochrome_24: -5111609187035077930
+      Icon Monochrome_25: -6968810175396902195
+      Icon Monochrome_26: 6878574303273448940
+      Icon Monochrome_27: 6699031378965697837
+      Icon Monochrome_28: -5136307187305956721
+      Icon Monochrome_29: 3862635146146064600
+      Icon Monochrome_3: -530143296544876448
+      Icon Monochrome_30: 5897818508127679199
+      Icon Monochrome_31: -1403208909316331392
+      Icon Monochrome_32: 2474892929771955140
+      Icon Monochrome_33: -2670045541690118856
+      Icon Monochrome_34: 6302850227349728727
+      Icon Monochrome_35: 6152829762109576719
+      Icon Monochrome_4: -7361275370373269075
+      Icon Monochrome_5: -8177665767423083890
+      Icon Monochrome_6: -352190648900905458
+      Icon Monochrome_7: -3016501395678630453
+      Icon Monochrome_8: 239027306768777045
+      Icon Monochrome_9: 772705721775544346
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
