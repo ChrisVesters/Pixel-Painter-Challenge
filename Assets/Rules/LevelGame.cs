@@ -38,9 +38,6 @@ public class LevelGame
 		_ => StarLimits.Count(limit => MovesUsed < limit)
 	};
 
-	// Strokes left before a star is lost, or before the level is lost if only
-	// one star is left.
-	public int MovesLeftForStars => Stars == 0 ? 0 : StarLimits[StarLimits.Count - Stars] - MovesUsed;
 	public int CorrectCells { get; private set; }
 	public int TotalCells => Bounds.width * Bounds.height;
 

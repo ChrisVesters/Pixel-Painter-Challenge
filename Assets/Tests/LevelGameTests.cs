@@ -95,15 +95,12 @@ public class LevelGameTests
 	{
 		LevelGame game = Create(new[] { 1, 2, 4 }, Color.red, Color.red, Color.red, Color.red);
 		Assert.AreEqual(3, game.Stars);
-		Assert.AreEqual(1, game.MovesLeftForStars);
 
 		game.Paint(ALL, Color.blue);
 		Assert.AreEqual(2, game.Stars);
-		Assert.AreEqual(1, game.MovesLeftForStars);
 
 		game.Paint(ALL, Color.blue);
 		Assert.AreEqual(1, game.Stars);
-		Assert.AreEqual(2, game.MovesLeftForStars);
 		Assert.AreEqual(2, game.MovesLeft);
 	}
 
