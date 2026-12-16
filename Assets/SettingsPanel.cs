@@ -3,9 +3,13 @@ using UnityEngine.UI;
 
 using TMPro;
 
-// Turns sound, vibration and animations on and off.
+// Turns sound, vibration and animations on and off, and where consent for ads
+// was asked, lets the player change it.
 public class SettingsPanel : MonoBehaviour
 {
+	// The distance between the buttons in the box.
+	private const float BUTTON_SPACING = 48;
+
 	public Button openButton;
 
 	// Covers the whole screen, so that nothing behind it can be pressed.
@@ -17,9 +21,11 @@ public class SettingsPanel : MonoBehaviour
 
 	public bool IsOpen => panel.activeSelf;
 
+	private Button privacyButton;
+
 	void Start()
 	{
-		openButton.onClick.AddListener(() => panel.SetActive(true));
+		openButton.onClick.AddListener(Open);
 		closeButton.onClick.AddListener(Close);
 
 		soundButton.onClick.AddListener(() =>
@@ -40,6 +46,35 @@ public class SettingsPanel : MonoBehaviour
 
 		panel.SetActive(false);
 		Show();
+	}
+
+	private void Open()
+	{
+		// Whether it is needed is only known once the consent check has answered.
+		if (privacyButton == null && Ads.HasPrivacyOptions)
+		{
+			AddPrivacyButton();
+		}
+		panel.SetActive(true);
+	}
+
+	// A copy of the last setting, below it. The box grows to make room.
+	private void AddPrivacyButton()
+	{
+		var box = (RectTransform)closeButton.transform.parent;
+		foreach (RectTransform child in box)
+		{
+			child.anchoredPosition += Vector2.up * BUTTON_SPACING / 2;
+		}
+
+		privacyButton = Instantiate(animationsButton, box);
+		privacyButton.transform.SetSiblingIndex(animationsButton.transform.GetSiblingIndex() + 1);
+		((RectTransform)privacyButton.transform).anchoredPosition -= Vector2.up * BUTTON_SPACING;
+		privacyButton.GetComponentInChildren<TextMeshProUGUI>().text = "Privacy";
+		privacyButton.onClick.AddListener(Ads.ShowPrivacyOptions);
+
+		((RectTransform)closeButton.transform).anchoredPosition -= Vector2.up * BUTTON_SPACING;
+		box.sizeDelta += Vector2.up * BUTTON_SPACING;
 	}
 
 	public void Close()

@@ -80,6 +80,10 @@ public class LevelManager : MonoBehaviour
 		}
 #endif
 
+		// Restarting and going to the next level load the scene again, so this
+		// counts every start.
+		Ads.StartLevel(levelList.GetPack(levelIndex));
+
 		levelData = LevelData.FromJson(levels[levelIndex].text);
 		game = new LevelGame(levelData);
 		currentColor = levelData.colors[0];

@@ -34,9 +34,10 @@ public class LevelsWindow : EditorWindow
 			ImportImage();
 		}
 		if (GUILayout.Button("Reset progress") && EditorUtility.DisplayDialog("Reset progress",
-			"Forget which levels were completed, such that only the first level is unlocked?", "Reset", "Cancel"))
+			"Forget which levels were completed, such that only the first level is unlocked? This also resets the count of level starts until the next ad.", "Reset", "Cancel"))
 		{
 			SavedProgress.Reset();
+			Ads.Reset();
 		}
 		EditorGUILayout.EndHorizontal();
 
