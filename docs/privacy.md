@@ -1,6 +1,6 @@
 # Privacy Policy for Pixel Painter Challenge
 
-_Last updated: 16 December 2026_
+_Last updated: 17 December 2026_
 
 Pixel Painter Challenge ("the game") is a puzzle game made by Chris Vesters (CVesters), an individual developer. This policy explains what information the game uses, why, and what choices you have.
 
@@ -61,4 +61,4 @@ If this policy changes, the new version will be published at this address with a
 
 ## Contact
 
-If you have questions about this policy or your privacy, contact Chris Vesters at [vesters.chris@outlook.com](mailto:vesters.chris@outlook.com).
+If you have questions about this policy or your privacy, contact Chris Vesters at [vesters.chris@gmail.com](mailto:vesters.chris@gmail.com).

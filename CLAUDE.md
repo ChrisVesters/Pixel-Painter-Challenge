@@ -39,7 +39,7 @@ python3 Tools/levels/solve.py ["41 Chain"]             # look for solutions shor
 
 `outline.py` is a port of `Outline`'s line and fill rules; if those change in C#, change it too and run `check_port.py`. `write` skips existing files unless given `--force`, which would undo edits made in the Levels window. `solve.py` searches backwards from the picture for shorter solutions (several minutes for all levels); it can miss one, so finding none proves nothing. A shorter solution means the 3-star limit is too loose: make it the level's solution.
 
-The app icon (with the Android adaptive layers) and the splash screen logo are drawn by `python3 Tools/icon/make_icon.py` into `Assets/Sprites/App/`, which the Player Settings use.
+The app icon (with the Android adaptive layers) and the splash screen logo are drawn by `python3 Tools/icon/make_icon.py` into `Assets/Sprites/App/`, which the Player Settings use, and the Google Play icon and feature graphic into `docs/store/`.
 
 ## Architecture
 
@@ -65,6 +65,7 @@ Rendering uses the Universal Render Pipeline with the 2D renderer, configured by
 - **`Ads`** is called by `LevelManager` at every level start, restarts included, and shows an interstitial ad when **`AdSchedule`** (rules) says one is due: every 5 starts, outside the first pack. The ads come from Google AdMob (the `com.google.ads.mobile` package from OpenUPM). When the game starts, Google's User Messaging Platform asks for consent where required, and ads are only loaded after that; `SettingsPanel` then adds a Privacy button to change it. The ad unit ID is in `Ads` and the app IDs in `Assets/GoogleMobileAds/Resources/GoogleMobileAdsSettings.asset`; the Android ones are the game's own, the iOS ones still Google's test IDs. Test on a phone registered as a test device in AdMob, never with real ads. In the Editor the plugin shows placeholders. The plugin's build step keeps the Gradle templates in `Assets/Plugins/Android/` up to date. The Levels window's reset also resets the count. Unity's Engine Diagnostics ("Diagnostic Data Collection") is turned off to match the privacy policy in `docs/privacy.md`; it is saved per build profile in `Library/`, so it has to be turned off again on a fresh checkout.
 - **`GameSettings`** keeps the player's choices in `PlayerPrefs`: symbols, sound, vibration and animations. **`SettingsPanel`** on the main menu toggles the last three.
 - **`LevelsWindow`** (editor only, menu **Pixel Painter > Levels**) plays a chosen level, imports a PNG, saves the strokes of a won level as its solution and resets the saved progress. Playing from it skips the lock.
+- **`ReleaseBuild`** (editor only, menu **Pixel Painter > Build for Google Play**) checks the application ID, IL2CPP, ARM64, target API level and signing, and builds the `.aab` into `Builds/`. The Play Console steps and answers are in `docs/store/README.md`.
 
 Tiles and the `Paint` prefab are loaded by name with `Resources.Load`, so renaming anything in `Assets/Resources/` breaks code without a compile error. The HUD labels and buttons are instead Inspector references stored in `Level.unity`.
 

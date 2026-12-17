@@ -105,6 +105,12 @@ Testers find the game too easy. Mostly because any outline can be painted in one
   - [x] **Consent.** Google's User Messaging Platform asks at the start where required, before any ad loads. The settings get a Privacy button where it was asked, to change it. The form shows on a phone in the EU; the Privacy button and the ads themselves still need a check on a device.
   - [ ] **Check the balance.** Watch whether testers find the ads too often, and tune when they show.
 - [ ] **Store preparation (M).** Developer accounts, signing, screenshots, description, privacy policy (in `docs/privacy.md`, served by GitHub Pages at https://chrisvesters.github.io/Pixel-Painter-Challenge/privacy, and linked from the AdMob consent message), age rating, and the data safety form, which ads affect.
+  - [x] **Release build.** **Pixel Painter > Build for Google Play** checks the settings Play needs and builds a signed `.aab` into `Builds/`.
+  - [x] **Listing and answers.** `docs/store/README.md` has the description, the content rating, target audience and data safety answers, and the steps in order. The store icon and feature graphic are drawn by `Tools/icon/make_icon.py` into `docs/store/`.
+  - [x] **Privacy policy.** In `docs/privacy.md`, served by GitHub Pages at https://chrisvesters.github.io/Pixel-Painter-Challenge/privacy, and linked from the AdMob consent message.
+  - [ ] **Developer account and upload key.** A new personal account must run a closed test with 12 testers for 14 days before production.
+  - [ ] **Screenshots.** From a phone, at least 2.
+  - [ ] **app-ads.txt.** At the root of the developer website, which needs a `chrisvesters.github.io` repository.
 - [ ] **Beta, then launch (M).** TestFlight and/or Google Play testing. Fix crashes and levels where people get stuck.
 
 ## Puzzle types to explore

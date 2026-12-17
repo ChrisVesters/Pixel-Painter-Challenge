@@ -7,7 +7,9 @@ showing their target color as a border, like an unfinished level.
     python3 Tools/icon/make_icon.py
 
 Writes to Assets/Sprites/App/, where the Player Settings already use them, so
-running it again is enough to change the icon. Needs no packages.
+running it again is enough to change the icon. Also draws the graphics of the
+Google Play listing into docs/store/, outside Assets/ so they are not built
+into the game. Needs no packages.
 """
 
 import os
@@ -15,6 +17,7 @@ import struct
 import zlib
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "..", "Assets", "Sprites", "App")
+STORE_OUT = os.path.join(os.path.dirname(__file__), "..", "..", "docs", "store")
 
 # MainMenu.TITLE_COLORS, and the background color of the splash screen.
 TITLE_COLORS = [
@@ -32,17 +35,19 @@ GAP = 0.08     # between cells, as a part of a cell
 BORDER = 0.16  # of an unpainted cell, as a part of a cell
 
 
-def write_png(path, pixels):
-    """Writes rows of (r, g, b, a) tuples, the top row first."""
+def write_png(path, pixels, alpha=True):
+    """Writes rows of (r, g, b, a) tuples, the top row first. Without alpha the
+    file has no transparency, as Google Play requires of the feature graphic."""
     height, width = len(pixels), len(pixels[0])
-    raw = b"".join(b"\0" + bytes(value for pixel in row for value in pixel) for row in pixels)
+    channels = 4 if alpha else 3
+    raw = b"".join(b"\0" + bytes(value for pixel in row for value in pixel[:channels]) for row in pixels)
 
     def chunk(kind, data):
         return struct.pack(">I", len(data)) + kind + data + struct.pack(">I", zlib.crc32(kind + data))
 
     with open(path, "wb") as file:
         file.write(b"\x89PNG\r\n\x1a\n")
-        file.write(chunk(b"IHDR", struct.pack(">IIBBBBB", width, height, 8, 6, 0, 0, 0)))
+        file.write(chunk(b"IHDR", struct.pack(">IIBBBBB", width, height, 8, 6 if alpha else 2, 0, 0, 0)))
         file.write(chunk(b"IDAT", zlib.compress(raw, 9)))
         file.write(chunk(b"IEND", b""))
 
@@ -165,6 +170,35 @@ def main():
         color = text(logo, line, width / 2, top, scale, color)
         top += 10 * scale
     write_png(os.path.join(OUT, "Splash Logo.png"), logo)
+
+    store_graphics()
+
+
+def store_graphics():
+    """The icon and feature graphic of the Google Play listing."""
+    os.makedirs(STORE_OUT, exist_ok=True)
+
+    # 512 by 512, full square: Google Play rounds the corners itself.
+    size = 512
+    icon = canvas(size, size, BACKGROUND)
+    grid(icon, size * 0.14, size * 0.14, size * 0.72)
+    write_png(os.path.join(STORE_OUT, "Icon 512.png"), icon)
+
+    # 1024 by 500 without transparency: the grid on the left and the name on
+    # the right, away from the edges, which Google Play may crop.
+    width, height = 1024, 500
+    feature = canvas(width, height, BACKGROUND)
+    grid_size = 340
+    grid(feature, 90, (height - grid_size) / 2, grid_size)
+    scale = 6
+    lines = ["PIXEL PAINTER", "CHALLENGE"]
+    text_height = len(lines) * 7 * scale + (len(lines) - 1) * 4 * scale
+    top = (height - text_height) / 2
+    color = 0
+    for line in lines:
+        color = text(feature, line, 730, top, scale, color)
+        top += 11 * scale
+    write_png(os.path.join(STORE_OUT, "Feature Graphic.png"), feature, alpha=False)
 
 
 if __name__ == "__main__":

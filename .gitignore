@@ -80,3 +80,7 @@ crashlytics-build.properties
 /[Aa]ssets/[Ss]treamingAssets/aa/*
 # Python cache of the scripts in Tools/
 __pycache__/
+
+# Signing keys: keep them out of the repository, and back them up elsewhere
+*.keystore
+*.jks
