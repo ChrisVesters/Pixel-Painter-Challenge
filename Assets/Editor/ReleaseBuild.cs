@@ -44,6 +44,10 @@ public static class ReleaseBuild
 
         EditorUserBuildSettings.buildAppBundle = true;
         EditorUserBuildSettings.development = false;
+        // The symbol table of the native code (IL2CPP and Unity), inside the
+        // bundle, so that Google Play shows crashes with function names.
+        UnityEditor.Android.UserBuildSettings.DebugSymbols.level = Unity.Android.Types.DebugSymbolLevel.SymbolTable;
+        UnityEditor.Android.UserBuildSettings.DebugSymbols.format = Unity.Android.Types.DebugSymbolFormat.IncludeInBundle;
 
         Directory.CreateDirectory(OUTPUT_FOLDER);
         var path = Path.Combine(OUTPUT_FOLDER, $"PixelPainterChallenge-{version}-{code}.aab");
@@ -58,12 +62,20 @@ public static class ReleaseBuild
         if (report.summary.result == BuildResult.Succeeded)
         {
             Debug.Log($"Built {path} ({report.summary.totalSize / (1024 * 1024)} MB)");
+            if (!HasDebugSymbols(path))
+                Debug.LogWarning("The bundle has no native debug symbols, so Google Play will show crashes without function names.");
             EditorUtility.RevealInFinder(path);
         }
         else
         {
             Debug.LogError($"Build for Google Play failed: {report.summary.result}");
         }
+    }
+
+    static bool HasDebugSymbols(string bundle)
+    {
+        using var zip = System.IO.Compression.ZipFile.OpenRead(bundle);
+        return zip.Entries.Any(entry => entry.FullName.StartsWith("BUNDLE-METADATA/com.android.tools.build.debugsymbols/"));
     }
 
     static List<string> FindProblems()

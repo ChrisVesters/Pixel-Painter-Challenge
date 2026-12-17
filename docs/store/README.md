@@ -62,7 +62,7 @@ Check the description against the game before publishing: change it whenever pac
 
 - App icon: `Icon 512.png` (512 × 512).
 - Feature graphic: `Feature Graphic.png` (1024 × 500, no transparency).
-- Phone screenshots: at least 2, best 4 to 8, portrait, from a phone (`adb exec-out screencap -p > shot.png`). Suggested: the main menu, a level being drawn (outline in progress), a level almost done, the end panel with 3 stars, the level select with packs. Turn the test device's ads off or take them before an ad shows. Tablet screenshots (7" and 10") are optional but needed to be featured on tablets.
+- Phone screenshots: at least 2, best 4 to 8, portrait. Set the Game view to a fixed 1080x1920 resolution, press Play and choose **Pixel Painter > Take Store Screenshot** (Cmd+Shift+K) on each screen; they are saved without transparency in `screenshots/`. From a phone, `adb exec-out screencap -p > shot.png` works too. Suggested: the main menu, a level being drawn (outline in progress), a level almost done, the end panel with 3 stars, the level select with packs. Turn the test device's ads off or take them before an ad shows. Tablet screenshots (7" and 10") are optional but needed to be featured on tablets.
 
 **Category:** Game > Puzzle. **Tags:** puzzle, logic, pixel art (pick from Play's list). **Contact:** vesters.chris@gmail.com. **Website:** see app-ads.txt below.
 
