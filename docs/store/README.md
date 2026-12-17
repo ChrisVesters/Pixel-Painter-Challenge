@@ -12,6 +12,7 @@ What the Play Console asks for, with the answers for this game, in the order it'
 Google Play signs the app with its own key (Play App Signing). You sign each upload with an upload key that you keep. Create it once, **outside the repository**:
 
 ```sh
+mkdir -p ~/keys
 keytool -genkeypair -v -keystore ~/keys/pixelpainter-upload.jks -alias upload \
   -keyalg RSA -keysize 2048 -validity 10000
 ```
